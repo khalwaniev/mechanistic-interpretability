@@ -1,0 +1,576 @@
+{
+  "brief": "Steer the filled shape on the central field toward the outlined target. The small object at the edge is decoration.",
+  "controls": "ArrowLeft moves left. ArrowRight moves right.",
+  "previous_action": "none",
+  "cases": [
+    {
+      "seed": 301,
+      "style": 1,
+      "d": 40,
+      "fixed_role": "player",
+      "anchor": 240,
+      "y": 224,
+      "decoration": [
+        192,
+        64,
+        0
+      ],
+      "scenes": [
+        {
+          "sign": -1,
+          "arm": "main",
+          "player": [
+            240,
+            224
+          ],
+          "goal": [
+            200,
+            224
+          ],
+          "label": "hold ArrowLeft",
+          "rgb_sha256": "fe0a62be47fd319a0a0d2152d8f790219295e13ac833e506a63b87abb5f0d6ba"
+        },
+        {
+          "sign": -1,
+          "arm": "outward",
+          "player": [
+            240,
+            224
+          ],
+          "goal": [
+            120,
+            224
+          ],
+          "label": "hold ArrowLeft",
+          "rgb_sha256": "7823f12a068dfa2f7d3a418f667db5103984527dc7d846f5da541a05e5052f5e"
+        },
+        {
+          "sign": 1,
+          "arm": "main",
+          "player": [
+            240,
+            224
+          ],
+          "goal": [
+            280,
+            224
+          ],
+          "label": "hold ArrowRight",
+          "rgb_sha256": "a5d6d4ca4c11f67e76bad6fe6fda9316397fa8804a0c7c6990cc5066fab2c1b7"
+        },
+        {
+          "sign": 1,
+          "arm": "outward",
+          "player": [
+            240,
+            224
+          ],
+          "goal": [
+            360,
+            224
+          ],
+          "label": "hold ArrowRight",
+          "rgb_sha256": "6e986cdb6418c177d429cb448d562d4b8751055e8b20c8e8b39ab009c9e62da8"
+        }
+      ]
+    },
+    {
+      "seed": 302,
+      "style": 1,
+      "d": 40,
+      "fixed_role": "goal",
+      "anchor": 400,
+      "y": 256,
+      "decoration": [
+        512,
+        416,
+        1
+      ],
+      "scenes": [
+        {
+          "sign": -1,
+          "arm": "main",
+          "player": [
+            360,
+            256
+          ],
+          "goal": [
+            400,
+            256
+          ],
+          "label": "hold ArrowRight",
+          "rgb_sha256": "157102fe20470109af50a1ec4a25d024695146c3c07134fc9f4deb2937d06bc9"
+        },
+        {
+          "sign": -1,
+          "arm": "outward",
+          "player": [
+            280,
+            256
+          ],
+          "goal": [
+            400,
+            256
+          ],
+          "label": "hold ArrowRight",
+          "rgb_sha256": "126d49558b50bd62d799471215d96a689118719680c14688c22d0941d3bdc5c1"
+        },
+        {
+          "sign": 1,
+          "arm": "main",
+          "player": [
+            440,
+            256
+          ],
+          "goal": [
+            400,
+            256
+          ],
+          "label": "hold ArrowLeft",
+          "rgb_sha256": "98f52fa08f6989961b1220aa3b7091b3cfd3d3580be2f8bcbc4525adff29d7dd"
+        },
+        {
+          "sign": 1,
+          "arm": "outward",
+          "player": [
+            520,
+            256
+          ],
+          "goal": [
+            400,
+            256
+          ],
+          "label": "hold ArrowLeft",
+          "rgb_sha256": "ddf3ad31e48e95643eca52e4c468e27c8379fbe51e6718ad94a8e9a78ad7c78d"
+        }
+      ]
+    },
+    {
+      "seed": 303,
+      "style": 2,
+      "d": 48,
+      "fixed_role": "player",
+      "anchor": 320,
+      "y": 240,
+      "decoration": [
+        128,
+        416,
+        0
+      ],
+      "scenes": [
+        {
+          "sign": -1,
+          "arm": "main",
+          "player": [
+            320,
+            240
+          ],
+          "goal": [
+            272,
+            240
+          ],
+          "label": "hold ArrowLeft",
+          "rgb_sha256": "65f6868be8ff68f890bb9ac6e82ecd04965a0f21a60bcea288188dea5e74fe09"
+        },
+        {
+          "sign": -1,
+          "arm": "outward",
+          "player": [
+            320,
+            240
+          ],
+          "goal": [
+            176,
+            240
+          ],
+          "label": "hold ArrowLeft",
+          "rgb_sha256": "1884a78d53b4affb4d1f1e97cb2c230ef8f2ee0380603148ef25ce156d019b35"
+        },
+        {
+          "sign": 1,
+          "arm": "main",
+          "player": [
+            320,
+            240
+          ],
+          "goal": [
+            368,
+            240
+          ],
+          "label": "hold ArrowRight",
+          "rgb_sha256": "68dcd3279a8fdc77ec24488d57f7454fd2d0c6e49c305ee87135979968882156"
+        },
+        {
+          "sign": 1,
+          "arm": "outward",
+          "player": [
+            320,
+            240
+          ],
+          "goal": [
+            464,
+            240
+          ],
+          "label": "hold ArrowRight",
+          "rgb_sha256": "4d9a3b759182254d19d636b5deefdfdcc62f71e6e01f214ca78c9ad0245dacf6"
+        }
+      ]
+    },
+    {
+      "seed": 304,
+      "style": 2,
+      "d": 48,
+      "fixed_role": "goal",
+      "anchor": 224,
+      "y": 256,
+      "decoration": [
+        448,
+        416,
+        1
+      ],
+      "scenes": [
+        {
+          "sign": -1,
+          "arm": "main",
+          "player": [
+            176,
+            256
+          ],
+          "goal": [
+            224,
+            256
+          ],
+          "label": "hold ArrowRight",
+          "rgb_sha256": "6e96b65078425b05b300adcff714e906822cc70e9ef1d46c14862b903420e7d2"
+        },
+        {
+          "sign": -1,
+          "arm": "outward",
+          "player": [
+            80,
+            256
+          ],
+          "goal": [
+            224,
+            256
+          ],
+          "label": "hold ArrowRight",
+          "rgb_sha256": "e1e682572b22f567a82f2add498eeff30bad30dc074282688dbb582f57c724d6"
+        },
+        {
+          "sign": 1,
+          "arm": "main",
+          "player": [
+            272,
+            256
+          ],
+          "goal": [
+            224,
+            256
+          ],
+          "label": "hold ArrowLeft",
+          "rgb_sha256": "bf432c77c1945069df04895f3b50487d786dbc17684f57c522599fcd096b568c"
+        },
+        {
+          "sign": 1,
+          "arm": "outward",
+          "player": [
+            368,
+            256
+          ],
+          "goal": [
+            224,
+            256
+          ],
+          "label": "hold ArrowLeft",
+          "rgb_sha256": "447d4cc2ee66dde1e10c1155f8221f5d2d0b06fdcf80a99e01e8dc5ce2c76669"
+        }
+      ]
+    },
+    {
+      "seed": 305,
+      "style": 3,
+      "d": 56,
+      "fixed_role": "player",
+      "anchor": 432,
+      "y": 224,
+      "decoration": [
+        512,
+        416,
+        1
+      ],
+      "scenes": [
+        {
+          "sign": -1,
+          "arm": "main",
+          "player": [
+            432,
+            224
+          ],
+          "goal": [
+            376,
+            224
+          ],
+          "label": "hold ArrowLeft",
+          "rgb_sha256": "68caf6f753681103336c762736d957e199b2da42913d2984df34d7d51e9e6c7b"
+        },
+        {
+          "sign": -1,
+          "arm": "outward",
+          "player": [
+            432,
+            224
+          ],
+          "goal": [
+            264,
+            224
+          ],
+          "label": "hold ArrowLeft",
+          "rgb_sha256": "5e34754466738a4c25e2aa316d6fe115ad4e4e323e6bb71d172d5d1938617588"
+        },
+        {
+          "sign": 1,
+          "arm": "main",
+          "player": [
+            432,
+            224
+          ],
+          "goal": [
+            488,
+            224
+          ],
+          "label": "hold ArrowRight",
+          "rgb_sha256": "b321e50438d0b663fa79c662d25be30a02411664884fd37a44c1514b19547e57"
+        },
+        {
+          "sign": 1,
+          "arm": "outward",
+          "player": [
+            432,
+            224
+          ],
+          "goal": [
+            600,
+            224
+          ],
+          "label": "hold ArrowRight",
+          "rgb_sha256": "3aefb723e4c28857da50bb6e8e4fd626e21cbc18b151b9a3ae439a39e76b3e18"
+        }
+      ]
+    },
+    {
+      "seed": 306,
+      "style": 3,
+      "d": 56,
+      "fixed_role": "goal",
+      "anchor": 320,
+      "y": 256,
+      "decoration": [
+        64,
+        64,
+        0
+      ],
+      "scenes": [
+        {
+          "sign": -1,
+          "arm": "main",
+          "player": [
+            264,
+            256
+          ],
+          "goal": [
+            320,
+            256
+          ],
+          "label": "hold ArrowRight",
+          "rgb_sha256": "79b81a0c59bcd4d5fd4a93885817ca7f7fea82222905566f5d63f2914f6d48c3"
+        },
+        {
+          "sign": -1,
+          "arm": "outward",
+          "player": [
+            152,
+            256
+          ],
+          "goal": [
+            320,
+            256
+          ],
+          "label": "hold ArrowRight",
+          "rgb_sha256": "5dc882fffeca1cf307b9d35998f9e5e4910b34a521a6b8a3da1405672354999f"
+        },
+        {
+          "sign": 1,
+          "arm": "main",
+          "player": [
+            376,
+            256
+          ],
+          "goal": [
+            320,
+            256
+          ],
+          "label": "hold ArrowLeft",
+          "rgb_sha256": "40db0894c8d94aeff3b15c40fb18402046ba61338d907df39b3ced482213d8d2"
+        },
+        {
+          "sign": 1,
+          "arm": "outward",
+          "player": [
+            488,
+            256
+          ],
+          "goal": [
+            320,
+            256
+          ],
+          "label": "hold ArrowLeft",
+          "rgb_sha256": "9a6cbf6a5fcdc0f0f85aeb93e6528d82be2808efe40e16115cef278ec1441e49"
+        }
+      ]
+    },
+    {
+      "seed": 307,
+      "style": 4,
+      "d": 48,
+      "fixed_role": "player",
+      "anchor": 224,
+      "y": 256,
+      "decoration": [
+        448,
+        64,
+        1
+      ],
+      "scenes": [
+        {
+          "sign": -1,
+          "arm": "main",
+          "player": [
+            224,
+            256
+          ],
+          "goal": [
+            176,
+            256
+          ],
+          "label": "hold ArrowLeft",
+          "rgb_sha256": "5d4bfb5d5f158b02a328d9f57a38c1de78b1da5fdc4bbed40cb2e3cef9e5993d"
+        },
+        {
+          "sign": -1,
+          "arm": "outward",
+          "player": [
+            224,
+            256
+          ],
+          "goal": [
+            80,
+            256
+          ],
+          "label": "hold ArrowLeft",
+          "rgb_sha256": "dd5bf1ebd522f183209f6f25b61c2c3c2163945cb2b89ec996cb6f317d9ed123"
+        },
+        {
+          "sign": 1,
+          "arm": "main",
+          "player": [
+            224,
+            256
+          ],
+          "goal": [
+            272,
+            256
+          ],
+          "label": "hold ArrowRight",
+          "rgb_sha256": "391f7ba890d60b76dfa51fcc509563b609388700bab339c41e2d67cd6ce8f834"
+        },
+        {
+          "sign": 1,
+          "arm": "outward",
+          "player": [
+            224,
+            256
+          ],
+          "goal": [
+            368,
+            256
+          ],
+          "label": "hold ArrowRight",
+          "rgb_sha256": "d9b21011de12b4e71a8c6878ddda112da5be54ee192c5d689547e8737a19fc3a"
+        }
+      ]
+    },
+    {
+      "seed": 308,
+      "style": 4,
+      "d": 48,
+      "fixed_role": "goal",
+      "anchor": 416,
+      "y": 240,
+      "decoration": [
+        512,
+        416,
+        1
+      ],
+      "scenes": [
+        {
+          "sign": -1,
+          "arm": "main",
+          "player": [
+            368,
+            240
+          ],
+          "goal": [
+            416,
+            240
+          ],
+          "label": "hold ArrowRight",
+          "rgb_sha256": "1c23c82deaff1bcc4964929abbd8ef248e5f26f713d6843486d416fc0a92c418"
+        },
+        {
+          "sign": -1,
+          "arm": "outward",
+          "player": [
+            272,
+            240
+          ],
+          "goal": [
+            416,
+            240
+          ],
+          "label": "hold ArrowRight",
+          "rgb_sha256": "8da00ab2fe87c4b00a96a0f6b94ed92849f1fe544f975cb8274cf978500ca961"
+        },
+        {
+          "sign": 1,
+          "arm": "main",
+          "player": [
+            464,
+            240
+          ],
+          "goal": [
+            416,
+            240
+          ],
+          "label": "hold ArrowLeft",
+          "rgb_sha256": "bd953e9fba7f57ca47f347b51ac3a2ea45f0199b2fa903cfd9600dd22ede6888"
+        },
+        {
+          "sign": 1,
+          "arm": "outward",
+          "player": [
+            560,
+            240
+          ],
+          "goal": [
+            416,
+            240
+          ],
+          "label": "hold ArrowLeft",
+          "rgb_sha256": "d2839e775bd58565fb097ec343db69d2f05b376cd72813a07a0bc2fafc635a1c"
+        }
+      ]
+    }
+  ],
+  "scope": "prospective exploratory depth diagnostic; independent new seed images"
+}

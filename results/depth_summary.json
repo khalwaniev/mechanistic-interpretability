@@ -1,0 +1,968 @@
+{
+  "scope": "exploratory descriptive seed-cluster bootstrap, not confirmatory or multiplicity-adjusted",
+  "depths": {
+    "47": {
+      "pooled": {
+        "A": {
+          "mean": 0.4453258176298994,
+          "seed_cluster_bootstrap_95": [
+            0.3717502477606114,
+            0.5189013874991873
+          ],
+          "n_origins": 8
+        },
+        "N": {
+          "mean": -0.12391674925353735,
+          "seed_cluster_bootstrap_95": [
+            -0.18587512388030647,
+            -0.06583077304094187
+          ],
+          "n_origins": 8
+        },
+        "U": {
+          "mean": 0.1471511397385754,
+          "seed_cluster_bootstrap_95": [
+            0.12004435083936466,
+            0.1742579286377865
+          ],
+          "n_origins": 8
+        },
+        "D": {
+          "mean": 0.5692425668834368,
+          "seed_cluster_bootstrap_95": [
+            0.45694301287241834,
+            0.6737973240661088
+          ],
+          "n_origins": 8
+        },
+        "Q": {
+          "mean": 0.298174677891324,
+          "seed_cluster_bootstrap_95": [
+            0.2381525024716425,
+            0.37368644696769787
+          ],
+          "n_origins": 8
+        },
+        "clean_full_gap": {
+          "mean": 8.453445738139752,
+          "seed_cluster_bootstrap_95": [
+            7.6286248759208934,
+            9.33248017815703
+          ],
+          "n_origins": 8
+        },
+        "target_full_gap": {
+          "mean": 8.008119920509852,
+          "seed_cluster_bootstrap_95": [
+            7.144575074149263,
+            8.922102756215043
+          ],
+          "n_origins": 8
+        },
+        "transfer": {
+          "self": {
+            "count": 0,
+            "assigned": 16
+          },
+          "target": {
+            "count": 0,
+            "assigned": 16
+          },
+          "nuisance": {
+            "count": 0,
+            "assigned": 16
+          },
+          "rand_plus": {
+            "count": 0,
+            "assigned": 16
+          },
+          "rand_minus": {
+            "count": 0,
+            "assigned": 16
+          }
+        }
+      },
+      "left_donor": {
+        "A": {
+          "mean": 0.7512452923495692,
+          "seed_cluster_bootstrap_95": [
+            0.611838949439339,
+            0.882906838431452
+          ],
+          "n_origins": 8
+        },
+        "N": {
+          "mean": -0.17038553022361436,
+          "seed_cluster_bootstrap_95": [
+            -0.22459910802203753,
+            -0.1239167492535369
+          ],
+          "n_origins": 8
+        },
+        "U": {
+          "mean": 0.12004435083936493,
+          "seed_cluster_bootstrap_95": [
+            0.08132036669763432,
+            0.16651313180944127
+          ],
+          "n_origins": 8
+        },
+        "D": {
+          "mean": 0.9216308225731835,
+          "seed_cluster_bootstrap_95": [
+            0.7589900891779156,
+            1.0532923686550666
+          ],
+          "n_origins": 8
+        },
+        "Q": {
+          "mean": 0.6312009415102042,
+          "seed_cluster_bootstrap_95": [
+            0.5034117938424946,
+            0.7473728939353952
+          ],
+          "n_origins": 8
+        },
+        "clean_full_gap": {
+          "mean": 8.697406838232652,
+          "seed_cluster_bootstrap_95": [
+            7.806755202972854,
+            9.642272051290874
+          ],
+          "n_origins": 8
+        },
+        "target_full_gap": {
+          "mean": 7.946161545883083,
+          "seed_cluster_bootstrap_95": [
+            7.016785926481553,
+            8.929750743083037
+          ],
+          "n_origins": 8
+        },
+        "transfer": {
+          "self": {
+            "count": 0,
+            "assigned": 8
+          },
+          "target": {
+            "count": 0,
+            "assigned": 8
+          },
+          "nuisance": {
+            "count": 0,
+            "assigned": 8
+          },
+          "rand_plus": {
+            "count": 0,
+            "assigned": 8
+          },
+          "rand_minus": {
+            "count": 0,
+            "assigned": 8
+          }
+        }
+      },
+      "right_donor": {
+        "A": {
+          "mean": 0.13940634291022969,
+          "seed_cluster_bootstrap_95": [
+            0.046468780970077006,
+            0.2323439048503828
+          ],
+          "n_origins": 8
+        },
+        "N": {
+          "mean": -0.07744796828346034,
+          "seed_cluster_bootstrap_95": [
+            -0.20910951436534342,
+            0.030979187313384893
+          ],
+          "n_origins": 8
+        },
+        "U": {
+          "mean": 0.17425792863778589,
+          "seed_cluster_bootstrap_95": [
+            0.14715113973857485,
+            0.19749231912282394
+          ],
+          "n_origins": 8
+        },
+        "D": {
+          "mean": 0.21685431119369003,
+          "seed_cluster_bootstrap_95": [
+            0.06195837462676801,
+            0.37949504458895733
+          ],
+          "n_origins": 8
+        },
+        "Q": {
+          "mean": -0.0348515857275562,
+          "seed_cluster_bootstrap_95": [
+            -0.13166154608188219,
+            0.06195837462676935
+          ],
+          "n_origins": 8
+        },
+        "clean_full_gap": {
+          "mean": 8.20948463804685,
+          "seed_cluster_bootstrap_95": [
+            7.365301783757127,
+            9.092391476478305
+          ],
+          "n_origins": 8
+        },
+        "target_full_gap": {
+          "mean": 8.07007829513662,
+          "seed_cluster_bootstrap_95": [
+            7.241385034503589,
+            8.937495539911382
+          ],
+          "n_origins": 8
+        },
+        "transfer": {
+          "self": {
+            "count": 0,
+            "assigned": 8
+          },
+          "target": {
+            "count": 0,
+            "assigned": 8
+          },
+          "nuisance": {
+            "count": 0,
+            "assigned": 8
+          },
+          "rand_plus": {
+            "count": 0,
+            "assigned": 8
+          },
+          "rand_minus": {
+            "count": 0,
+            "assigned": 8
+          }
+        }
+      },
+      "directional_difference": {
+        "A": {
+          "mean": 0.6118389494393395,
+          "seed_cluster_bootstrap_95": [
+            0.44145341921572445,
+            0.7977140733196457
+          ],
+          "n_origins": 8
+        },
+        "D": {
+          "mean": 0.7047765113794935,
+          "seed_cluster_bootstrap_95": [
+            0.4879222001858039,
+            0.9293756194015304
+          ],
+          "n_origins": 8
+        },
+        "Q": {
+          "mean": 0.6660525272377604,
+          "seed_cluster_bootstrap_95": [
+            0.49179459859997376,
+            0.8364380574613752
+          ],
+          "n_origins": 8
+        },
+        "target_full_gap": {
+          "mean": -0.1239167492535369,
+          "seed_cluster_bootstrap_95": [
+            -0.5421357779842255,
+            0.28655748264880576
+          ],
+          "n_origins": 8
+        }
+      },
+      "target_trajectory": {
+        "55": {
+          "projection_fraction": {
+            "mean": 0.13512616356135265,
+            "seed_cluster_bootstrap_95": [
+              0.11412831960588124,
+              0.1543722657966839
+            ],
+            "n_origins": 8
+          },
+          "orthogonal_norm": {
+            "mean": 24.395911630950366,
+            "seed_cluster_bootstrap_95": [
+              21.117033664861626,
+              27.787703777007646
+            ],
+            "n_origins": 8
+          },
+          "donor_distance": {
+            "mean": 73.94533846865299,
+            "seed_cluster_bootstrap_95": [
+              64.57298433916696,
+              84.56256196858332
+            ],
+            "n_origins": 8
+          }
+        },
+        "63": {
+          "projection_fraction": {
+            "mean": 0.02021737716932152,
+            "seed_cluster_bootstrap_95": [
+              0.007449056870110336,
+              0.032756487344363816
+            ],
+            "n_origins": 8
+          },
+          "orthogonal_norm": {
+            "mean": 39.604853183503295,
+            "seed_cluster_bootstrap_95": [
+              33.66577663501119,
+              46.14943104643889
+            ],
+            "n_origins": 8
+          },
+          "donor_distance": {
+            "mean": 250.41915564907157,
+            "seed_cluster_bootstrap_95": [
+              207.20765816730122,
+              304.14482559720057
+            ],
+            "n_origins": 8
+          }
+        },
+        "readout": {
+          "projection_fraction": {
+            "mean": 0.041171850129412796,
+            "seed_cluster_bootstrap_95": [
+              0.032872369503169546,
+              0.050054296501926374
+            ],
+            "n_origins": 8
+          },
+          "orthogonal_norm": {
+            "mean": 5.407869101762186,
+            "seed_cluster_bootstrap_95": [
+              5.099915837231312,
+              5.761198604796284
+            ],
+            "n_origins": 8
+          },
+          "donor_distance": {
+            "mean": 36.683026715891856,
+            "seed_cluster_bootstrap_95": [
+              34.34475993097009,
+              39.09956253926926
+            ],
+            "n_origins": 8
+          }
+        }
+      }
+    },
+    "55": {
+      "pooled": {
+        "A": {
+          "mean": 5.49880574812572,
+          "seed_cluster_bootstrap_95": [
+            4.991521555869053,
+            5.998345143554043
+          ],
+          "n_origins": 8
+        },
+        "N": {
+          "mean": -1.370829038617257,
+          "seed_cluster_bootstrap_95": [
+            -1.7967928641762927,
+            -0.933248017815703
+          ],
+          "n_origins": 8
+        },
+        "U": {
+          "mean": 0.22266290881495004,
+          "seed_cluster_bootstrap_95": [
+            0.16457693260235462,
+            0.2865574826488047
+          ],
+          "n_origins": 8
+        },
+        "D": {
+          "mean": 6.869634786742977,
+          "seed_cluster_bootstrap_95": [
+            6.633418483478421,
+            7.125213082078398
+          ],
+          "n_origins": 8
+        },
+        "Q": {
+          "mean": 5.276142839310769,
+          "seed_cluster_bootstrap_95": [
+            4.805646431988746,
+            5.7582564418753135
+          ],
+          "n_origins": 8
+        },
+        "clean_full_gap": {
+          "mean": 8.453445738139752,
+          "seed_cluster_bootstrap_95": [
+            7.6286248759208934,
+            9.33248017815703
+          ],
+          "n_origins": 8
+        },
+        "target_full_gap": {
+          "mean": 2.9546399900140314,
+          "seed_cluster_bootstrap_95": [
+            2.478334985070747,
+            3.4890309711699112
+          ],
+          "n_origins": 8
+        },
+        "transfer": {
+          "self": {
+            "count": 0,
+            "assigned": 16
+          },
+          "target": {
+            "count": 0,
+            "assigned": 16
+          },
+          "nuisance": {
+            "count": 0,
+            "assigned": 16
+          },
+          "rand_plus": {
+            "count": 0,
+            "assigned": 16
+          },
+          "rand_minus": {
+            "count": 0,
+            "assigned": 16
+          }
+        }
+      },
+      "left_donor": {
+        "A": {
+          "mean": 4.3215966302171145,
+          "seed_cluster_bootstrap_95": [
+            3.787205649061235,
+            4.917945985999763
+          ],
+          "n_origins": 8
+        },
+        "N": {
+          "mean": -1.9749231912282519,
+          "seed_cluster_bootstrap_95": [
+            -2.3699078294739033,
+            -1.5721937561542547
+          ],
+          "n_origins": 8
+        },
+        "U": {
+          "mean": 0.18200272546613316,
+          "seed_cluster_bootstrap_95": [
+            0.12778914766771066,
+            0.22847150643621006
+          ],
+          "n_origins": 8
+        },
+        "D": {
+          "mean": 6.296519821445367,
+          "seed_cluster_bootstrap_95": [
+            5.948003964169794,
+            6.676014866034324
+          ],
+          "n_origins": 8
+        },
+        "Q": {
+          "mean": 4.139593904750981,
+          "seed_cluster_bootstrap_95": [
+            3.597458126766755,
+            4.735943260533629
+          ],
+          "n_origins": 8
+        },
+        "clean_full_gap": {
+          "mean": 8.697406838232652,
+          "seed_cluster_bootstrap_95": [
+            7.806755202972854,
+            9.642272051290874
+          ],
+          "n_origins": 8
+        },
+        "target_full_gap": {
+          "mean": 4.375810208015538,
+          "seed_cluster_bootstrap_95": [
+            3.7639712585761975,
+            5.018628344768263
+          ],
+          "n_origins": 8
+        },
+        "transfer": {
+          "self": {
+            "count": 0,
+            "assigned": 8
+          },
+          "target": {
+            "count": 0,
+            "assigned": 8
+          },
+          "nuisance": {
+            "count": 0,
+            "assigned": 8
+          },
+          "rand_plus": {
+            "count": 0,
+            "assigned": 8
+          },
+          "rand_minus": {
+            "count": 0,
+            "assigned": 8
+          }
+        }
+      },
+      "right_donor": {
+        "A": {
+          "mean": 6.6760148660343255,
+          "seed_cluster_bootstrap_95": [
+            6.118389494393407,
+            7.202661050361858
+          ],
+          "n_origins": 8
+        },
+        "N": {
+          "mean": -0.7667348860062619,
+          "seed_cluster_bootstrap_95": [
+            -1.3166154608188338,
+            -0.22459910802203642
+          ],
+          "n_origins": 8
+        },
+        "U": {
+          "mean": 0.2633230921637669,
+          "seed_cluster_bootstrap_95": [
+            0.17038553022361402,
+            0.3678778493464393
+          ],
+          "n_origins": 8
+        },
+        "D": {
+          "mean": 7.442749752040587,
+          "seed_cluster_bootstrap_95": [
+            7.218150644018551,
+            7.63636967274924
+          ],
+          "n_origins": 8
+        },
+        "Q": {
+          "mean": 6.4126917738705576,
+          "seed_cluster_bootstrap_95": [
+            5.90540758161389,
+            6.881251981985496
+          ],
+          "n_origins": 8
+        },
+        "clean_full_gap": {
+          "mean": 8.20948463804685,
+          "seed_cluster_bootstrap_95": [
+            7.365301783757127,
+            9.092391476478305
+          ],
+          "n_origins": 8
+        },
+        "target_full_gap": {
+          "mean": 1.5334697720125248,
+          "seed_cluster_bootstrap_95": [
+            1.1384851337668747,
+            1.9826679880565976
+          ],
+          "n_origins": 8
+        },
+        "transfer": {
+          "self": {
+            "count": 0,
+            "assigned": 8
+          },
+          "target": {
+            "count": 0,
+            "assigned": 8
+          },
+          "nuisance": {
+            "count": 0,
+            "assigned": 8
+          },
+          "rand_plus": {
+            "count": 0,
+            "assigned": 8
+          },
+          "rand_minus": {
+            "count": 0,
+            "assigned": 8
+          }
+        }
+      },
+      "directional_difference": {
+        "A": {
+          "mean": -2.3544182358172105,
+          "seed_cluster_bootstrap_95": [
+            -2.827044462267032,
+            -1.8974752229447904
+          ],
+          "n_origins": 8
+        },
+        "D": {
+          "mean": -1.1462299305952206,
+          "seed_cluster_bootstrap_95": [
+            -1.4792561942141016,
+            -0.8209484638046864
+          ],
+          "n_origins": 8
+        },
+        "Q": {
+          "mean": -2.2730978691195767,
+          "seed_cluster_bootstrap_95": [
+            -2.7339132804061705,
+            -1.7967928641762927
+          ],
+          "n_origins": 8
+        },
+        "target_full_gap": {
+          "mean": 2.8423404360030133,
+          "seed_cluster_bootstrap_95": [
+            2.470590188242401,
+            3.1521323091368565
+          ],
+          "n_origins": 8
+        }
+      },
+      "target_trajectory": {
+        "63": {
+          "projection_fraction": {
+            "mean": 0.5099911002994345,
+            "seed_cluster_bootstrap_95": [
+              0.42917480737651126,
+              0.6052350254189427
+            ],
+            "n_origins": 8
+          },
+          "orthogonal_norm": {
+            "mean": 89.3800997622533,
+            "seed_cluster_bootstrap_95": [
+              79.10265012664004,
+              101.34158790198529
+            ],
+            "n_origins": 8
+          },
+          "donor_distance": {
+            "mean": 146.85636374231558,
+            "seed_cluster_bootstrap_95": [
+              141.3137591115152,
+              152.5414542937031
+            ],
+            "n_origins": 8
+          }
+        },
+        "readout": {
+          "projection_fraction": {
+            "mean": 0.45315907310057935,
+            "seed_cluster_bootstrap_95": [
+              0.4104879264664857,
+              0.5023897722407247
+            ],
+            "n_origins": 8
+          },
+          "orthogonal_norm": {
+            "mean": 14.515096317017077,
+            "seed_cluster_bootstrap_95": [
+              13.821977152386394,
+              15.138307017251813
+            ],
+            "n_origins": 8
+          },
+          "donor_distance": {
+            "mean": 25.462865245497547,
+            "seed_cluster_bootstrap_95": [
+              23.311585007283476,
+              27.77796244303523
+            ],
+            "n_origins": 8
+          }
+        }
+      }
+    },
+    "63": {
+      "pooled": {
+        "A": {
+          "mean": 16.906891476279505,
+          "seed_cluster_bootstrap_95": [
+            15.257249751841787,
+            18.664960356314065
+          ],
+          "n_origins": 8
+        },
+        "N": {
+          "mean": -1.7387068879636955,
+          "seed_cluster_bootstrap_95": [
+            -2.412601021990159,
+            -1.0649095638975865
+          ],
+          "n_origins": 8
+        },
+        "U": {
+          "mean": 0.5769873637117837,
+          "seed_cluster_bootstrap_95": [
+            0.46468780970076523,
+            0.6718611248590229
+          ],
+          "n_origins": 8
+        },
+        "D": {
+          "mean": 18.6455983642432,
+          "seed_cluster_bootstrap_95": [
+            17.557454409860576,
+            19.830649088940504
+          ],
+          "n_origins": 8
+        },
+        "Q": {
+          "mean": 16.32990411256772,
+          "seed_cluster_bootstrap_95": [
+            14.674453790508743,
+            18.062802402910158
+          ],
+          "n_origins": 8
+        },
+        "clean_full_gap": {
+          "mean": 8.453445738139752,
+          "seed_cluster_bootstrap_95": [
+            7.6286248759208934,
+            9.33248017815703
+          ],
+          "n_origins": 8
+        },
+        "target_full_gap": {
+          "mean": -7.493090931424837,
+          "seed_cluster_bootstrap_95": [
+            -8.647065658848405,
+            -6.389360573425167
+          ],
+          "n_origins": 8
+        },
+        "transfer": {
+          "self": {
+            "count": 0,
+            "assigned": 16
+          },
+          "target": {
+            "count": 16,
+            "assigned": 16
+          },
+          "nuisance": {
+            "count": 0,
+            "assigned": 16
+          },
+          "rand_plus": {
+            "count": 0,
+            "assigned": 16
+          },
+          "rand_minus": {
+            "count": 0,
+            "assigned": 16
+          }
+        }
+      },
+      "left_donor": {
+        "A": {
+          "mean": 16.906891476279505,
+          "seed_cluster_bootstrap_95": [
+            15.257249751841787,
+            18.664960356314065
+          ],
+          "n_origins": 8
+        },
+        "N": {
+          "mean": -2.625486124809323,
+          "seed_cluster_bootstrap_95": [
+            -3.32251783936047,
+            -1.951688800743213
+          ],
+          "n_origins": 8
+        },
+        "U": {
+          "mean": 0.4453258176299003,
+          "seed_cluster_bootstrap_95": [
+            0.3136642715480169,
+            0.5963493557826484
+          ],
+          "n_origins": 8
+        },
+        "D": {
+          "mean": 19.532377601088825,
+          "seed_cluster_bootstrap_95": [
+            18.293210108553453,
+            20.81801387459428
+          ],
+          "n_origins": 8
+        },
+        "Q": {
+          "mean": 16.461565658649604,
+          "seed_cluster_bootstrap_95": [
+            14.835158324696923,
+            18.146058968814877
+          ],
+          "n_origins": 8
+        },
+        "clean_full_gap": {
+          "mean": 8.697406838232652,
+          "seed_cluster_bootstrap_95": [
+            7.806755202972854,
+            9.642272051290874
+          ],
+          "n_origins": 8
+        },
+        "target_full_gap": {
+          "mean": -8.139781466591735,
+          "seed_cluster_bootstrap_95": [
+            -9.069157085993265,
+            -7.272170601896267
+          ],
+          "n_origins": 8
+        },
+        "transfer": {
+          "self": {
+            "count": 0,
+            "assigned": 8
+          },
+          "target": {
+            "count": 8,
+            "assigned": 8
+          },
+          "nuisance": {
+            "count": 0,
+            "assigned": 8
+          },
+          "rand_plus": {
+            "count": 0,
+            "assigned": 8
+          },
+          "rand_minus": {
+            "count": 0,
+            "assigned": 8
+          }
+        }
+      },
+      "right_donor": {
+        "A": {
+          "mean": 16.906891476279505,
+          "seed_cluster_bootstrap_95": [
+            15.257249751841787,
+            18.664960356314065
+          ],
+          "n_origins": 8
+        },
+        "N": {
+          "mean": -0.8519276511180685,
+          "seed_cluster_bootstrap_95": [
+            -1.6186625371243308,
+            -0.09293756194015179
+          ],
+          "n_origins": 8
+        },
+        "U": {
+          "mean": 0.708648909793667,
+          "seed_cluster_bootstrap_95": [
+            0.5382633795700537,
+            0.8867792368456271
+          ],
+          "n_origins": 8
+        },
+        "D": {
+          "mean": 17.758819127397572,
+          "seed_cluster_bootstrap_95": [
+            16.759740336540926,
+            18.88200828742846
+          ],
+          "n_origins": 8
+        },
+        "Q": {
+          "mean": 16.198242566485835,
+          "seed_cluster_bootstrap_95": [
+            14.490514865835525,
+            18.01439742273299
+          ],
+          "n_origins": 8
+        },
+        "clean_full_gap": {
+          "mean": 8.20948463804685,
+          "seed_cluster_bootstrap_95": [
+            7.365301783757127,
+            9.092391476478305
+          ],
+          "n_origins": 8
+        },
+        "target_full_gap": {
+          "mean": -6.846400396257939,
+          "seed_cluster_bootstrap_95": [
+            -8.302422199987003,
+            -5.397929769436515
+          ],
+          "n_origins": 8
+        },
+        "transfer": {
+          "self": {
+            "count": 0,
+            "assigned": 8
+          },
+          "target": {
+            "count": 8,
+            "assigned": 8
+          },
+          "nuisance": {
+            "count": 0,
+            "assigned": 8
+          },
+          "rand_plus": {
+            "count": 0,
+            "assigned": 8
+          },
+          "rand_minus": {
+            "count": 0,
+            "assigned": 8
+          }
+        }
+      },
+      "directional_difference": {
+        "A": {
+          "mean": 0.0,
+          "seed_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "n_origins": 8
+        },
+        "D": {
+          "mean": 1.7735584736912537,
+          "seed_cluster_bootstrap_95": [
+            1.2391674925353744,
+            2.276970267533749
+          ],
+          "n_origins": 8
+        },
+        "Q": {
+          "mean": 0.26332309216376726,
+          "seed_cluster_bootstrap_95": [
+            0.030979187313384227,
+            0.5189013874991881
+          ],
+          "n_origins": 8
+        },
+        "target_full_gap": {
+          "mean": -1.293381070333796,
+          "seed_cluster_bootstrap_95": [
+            -2.2072670960786342,
+            -0.3794950445889581
+          ],
+          "n_origins": 8
+        }
+      },
+      "target_trajectory": {}
+    }
+  }
+}

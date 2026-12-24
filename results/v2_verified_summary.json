@@ -1,0 +1,244 @@
+{
+  "gates": {
+    "qualification_parity": {
+      "passed": true,
+      "pairs": 7,
+      "max_centered_drift": 0.0,
+      "max_margin_drift": 0.0
+    },
+    "dev_competence": {
+      "passed": true
+    },
+    "site_selection": {
+      "passed": true
+    },
+    "dev_validation": {
+      "passed": true
+    },
+    "dev_self": {
+      "passed": true,
+      "pairs": 16,
+      "max_centered_drift": 0.0,
+      "max_margin_drift": 0.0
+    },
+    "readout": {
+      "passed": true,
+      "pairs": 16,
+      "max_centered_drift": 0.0,
+      "max_margin_drift": 0.0
+    },
+    "confirmation_competence": {
+      "passed": true
+    },
+    "confirmation_self": {
+      "passed": true,
+      "pairs": 48,
+      "max_centered_drift": 0.0,
+      "max_margin_drift": 0.0
+    }
+  },
+  "forward_counts": {
+    "qualification": {
+      "attempted": 13,
+      "completed": 13
+    },
+    "dev_clean": {
+      "attempted": 32,
+      "completed": 32
+    },
+    "dev_select": {
+      "attempted": 48,
+      "completed": 48
+    },
+    "dev_validate": {
+      "attempted": 16,
+      "completed": 16
+    },
+    "dev_self": {
+      "attempted": 16,
+      "completed": 16
+    },
+    "readout": {
+      "attempted": 16,
+      "completed": 16
+    },
+    "confirmation": {
+      "attempted": 336,
+      "completed": 336
+    }
+  },
+  "total_attempted": 477,
+  "total_completed": 477,
+  "classification": "ledger gates pass; NPZ fingerprint verification pending",
+  "ledger_verdict": "local donor-consistent control-specific margin effect",
+  "confirmatory_verdict": null,
+  "artifact_inventory": {
+    "present_verified": 16,
+    "npz_checked": [],
+    "scope": "ledger and included artifacts only",
+    "missing_npz_count": 135
+  },
+  "site_selection": {
+    "winner": 47,
+    "scores": {
+      "15": {
+        "score": -0.04646878097007656,
+        "directions": {
+          "-1": -4.440892098500626e-16,
+          "1": -0.09293756194015268
+        },
+        "passed": false
+      },
+      "31": {
+        "score": 0.00774479682834639,
+        "directions": {
+          "-1": 0.01548959365669278,
+          "1": 0.0
+        },
+        "passed": false
+      },
+      "47": {
+        "score": 0.5886045589543025,
+        "directions": {
+          "-1": 1.1152507432818366,
+          "1": 0.06195837462676845
+        },
+        "passed": true
+      }
+    }
+  },
+  "dev_validation": {
+    "score": 0.5498805748125712,
+    "directions": {
+      "-1": 0.9913339940282988,
+      "1": 0.10842715559684368
+    },
+    "passed": true
+  },
+  "competence": {
+    "seeds": 24,
+    "signs": 24,
+    "argmax": 24,
+    "nuisance": 48
+  },
+  "confirmation": {
+    "verdict": "local donor-consistent control-specific margin effect",
+    "positive": true,
+    "action_transfer": false,
+    "results": {
+      "D": {
+        "mean": 0.6002217541968218,
+        "interval": [
+          0.5563345721695274,
+          0.6453997356955075
+        ]
+      },
+      "Q": {
+        "mean": 0.2749402874062858,
+        "interval": [
+          0.23234390485038253,
+          0.31560047075510245
+        ]
+      },
+      "flip_n": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "flip_u": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "direction_means": {
+      "-1": {
+        "A": 0.7796428807201727,
+        "N": -0.1807119259947422,
+        "U": 0.15231433762413993,
+        "D": 0.960354806714915,
+        "Q": 0.6273285430960328
+      },
+      "1": {
+        "A": 0.11359035348240876,
+        "N": -0.12649834819631992,
+        "U": 0.19103832176587002,
+        "D": 0.24008870167872867,
+        "Q": -0.07744796828346127
+      }
+    },
+    "roles": {
+      "player": {
+        "A": 0.45436141392963686,
+        "N": -0.20910951436534453,
+        "U": 0.20007391806560704,
+        "D": 0.6634709282949814,
+        "Q": 0.2542874958640298
+      },
+      "goal": {
+        "A": 0.43887182027294463,
+        "N": -0.0981007598257176,
+        "U": 0.1432787413244029,
+        "D": 0.5369725800986622,
+        "Q": 0.2955930789485417
+      }
+    },
+    "styles": {
+      "1": {
+        "A": 0.4182190287306888,
+        "N": -0.2633230921637673,
+        "U": 0.12391674925353773,
+        "D": 0.6815421208944561,
+        "Q": 0.29430227947715104
+      },
+      "2": {
+        "A": 0.44919821604407345,
+        "N": -0.1032639577112809,
+        "U": 0.22201750907925474,
+        "D": 0.5524621737553543,
+        "Q": 0.2271807069648187
+      },
+      "3": {
+        "A": 0.4750142054718922,
+        "N": -0.07228477039789756,
+        "U": 0.16780393128083157,
+        "D": 0.5472989758697898,
+        "Q": 0.3072102741910607
+      },
+      "4": {
+        "A": 0.4440350181585086,
+        "N": -0.17554872810917846,
+        "U": 0.1729671291663959,
+        "D": 0.6195837462676871,
+        "Q": 0.2710678889921127
+      }
+    },
+    "leave_one_style_out": {
+      "1": 0.5731149652976105,
+      "2": 0.6161416143439777,
+      "3": 0.6178626803058326,
+      "4": 0.5937677568398667
+    },
+    "unrelated_winners": {
+      "self": 0,
+      "target": 0,
+      "nuisance": 0,
+      "rand_plus": 0,
+      "rand_minus": 0
+    },
+    "donor_action_flips": {
+      "self": 0,
+      "target": 0,
+      "nuisance": 0,
+      "rand_plus": 0,
+      "rand_minus": 0
+    }
+  },
+  "source_commit": "d7c2d0bc577bc76cd9471cccab9bd0074dc8357d",
+  "bundle_sha256": "28b805b39fa897af39e174586cdd748dbcd5314906e0a20d3f676038bcf24444",
+  "supplied_archive_sha256": "16a716b4286e5f416306b7419eb4f0d357f9e535fefefafcdb038db4b6bc8c9e"
+}

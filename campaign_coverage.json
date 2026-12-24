@@ -1,0 +1,131 @@
+{
+  "scope": "18 cells; six completed synthetic DEV screens, zero native performance bottlenecks confirmed; post-hoc direction not primary hold competence.",
+  "cells": [
+    {
+      "agent": "drex",
+      "category": "pixel_intake",
+      "empirical_status": "completed synthetic DEV; native unmeasured",
+      "evidence": "Drex 24/24 strict holds; all 6 paired origins correct",
+      "native_bottleneck_confirmed": false
+    },
+    {
+      "agent": "drex",
+      "category": "temporal_aliasing",
+      "empirical_status": "unmeasured",
+      "evidence": null,
+      "native_bottleneck_confirmed": false
+    },
+    {
+      "agent": "drex",
+      "category": "semantic_decision",
+      "empirical_status": "completed synthetic DEV; native unmeasured",
+      "evidence": "Drex 24/24 strict holds; all 6 paired origins correct",
+      "native_bottleneck_confirmed": false
+    },
+    {
+      "agent": "drex",
+      "category": "prediction_planning",
+      "empirical_status": "unmeasured",
+      "evidence": null,
+      "native_bottleneck_confirmed": false
+    },
+    {
+      "agent": "drex",
+      "category": "memory_transfer",
+      "empirical_status": "unmeasured",
+      "evidence": null,
+      "native_bottleneck_confirmed": false
+    },
+    {
+      "agent": "drex",
+      "category": "action_native_policy",
+      "empirical_status": "completed synthetic DEV; native unmeasured",
+      "evidence": "Drex 24/24 strict holds; all 6 paired origins correct",
+      "native_bottleneck_confirmed": false
+    },
+    {
+      "agent": "gemma",
+      "category": "pixel_intake",
+      "empirical_status": "completed synthetic DEV; native unmeasured",
+      "evidence": "Gemma 0/24 strict holds (all stock taps); 22/24 exploratory direction-only",
+      "native_bottleneck_confirmed": false
+    },
+    {
+      "agent": "gemma",
+      "category": "temporal_aliasing",
+      "empirical_status": "unmeasured",
+      "evidence": null,
+      "native_bottleneck_confirmed": false
+    },
+    {
+      "agent": "gemma",
+      "category": "semantic_decision",
+      "empirical_status": "completed synthetic DEV; native unmeasured",
+      "evidence": "Gemma 0/24 strict holds (all stock taps); 18/24 exploratory direction-only",
+      "native_bottleneck_confirmed": false
+    },
+    {
+      "agent": "gemma",
+      "category": "prediction_planning",
+      "empirical_status": "unmeasured",
+      "evidence": null,
+      "native_bottleneck_confirmed": false
+    },
+    {
+      "agent": "gemma",
+      "category": "memory_transfer",
+      "empirical_status": "unmeasured",
+      "evidence": null,
+      "native_bottleneck_confirmed": false
+    },
+    {
+      "agent": "gemma",
+      "category": "action_native_policy",
+      "empirical_status": "completed synthetic DEV; native unmeasured",
+      "evidence": "Gemma 0/24 strict holds (all stock taps); 24/24 exploratory direction-only",
+      "native_bottleneck_confirmed": false
+    },
+    {
+      "agent": "v21",
+      "category": "pixel_intake",
+      "empirical_status": "unmeasured",
+      "evidence": null,
+      "native_bottleneck_confirmed": false
+    },
+    {
+      "agent": "v21",
+      "category": "temporal_aliasing",
+      "empirical_status": "unmeasured",
+      "evidence": null,
+      "native_bottleneck_confirmed": false
+    },
+    {
+      "agent": "v21",
+      "category": "semantic_decision",
+      "empirical_status": "unmeasured",
+      "evidence": null,
+      "native_bottleneck_confirmed": false
+    },
+    {
+      "agent": "v21",
+      "category": "prediction_planning",
+      "empirical_status": "unmeasured",
+      "evidence": null,
+      "native_bottleneck_confirmed": false
+    },
+    {
+      "agent": "v21",
+      "category": "memory_transfer",
+      "empirical_status": "unmeasured",
+      "evidence": null,
+      "native_bottleneck_confirmed": false
+    },
+    {
+      "agent": "v21",
+      "category": "action_native_policy",
+      "empirical_status": "unmeasured",
+      "evidence": null,
+      "native_bottleneck_confirmed": false
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "scope": "Exploratory synthetic DEV on matched original stimuli; no native applied action or confirmed bottleneck. Strict hold is frozen primary outcome; direction-only tap scoring is explicitly post hoc, not equivalent to hold.",
+  "source_archive_sha256": "db1f59b91ecd33031b9f7fff43d72c6d80e42d5742737932c95adda5bccfd85e",
+  "drex": {
+    "completed_forwards": 87,
+    "verified_npz": 78,
+    "elapsed_s": 279.621811795,
+    "total_audited_forwards": 849
+  },
+  "gemma": {
+    "requests": 81,
+    "target_forward_attempts": 405,
+    "target_forward_returns": 405,
+    "elapsed_s": 163.79151269399995,
+    "cumulative_target_forward_attempts": 415,
+    "cumulative_request_attempts": 83,
+    "semantic_reversed_proposals": {
+      "left": 12,
+      "right": 0,
+      "direction_correct": 6
+    },
+    "semantic_normal_direction_correct": 12,
+    "verified_npz": 78,
+    "qualification_parity_groups": 3,
+    "prefill_token_argmax_matches": 78,
+    "geometry_scope": "Mean pairwise cosine of within-origin contrasts, six origins; observational only.",
+    "geometry": {
+      "pixel_intake": {
+        "15": {
+          "factor_a_alignment": 0.23600815951573703,
+          "factor_b_alignment": -0.04284955332233961
+        },
+        "30": {
+          "factor_a_alignment": 0.08078165552355195,
+          "factor_b_alignment": 0.007204512052616635
+        },
+        "45": {
+          "factor_a_alignment": 0.09266111745088773,
+          "factor_b_alignment": -0.009014540822833384
+        }
+      },
+      "semantic_decision": {
+        "15": {
+          "factor_a_alignment": 0.2673501531420683,
+          "factor_b_alignment": -0.0915347560585075,
+          "expected_key_alignment": 0.12299633177911963,
+          "proposed_key_alignment": 0.0653327598495111
+        },
+        "30": {
+          "factor_a_alignment": 0.9361971296638191,
+          "factor_b_alignment": 0.955942696239591,
+          "expected_key_alignment": -0.15517320620741026,
+          "proposed_key_alignment": 0.36956732527825537
+        },
+        "45": {
+          "factor_a_alignment": 0.7679194702131424,
+          "factor_b_alignment": 0.8868262260894915,
+          "expected_key_alignment": 0.041029748920911595,
+          "proposed_key_alignment": 0.4064574997216857
+        }
+      },
+      "action_native_policy": {
+        "15": {
+          "factor_a_alignment": 0.11852206406855285,
+          "factor_b_alignment": 0.013192552733454783,
+          "expected_key_alignment": -0.06691185989721361,
+          "proposed_key_alignment": -0.06691185989721361
+        },
+        "30": {
+          "factor_a_alignment": -0.18257909918373458,
+          "factor_b_alignment": 0.9703388470113791,
+          "expected_key_alignment": 0.9406300484751873,
+          "proposed_key_alignment": 0.9406300484751873
+        },
+        "45": {
+          "factor_a_alignment": -0.17943231322950853,
+          "factor_b_alignment": 0.9533660843701067,
+          "expected_key_alignment": 0.919309604280486,
+          "proposed_key_alignment": 0.919309604280486
+        }
+      }
+    }
+  },
+  "categories": {
+    "pixel_intake": {
+      "assigned": 24,
+      "drex_strict_correct": 24,
+      "gemma_strict_correct": 0,
+      "gemma_direction_correct": 22,
+      "gemma_direction_by_arm": {
+        "clear": {
+          "assigned": 6,
+          "direction_correct": 5
+        },
+        "clear_nuisance": {
+          "assigned": 6,
+          "direction_correct": 5
+        },
+        "degraded": {
+          "assigned": 6,
+          "direction_correct": 6
+        },
+        "degraded_nuisance": {
+          "assigned": 6,
+          "direction_correct": 6
+        }
+      },
+      "gemma_all_direction_correct_origins": 5,
+      "drex_min_target_full_gap": 5.700170465662717,
+      "drex_factor_geometry": {
+        "47": {
+          "factor_1_relative_norm": 0.07180917263596061,
+          "factor_2_relative_norm": 0.024464751547615005,
+          "interaction_relative_norm": 0.016161171004646212
+        },
+        "55": {
+          "factor_1_relative_norm": 0.09553844595975274,
+          "factor_2_relative_norm": 0.03166195415359834,
+          "interaction_relative_norm": 0.023339016896306474
+        },
+        "63": {
+          "factor_1_relative_norm": 0.10016495306067065,
+          "factor_2_relative_norm": 0.022592916282418142,
+          "interaction_relative_norm": 0.01899124277580781
+        },
+        "readout": {
+          "factor_1_relative_norm": 0.08071530356919025,
+          "factor_2_relative_norm": 0.026710785601485376,
+          "interaction_relative_norm": 0.02032899079427937
+        }
+      }
+    },
+    "semantic_decision": {
+      "assigned": 24,
+      "drex_strict_correct": 24,
+      "gemma_strict_correct": 0,
+      "gemma_direction_correct": 18,
+      "gemma_direction_by_arm": {
+        "meaning_a_map_a": {
+          "assigned": 6,
+          "direction_correct": 6
+        },
+        "meaning_a_map_b": {
+          "assigned": 6,
+          "direction_correct": 3
+        },
+        "meaning_b_map_a": {
+          "assigned": 6,
+          "direction_correct": 6
+        },
+        "meaning_b_map_b": {
+          "assigned": 6,
+          "direction_correct": 3
+        }
+      },
+      "gemma_all_direction_correct_origins": 0,
+      "drex_min_target_full_gap": 3.345752229845509,
+      "drex_factor_geometry": {
+        "47": {
+          "factor_1_relative_norm": 0.33454400946449386,
+          "factor_2_relative_norm": 0.38204513376616456,
+          "interaction_relative_norm": 0.25429035614311224
+        },
+        "55": {
+          "factor_1_relative_norm": 0.34741051984656346,
+          "factor_2_relative_norm": 0.2625899517643176,
+          "interaction_relative_norm": 0.3406461881321149
+        },
+        "63": {
+          "factor_1_relative_norm": 0.2108527779498335,
+          "factor_2_relative_norm": 0.1426446876097017,
+          "interaction_relative_norm": 0.2421972777055646
+        },
+        "readout": {
+          "factor_1_relative_norm": 0.23244550189224983,
+          "factor_2_relative_norm": 0.19209276506406034,
+          "interaction_relative_norm": 0.3878712022905183
+        }
+      }
+    },
+    "action_native_policy": {
+      "assigned": 24,
+      "drex_strict_correct": 24,
+      "gemma_strict_correct": 0,
+      "gemma_direction_correct": 24,
+      "gemma_direction_by_arm": {
+        "intent_a_map_a": {
+          "assigned": 6,
+          "direction_correct": 6
+        },
+        "intent_a_map_b": {
+          "assigned": 6,
+          "direction_correct": 6
+        },
+        "intent_b_map_a": {
+          "assigned": 6,
+          "direction_correct": 6
+        },
+        "intent_b_map_b": {
+          "assigned": 6,
+          "direction_correct": 6
+        }
+      },
+      "gemma_all_direction_correct_origins": 6,
+      "drex_min_target_full_gap": 7.06325470745163,
+      "drex_factor_geometry": {
+        "47": {
+          "factor_1_relative_norm": 0.13949965482435364,
+          "factor_2_relative_norm": 0.2813314311698046,
+          "interaction_relative_norm": 0.1741402918914786
+        },
+        "55": {
+          "factor_1_relative_norm": 0.1873328002037766,
+          "factor_2_relative_norm": 0.19461702539954995,
+          "interaction_relative_norm": 0.2878356021969226
+        },
+        "63": {
+          "factor_1_relative_norm": 0.1762292332366021,
+          "factor_2_relative_norm": 0.1259457222916055,
+          "interaction_relative_norm": 0.2892669970545122
+        },
+        "readout": {
+          "factor_1_relative_norm": 0.16624449592663737,
+          "factor_2_relative_norm": 0.16129693948001,
+          "interaction_relative_norm": 0.4507372468168669
+        }
+      }
+    }
+  }
+}
