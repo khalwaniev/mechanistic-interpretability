@@ -1,0 +1,501 @@
+{
+  "scope": "Exploratory direction-only cross-task projection; original tap-vs-hold primary result unchanged. No causal or native claim.",
+  "ledger_sha256": "b06958abbe37d2532afac3ca6194a0178eaf010e130133a0a15f10ab83800e3e",
+  "manifest_sha256": "7666dbe3ef1093f77fc5036dfd8801dbcee8f2b755addee8dc53a73b9d184c3b",
+  "verified_screen_vectors": 72,
+  "training_origins": [
+    601,
+    602,
+    603,
+    604,
+    605,
+    606
+  ],
+  "semantic_test_origins": [
+    401,
+    402,
+    403,
+    404,
+    405,
+    406
+  ],
+  "sites": {
+    "15": {
+      "axis_norm_before_normalization": 0.21125018151027958,
+      "overall": {
+        "right_shift": {
+          "mean": 0.25173704493025184,
+          "positive": 4,
+          "negative": 2,
+          "n": 6
+        },
+        "left_shift": {
+          "mean": -0.24398714507129662,
+          "positive": 4,
+          "negative": 2,
+          "n": 6
+        },
+        "interaction": {
+          "mean": 0.4957241900015485,
+          "positive": 2,
+          "negative": 4,
+          "n": 6
+        },
+        "normal_right_minus_left": {
+          "mean": -0.5108659253190476,
+          "positive": 3,
+          "negative": 3,
+          "n": 6
+        },
+        "reversed_right_minus_left": {
+          "mean": -0.015141735317499183,
+          "positive": 2,
+          "negative": 4,
+          "n": 6
+        }
+      },
+      "by_mapping_assignment": {
+        "a": {
+          "right_shift": {
+            "mean": 0.4999516710675304,
+            "positive": 2,
+            "negative": 1,
+            "n": 3
+          },
+          "left_shift": {
+            "mean": 0.026110594890686418,
+            "positive": 2,
+            "negative": 1,
+            "n": 3
+          },
+          "interaction": {
+            "mean": 0.47384107617684396,
+            "positive": 1,
+            "negative": 2,
+            "n": 3
+          },
+          "normal_right_minus_left": {
+            "mean": -0.4962393041712024,
+            "positive": 2,
+            "negative": 1,
+            "n": 3
+          },
+          "reversed_right_minus_left": {
+            "mean": -0.02239822799435842,
+            "positive": 1,
+            "negative": 2,
+            "n": 3
+          }
+        },
+        "b": {
+          "right_shift": {
+            "mean": 0.0035224187929732884,
+            "positive": 2,
+            "negative": 1,
+            "n": 3
+          },
+          "left_shift": {
+            "mean": -0.5140848850332796,
+            "positive": 2,
+            "negative": 1,
+            "n": 3
+          },
+          "interaction": {
+            "mean": 0.517607303826253,
+            "positive": 1,
+            "negative": 2,
+            "n": 3
+          },
+          "normal_right_minus_left": {
+            "mean": -0.5254925464668929,
+            "positive": 1,
+            "negative": 2,
+            "n": 3
+          },
+          "reversed_right_minus_left": {
+            "mean": -0.007885242640639945,
+            "positive": 1,
+            "negative": 2,
+            "n": 3
+          }
+        }
+      },
+      "rows": [
+        {
+          "origin": 401,
+          "normal_right_meaning": "b",
+          "right_shift": 0.0024211375026368387,
+          "left_shift": -1.5794826055854116,
+          "interaction": 1.5819037430880485,
+          "normal_right_minus_left": -1.5912364179084761,
+          "reversed_right_minus_left": -0.009332674820427656
+        },
+        {
+          "origin": 402,
+          "normal_right_meaning": "b",
+          "right_shift": -0.004569435994284277,
+          "left_shift": 0.014317892595585135,
+          "interaction": -0.018887328589869412,
+          "normal_right_minus_left": 0.0206196511780945,
+          "reversed_right_minus_left": 0.0017323225882250881
+        },
+        {
+          "origin": 403,
+          "normal_right_meaning": "b",
+          "right_shift": 0.012715554870567303,
+          "left_shift": 0.022910057889987456,
+          "interaction": -0.010194503019420154,
+          "normal_right_minus_left": -0.0058608726702971126,
+          "reversed_right_minus_left": -0.016055375689717266
+        },
+        {
+          "origin": 404,
+          "normal_right_meaning": "a",
+          "right_shift": 0.0029599708027205907,
+          "left_shift": 0.035657522710067724,
+          "interaction": -0.03269755190734713,
+          "normal_right_minus_left": 0.026656442411763237,
+          "reversed_right_minus_left": -0.006041109495583896
+        },
+        {
+          "origin": 405,
+          "normal_right_meaning": "a",
+          "right_shift": 1.5275421864361647,
+          "left_shift": -1.5291974917121252,
+          "interaction": 3.05673967814829,
+          "normal_right_minus_left": -1.5329297361020053,
+          "reversed_right_minus_left": 1.5238099420462845
+        },
+        {
+          "origin": 406,
+          "normal_right_meaning": "a",
+          "right_shift": -0.030647144036294094,
+          "left_shift": 1.5718717536741167,
+          "interaction": -1.6025188977104108,
+          "normal_right_minus_left": 0.01755538117663491,
+          "reversed_right_minus_left": -1.5849635165337759
+        }
+      ]
+    },
+    "30": {
+      "axis_norm_before_normalization": 7.808280296509548,
+      "overall": {
+        "right_shift": {
+          "mean": 1.1675778685003895,
+          "positive": 4,
+          "negative": 2,
+          "n": 6
+        },
+        "left_shift": {
+          "mean": 1.2802356587757244,
+          "positive": 5,
+          "negative": 1,
+          "n": 6
+        },
+        "interaction": {
+          "mean": -0.11265779027533496,
+          "positive": 3,
+          "negative": 3,
+          "n": 6
+        },
+        "normal_right_minus_left": {
+          "mean": 0.04400011308561513,
+          "positive": 3,
+          "negative": 3,
+          "n": 6
+        },
+        "reversed_right_minus_left": {
+          "mean": -0.06865767718971982,
+          "positive": 3,
+          "negative": 3,
+          "n": 6
+        }
+      },
+      "by_mapping_assignment": {
+        "a": {
+          "right_shift": {
+            "mean": 2.4227767989379525,
+            "positive": 3,
+            "negative": 0,
+            "n": 3
+          },
+          "left_shift": {
+            "mean": 0.13646565540116917,
+            "positive": 2,
+            "negative": 1,
+            "n": 3
+          },
+          "interaction": {
+            "mean": 2.2863111435367833,
+            "positive": 3,
+            "negative": 0,
+            "n": 3
+          },
+          "normal_right_minus_left": {
+            "mean": -1.2258155712266896,
+            "positive": 0,
+            "negative": 3,
+            "n": 3
+          },
+          "reversed_right_minus_left": {
+            "mean": 1.060495572310094,
+            "positive": 3,
+            "negative": 0,
+            "n": 3
+          }
+        },
+        "b": {
+          "right_shift": {
+            "mean": -0.08762106193717371,
+            "positive": 1,
+            "negative": 2,
+            "n": 3
+          },
+          "left_shift": {
+            "mean": 2.4240056621502797,
+            "positive": 3,
+            "negative": 0,
+            "n": 3
+          },
+          "interaction": {
+            "mean": -2.5116267240874532,
+            "positive": 0,
+            "negative": 3,
+            "n": 3
+          },
+          "normal_right_minus_left": {
+            "mean": 1.3138157973979199,
+            "positive": 3,
+            "negative": 0,
+            "n": 3
+          },
+          "reversed_right_minus_left": {
+            "mean": -1.1978109266895336,
+            "positive": 0,
+            "negative": 3,
+            "n": 3
+          }
+        }
+      },
+      "rows": [
+        {
+          "origin": 401,
+          "normal_right_meaning": "b",
+          "right_shift": -0.06498538871034487,
+          "left_shift": 2.856956432843667,
+          "interaction": -2.921941821554012,
+          "normal_right_minus_left": 1.494024109327377,
+          "reversed_right_minus_left": -1.4279177122266349
+        },
+        {
+          "origin": 402,
+          "normal_right_meaning": "b",
+          "right_shift": 0.06668763212946427,
+          "left_shift": 1.9929943380353219,
+          "interaction": -1.9263067059058576,
+          "normal_right_minus_left": 0.9705428032969428,
+          "reversed_right_minus_left": -0.9557639026089149
+        },
+        {
+          "origin": 403,
+          "normal_right_meaning": "b",
+          "right_shift": -0.2645654292306405,
+          "left_shift": 2.42206621557185,
+          "interaction": -2.6866316448024907,
+          "normal_right_minus_left": 1.4768804795694397,
+          "reversed_right_minus_left": -1.209751165233051
+        },
+        {
+          "origin": 404,
+          "normal_right_meaning": "a",
+          "right_shift": 2.4739629459046695,
+          "left_shift": -0.19288456967446255,
+          "interaction": 2.666847515579132,
+          "normal_right_minus_left": -1.5401684873516723,
+          "reversed_right_minus_left": 1.1266790282274597
+        },
+        {
+          "origin": 405,
+          "normal_right_meaning": "a",
+          "right_shift": 2.818986119889362,
+          "left_shift": 0.3288609331931269,
+          "interaction": 2.4901251866962353,
+          "normal_right_minus_left": -1.2586745984416883,
+          "reversed_right_minus_left": 1.231450588254547
+        },
+        {
+          "origin": 406,
+          "normal_right_meaning": "a",
+          "right_shift": 1.9753813310198263,
+          "left_shift": 0.27342060268484314,
+          "interaction": 1.7019607283349831,
+          "normal_right_minus_left": -0.878603627886708,
+          "reversed_right_minus_left": 0.8233571004482751
+        }
+      ]
+    },
+    "45": {
+      "axis_norm_before_normalization": 15.133368835928094,
+      "overall": {
+        "right_shift": {
+          "mean": -3.228912033464067,
+          "positive": 0,
+          "negative": 6,
+          "n": 6
+        },
+        "left_shift": {
+          "mean": -0.10394931100716631,
+          "positive": 3,
+          "negative": 3,
+          "n": 6
+        },
+        "interaction": {
+          "mean": -3.124962722456901,
+          "positive": 2,
+          "negative": 4,
+          "n": 6
+        },
+        "normal_right_minus_left": {
+          "mean": 3.0526467040537697,
+          "positive": 5,
+          "negative": 1,
+          "n": 6
+        },
+        "reversed_right_minus_left": {
+          "mean": -0.072316018403131,
+          "positive": 3,
+          "negative": 3,
+          "n": 6
+        }
+      },
+      "by_mapping_assignment": {
+        "a": {
+          "right_shift": {
+            "mean": -2.425767769905162,
+            "positive": 0,
+            "negative": 3,
+            "n": 3
+          },
+          "left_shift": {
+            "mean": -3.451890421111775,
+            "positive": 0,
+            "negative": 3,
+            "n": 3
+          },
+          "interaction": {
+            "mean": 1.0261226512066128,
+            "positive": 2,
+            "negative": 1,
+            "n": 3
+          },
+          "normal_right_minus_left": {
+            "mean": 1.5407892461845654,
+            "positive": 2,
+            "negative": 1,
+            "n": 3
+          },
+          "reversed_right_minus_left": {
+            "mean": 2.566911897391178,
+            "positive": 3,
+            "negative": 0,
+            "n": 3
+          }
+        },
+        "b": {
+          "right_shift": {
+            "mean": -4.032056297022972,
+            "positive": 0,
+            "negative": 3,
+            "n": 3
+          },
+          "left_shift": {
+            "mean": 3.243991799097442,
+            "positive": 3,
+            "negative": 0,
+            "n": 3
+          },
+          "interaction": {
+            "mean": -7.276048096120415,
+            "positive": 0,
+            "negative": 3,
+            "n": 3
+          },
+          "normal_right_minus_left": {
+            "mean": 4.564504161922975,
+            "positive": 3,
+            "negative": 0,
+            "n": 3
+          },
+          "reversed_right_minus_left": {
+            "mean": -2.71154393419744,
+            "positive": 0,
+            "negative": 3,
+            "n": 3
+          }
+        }
+      },
+      "rows": [
+        {
+          "origin": 401,
+          "normal_right_meaning": "b",
+          "right_shift": -5.175607345994442,
+          "left_shift": 3.4026244447716048,
+          "interaction": -8.578231790766047,
+          "normal_right_minus_left": 4.54098075962182,
+          "reversed_right_minus_left": -4.037251031144227
+        },
+        {
+          "origin": 402,
+          "normal_right_meaning": "b",
+          "right_shift": -3.984811119232445,
+          "left_shift": 3.7152791904315263,
+          "interaction": -7.700090309663971,
+          "normal_right_minus_left": 5.303318960332873,
+          "reversed_right_minus_left": -2.3967713493310985
+        },
+        {
+          "origin": 403,
+          "normal_right_meaning": "b",
+          "right_shift": -2.9357504258420306,
+          "left_shift": 2.6140717620891945,
+          "interaction": -5.549822187931225,
+          "normal_right_minus_left": 3.849212765814231,
+          "reversed_right_minus_left": -1.7006094221169938
+        },
+        {
+          "origin": 404,
+          "normal_right_meaning": "a",
+          "right_shift": -0.30265811717123015,
+          "left_shift": -3.324876259988012,
+          "interaction": 3.022218142816782,
+          "normal_right_minus_left": -0.41657551562076645,
+          "reversed_right_minus_left": 2.6056426271960156
+        },
+        {
+          "origin": 405,
+          "normal_right_meaning": "a",
+          "right_shift": -1.8361444847549917,
+          "left_shift": -2.889943905380302,
+          "interaction": 1.0537994206253103,
+          "normal_right_minus_left": 1.874846171487773,
+          "reversed_right_minus_left": 2.9286455921130834
+        },
+        {
+          "origin": 406,
+          "normal_right_meaning": "a",
+          "right_shift": -5.138500707789263,
+          "left_shift": -4.140851097967009,
+          "interaction": -0.997649609822254,
+          "normal_right_minus_left": 3.1640970826866894,
+          "reversed_right_minus_left": 2.1664474728644354
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "All source cases are synthetic DEV; analysis selected after observing behavioral failure.",
+    "Axis trained only on explicit-intent category and not calibrated as a classifier or a logit margin.",
+    "Meaning and prompt wording co-vary with mapping; two three-origin subgroups differ.",
+    "Neither representation nor directional projection establishes natural causal use."
+  ]
+}

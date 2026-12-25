@@ -61,7 +61,7 @@
       "agent": "gemma",
       "category": "semantic_decision",
       "empirical_status": "completed synthetic DEV; native unmeasured",
-      "evidence": "Gemma 0/24 strict holds (all stock taps); 18/24 exploratory direction-only",
+      "evidence": "Gemma 0/24 strict holds (all stock taps); 18/24 exploratory direction-only Exploratory cross-task B45 projection: all six reversed right-required failures shift downward relative to normal mapping; subgroup dependence remains. Not causal.",
       "native_bottleneck_confirmed": false
     },
     {

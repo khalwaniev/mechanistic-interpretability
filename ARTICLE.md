@@ -305,3 +305,15 @@ The strict primary outcome requires an open-ended one-step key hold. All 81 Gemm
 Drex readout-level mean normalized factorial interaction norms are 0.388 for semantic meaning × key mapping and 0.451 for explicit intent × key mapping. Pixel degradation contrast norm (0.081) exceeds nuisance decoration (0.027). These are within-model, geometry-only effects rather than cross-model comparisons or causal bottleneck evidence. The Gemma capture audit verified the original prompt position even though assisted generation appended a candidate suffix, and the first-token argmax agreed in all 78 captures; these logits concern language tokens, not physical-action margins.
 
 A matched explicit-duration prompt intervention and tap control can distinguish output-format preference from inability to generate a sustained action; crossed semantic mapping controls can then test whether the direction deficit persists when the action contract is unambiguous. Neither result is assumed. Native applied actions, reset-matched recovery and independent grading remain necessary. Six of 18 combinations have synthetic screening; zero are established native performance bottlenecks. [Aggregate results](results/breadth_comparison.json) · [coverage](campaign_coverage.json).
+
+### Cross-task action-direction projection (exploratory CPU reanalysis)
+
+Using the exact already-audited Gemma breadth-screen ledger and the 72 screen activation records, for each block we construct a unit direction $w$ from the mean of six balanced explicit-intent right-minus-left contrasts, without using any semantic test record. For each of the six separate semantic origins, score the four crossed states as $w^\\top h$. The right-required shift compares the reversed mapping state with its normal mapping counterpart at fixed required physical key. The normal and reversed right-minus-left contrasts compare required right with required left within the respective mapping.
+
+| Block | Right-required shift, reversed − normal | Negative shifts / 6 | Normal R−L | Reversed R−L |
+|---|---:|---:|---:|---:|
+| 15 | +0.252 | 2/6 | −0.511 | −0.015 |
+| 30 | +1.168 | 2/6 | +0.044 | −0.069 |
+| 45 | −3.229 | 6/6 | +3.053 | −0.072 |
+
+At Block 45 all six right-required reversed-map failures shift downward along this independently constructed category direction. The reversed right-minus-left contrast differs by meaning assignment (−2.712 versus +2.567; three origins per group), and left-required shifts are heterogeneous. This rules out interpreting the projection as a uniform, context-independent action decoder. The result is exploratory after observing the synthetic behavioral failure; it is neither a calibrated logit margin nor proof of causal action computation. The original strict hold endpoint is unchanged. No new forward passes or native game measurements were made. [Derived data](results/gemma_cross_task_axis.json) · [analysis code](methods/analyze_gemma_cross_task_axis.py).
