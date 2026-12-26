@@ -1,10 +1,10 @@
 {
-  "scope": "39 stock-agent/category cells. Six independently audited synthetic screens; one contains additional synthetic spatial causal evidence. Three stock coaching/scheduling cells not applicable under the specified stock contract; separate forced-generalist configuration remains conditional. No independent native confirmation. Latest owner reports quarantined pending raw artifact transfer. GPU execution suspended.",
+  "scope": "39 stock-agent/category cells; nine independently screened (Drex six, Gemma three), three stock coaching/scheduling out of contract, 27 other applicable cells untested. Controlled synthetic effects or negative rescue tests do not establish native bottlenecks. No validated native recovery.",
   "counts": {
     "total": 39,
-    "independently_screened": 6,
+    "independently_screened": 9,
     "stock_not_applicable": 3,
-    "independently_untested_applicable": 30,
+    "independently_untested_applicable": 27,
     "native_confirmed": 0,
     "validated_native_recovery": 0
   },
@@ -25,13 +25,14 @@
       "agent": "drex",
       "category": "temporal_aliasing",
       "applicability": "applicable",
-      "scientific_status": "Untested",
-      "highest_independently_verified_level": "none",
-      "evidence": null,
-      "owner_report_not_independently_reaudited": "Latest context-screen notebook retrieval/audit PASS reported by owner; counts, competence and outcomes unavailable here. Controlled context proxies are not native temporal inference/planning/persistent memory.",
+      "scientific_status": "Synthetic candidate failure (ordered visual history)",
+      "highest_independently_verified_level": "synthetic_screen",
+      "evidence": "Ordered braking 1/12 correct; 11/12 chose movement direction. Duplicate frames admit either key; 6/12 matches to arbitrary latent labels are not accuracy. No intervention route.",
+      "owner_report_not_independently_reaudited": "Prior source-axis raw evidence remains pending; latest context raw audited.",
       "native_bottleneck_confirmed": false,
       "causal_necessity_confirmed": false,
-      "validated_native_recovery": false
+      "validated_native_recovery": false,
+      "empirical_status": "completed independently audited synthetic DEV; native unmeasured"
     },
     {
       "agent": "drex",
@@ -49,25 +50,27 @@
       "agent": "drex",
       "category": "prediction_planning",
       "applicability": "conditional on qualified causal/live mechanism",
-      "scientific_status": "Untested",
-      "highest_independently_verified_level": "none",
-      "evidence": null,
-      "owner_report_not_independently_reaudited": "Latest context-screen notebook retrieval/audit PASS reported by owner; counts, competence and outcomes unavailable here. Controlled context proxies are not native temporal inference/planning/persistent memory.",
+      "scientific_status": "Synthetic task competence and terminal-axis causal sufficiency",
+      "highest_independently_verified_level": "synthetic_causal",
+      "evidence": "12/12 rule and 12/12 supplied outcomes; B63 against-axis 12/12 opposite action, along 12/12 correct, orthogonal opposite 0/24; origin mean specificity 15.4354. Explicit two-tick task, no native planning quality.",
+      "owner_report_not_independently_reaudited": "Prior source-axis raw evidence remains pending; latest context raw audited.",
       "native_bottleneck_confirmed": false,
       "causal_necessity_confirmed": false,
-      "validated_native_recovery": false
+      "validated_native_recovery": false,
+      "empirical_status": "completed independently audited synthetic DEV; native unmeasured"
     },
     {
       "agent": "drex",
       "category": "memory_transfer",
       "applicability": "conditional on qualified causal/live mechanism",
-      "scientific_status": "Untested",
-      "highest_independently_verified_level": "none",
-      "evidence": null,
-      "owner_report_not_independently_reaudited": "Latest context-screen notebook retrieval/audit PASS reported by owner; counts, competence and outcomes unavailable here. Controlled context proxies are not native temporal inference/planning/persistent memory.",
+      "scientific_status": "Synthetic supplied-context competence and terminal-axis causal sufficiency",
+      "highest_independently_verified_level": "synthetic_causal",
+      "evidence": "Relevant rule 12/12; irrelevant 6/12 reference match; reversed rule 0/12 original-reference match (12/12 following reversed rule). B63 against-axis 12/12 opposite action, along 12/12 correct, orthogonal opposite 0/24; mean specificity 19.5479. Not persistent memory.",
+      "owner_report_not_independently_reaudited": "Prior source-axis raw evidence remains pending; latest context raw audited.",
       "native_bottleneck_confirmed": false,
       "causal_necessity_confirmed": false,
-      "validated_native_recovery": false
+      "validated_native_recovery": false,
+      "empirical_status": "completed independently audited synthetic DEV; native unmeasured"
     },
     {
       "agent": "drex",
@@ -109,13 +112,14 @@
       "agent": "gemma",
       "category": "semantic_decision",
       "applicability": "applicable",
-      "scientific_status": "Candidate failure observed (synthetic action contract)",
-      "highest_independently_verified_level": "synthetic_screen",
-      "evidence": "Gemma 0/24 strict holds (all stock taps); 18/24 exploratory direction-only Exploratory cross-task B45 projection: all six reversed right-required failures shift downward relative to normal mapping; subgroup dependence remains. Not causal.; reversed mapping direction 6/12, normal 12/12; exploratory B45 projection decreases on all six reversed-right failures.",
-      "owner_report_not_independently_reaudited": "Earlier schema-correction owner-audit report; latest matched-neural DEV retrieval/audit PASS reported, actual intervention outcomes unavailable here.",
+      "scientific_status": "Synthetic candidate failure; controlled donor-patch rescue failed",
+      "highest_independently_verified_level": "synthetic_causal_test_negative",
+      "evidence": "Earlier screen remapping 6/12 reversed directions; latest six matched recipients all reproduced wrong-left valid hold. Donor 0/6 strict rescue at B30 and B45; opposite and orthogonal controls 0/6 per site/arm. Selected DEV, not a causal explanation of native failure.",
+      "owner_report_not_independently_reaudited": "Prior schema-selection raw evidence remains pending; latest matched-neural raw audited.",
       "native_bottleneck_confirmed": false,
       "causal_necessity_confirmed": false,
-      "validated_native_recovery": false
+      "validated_native_recovery": false,
+      "empirical_status": "completed independently audited synthetic DEV; native unmeasured"
     },
     {
       "agent": "gemma",
@@ -148,7 +152,7 @@
       "scientific_status": "Candidate failure observed (synthetic action contract)",
       "highest_independently_verified_level": "synthetic_screen",
       "evidence": "Gemma 0/24 strict holds (all stock taps); 24/24 exploratory direction-only",
-      "owner_report_not_independently_reaudited": "Earlier schema-correction owner-audit report; latest matched-neural DEV retrieval/audit PASS reported, actual intervention outcomes unavailable here.",
+      "owner_report_not_independently_reaudited": "Earlier schema-corrected action-form behavioral evidence requires raw re-audit. Latest matched neural experiment independently audited under semantic_decision; not treated as a separate action-native causal result.",
       "native_bottleneck_confirmed": false,
       "causal_necessity_confirmed": false,
       "validated_native_recovery": false
@@ -160,10 +164,12 @@
       "scientific_status": "Untested",
       "highest_independently_verified_level": "none",
       "evidence": null,
-      "owner_report_not_independently_reaudited": "Owner reports cold-start qualification ERROR; exact failed phase and any completed model actions await partial runtime evidence. No capability inference.",
+      "owner_report_not_independently_reaudited": null,
       "native_bottleneck_confirmed": false,
       "causal_necessity_confirmed": false,
-      "validated_native_recovery": false
+      "validated_native_recovery": false,
+      "qualification_outcome": "Cold-start partial evidence independently audited: ERROR at wheelhouse mount before actor/model server startup. No capability inference.",
+      "empirical_status": "cold-start qualification ERROR before actor/model server startup; neural and native unmeasured"
     },
     {
       "agent": "v21",
@@ -172,10 +178,12 @@
       "scientific_status": "Untested",
       "highest_independently_verified_level": "none",
       "evidence": null,
-      "owner_report_not_independently_reaudited": "Owner reports cold-start qualification ERROR; exact failed phase and any completed model actions await partial runtime evidence. No capability inference.",
+      "owner_report_not_independently_reaudited": null,
       "native_bottleneck_confirmed": false,
       "causal_necessity_confirmed": false,
-      "validated_native_recovery": false
+      "validated_native_recovery": false,
+      "qualification_outcome": "Cold-start partial evidence independently audited: ERROR at wheelhouse mount before actor/model server startup. No capability inference.",
+      "empirical_status": "cold-start qualification ERROR before actor/model server startup; neural and native unmeasured"
     },
     {
       "agent": "v21",
@@ -184,10 +192,12 @@
       "scientific_status": "Untested",
       "highest_independently_verified_level": "none",
       "evidence": null,
-      "owner_report_not_independently_reaudited": "Owner reports cold-start qualification ERROR; exact failed phase and any completed model actions await partial runtime evidence. No capability inference.",
+      "owner_report_not_independently_reaudited": null,
       "native_bottleneck_confirmed": false,
       "causal_necessity_confirmed": false,
-      "validated_native_recovery": false
+      "validated_native_recovery": false,
+      "qualification_outcome": "Cold-start partial evidence independently audited: ERROR at wheelhouse mount before actor/model server startup. No capability inference.",
+      "empirical_status": "cold-start qualification ERROR before actor/model server startup; neural and native unmeasured"
     },
     {
       "agent": "v21",
@@ -196,10 +206,12 @@
       "scientific_status": "Untested",
       "highest_independently_verified_level": "none",
       "evidence": null,
-      "owner_report_not_independently_reaudited": "Owner reports cold-start qualification ERROR; exact failed phase and any completed model actions await partial runtime evidence. No capability inference.",
+      "owner_report_not_independently_reaudited": null,
       "native_bottleneck_confirmed": false,
       "causal_necessity_confirmed": false,
-      "validated_native_recovery": false
+      "validated_native_recovery": false,
+      "qualification_outcome": "Cold-start partial evidence independently audited: ERROR at wheelhouse mount before actor/model server startup. No capability inference.",
+      "empirical_status": "cold-start qualification ERROR before actor/model server startup; neural and native unmeasured"
     },
     {
       "agent": "v21",
@@ -208,10 +220,12 @@
       "scientific_status": "Untested",
       "highest_independently_verified_level": "none",
       "evidence": null,
-      "owner_report_not_independently_reaudited": "Owner reports cold-start qualification ERROR; exact failed phase and any completed model actions await partial runtime evidence. No capability inference.",
+      "owner_report_not_independently_reaudited": null,
       "native_bottleneck_confirmed": false,
       "causal_necessity_confirmed": false,
-      "validated_native_recovery": false
+      "validated_native_recovery": false,
+      "qualification_outcome": "Cold-start partial evidence independently audited: ERROR at wheelhouse mount before actor/model server startup. No capability inference.",
+      "empirical_status": "cold-start qualification ERROR before actor/model server startup; neural and native unmeasured"
     },
     {
       "agent": "v21",
@@ -220,10 +234,12 @@
       "scientific_status": "Untested",
       "highest_independently_verified_level": "none",
       "evidence": null,
-      "owner_report_not_independently_reaudited": "Owner reports cold-start qualification ERROR; exact failed phase and any completed model actions await partial runtime evidence. No capability inference.",
+      "owner_report_not_independently_reaudited": null,
       "native_bottleneck_confirmed": false,
       "causal_necessity_confirmed": false,
-      "validated_native_recovery": false
+      "validated_native_recovery": false,
+      "qualification_outcome": "Cold-start partial evidence independently audited: ERROR at wheelhouse mount before actor/model server startup. No capability inference.",
+      "empirical_status": "cold-start qualification ERROR before actor/model server startup; neural and native unmeasured"
     },
     {
       "agent": "drex",
@@ -400,10 +416,12 @@
       "scientific_status": "Untested",
       "highest_independently_verified_level": "none",
       "evidence": null,
-      "owner_report_not_independently_reaudited": "Owner reports cold-start qualification ERROR; exact failed phase and any completed model actions await partial runtime evidence. No capability inference.",
+      "owner_report_not_independently_reaudited": null,
       "native_bottleneck_confirmed": false,
       "causal_necessity_confirmed": false,
-      "validated_native_recovery": false
+      "validated_native_recovery": false,
+      "qualification_outcome": "Cold-start partial evidence independently audited: ERROR at wheelhouse mount before actor/model server startup. No capability inference.",
+      "empirical_status": "cold-start qualification ERROR before actor/model server startup; neural and native unmeasured"
     },
     {
       "agent": "v21",
@@ -412,10 +430,12 @@
       "scientific_status": "Untested",
       "highest_independently_verified_level": "none",
       "evidence": null,
-      "owner_report_not_independently_reaudited": "Owner reports cold-start qualification ERROR; exact failed phase and any completed model actions await partial runtime evidence. No capability inference.",
+      "owner_report_not_independently_reaudited": null,
       "native_bottleneck_confirmed": false,
       "causal_necessity_confirmed": false,
-      "validated_native_recovery": false
+      "validated_native_recovery": false,
+      "qualification_outcome": "Cold-start partial evidence independently audited: ERROR at wheelhouse mount before actor/model server startup. No capability inference.",
+      "empirical_status": "cold-start qualification ERROR before actor/model server startup; neural and native unmeasured"
     },
     {
       "agent": "v21",
@@ -424,10 +444,12 @@
       "scientific_status": "Untested",
       "highest_independently_verified_level": "none",
       "evidence": null,
-      "owner_report_not_independently_reaudited": "Owner reports cold-start qualification ERROR; exact failed phase and any completed model actions await partial runtime evidence. No capability inference.",
+      "owner_report_not_independently_reaudited": null,
       "native_bottleneck_confirmed": false,
       "causal_necessity_confirmed": false,
-      "validated_native_recovery": false
+      "validated_native_recovery": false,
+      "qualification_outcome": "Cold-start partial evidence independently audited: ERROR at wheelhouse mount before actor/model server startup. No capability inference.",
+      "empirical_status": "cold-start qualification ERROR before actor/model server startup; neural and native unmeasured"
     },
     {
       "agent": "v21",
@@ -436,10 +458,12 @@
       "scientific_status": "Untested",
       "highest_independently_verified_level": "none",
       "evidence": null,
-      "owner_report_not_independently_reaudited": "Owner reports cold-start qualification ERROR; exact failed phase and any completed model actions await partial runtime evidence. No capability inference.",
+      "owner_report_not_independently_reaudited": null,
       "native_bottleneck_confirmed": false,
       "causal_necessity_confirmed": false,
-      "validated_native_recovery": false
+      "validated_native_recovery": false,
+      "qualification_outcome": "Cold-start partial evidence independently audited: ERROR at wheelhouse mount before actor/model server startup. No capability inference.",
+      "empirical_status": "cold-start qualification ERROR before actor/model server startup; neural and native unmeasured"
     },
     {
       "agent": "v21",
@@ -460,10 +484,12 @@
       "scientific_status": "Untested",
       "highest_independently_verified_level": "none",
       "evidence": null,
-      "owner_report_not_independently_reaudited": "Owner reports cold-start qualification ERROR; exact failed phase and any completed model actions await partial runtime evidence. No capability inference.",
+      "owner_report_not_independently_reaudited": null,
       "native_bottleneck_confirmed": false,
       "causal_necessity_confirmed": false,
-      "validated_native_recovery": false
+      "validated_native_recovery": false,
+      "qualification_outcome": "Cold-start partial evidence independently audited: ERROR at wheelhouse mount before actor/model server startup. No capability inference.",
+      "empirical_status": "cold-start qualification ERROR before actor/model server startup; neural and native unmeasured"
     },
     {
       "agent": "v21",
@@ -472,10 +498,12 @@
       "scientific_status": "Untested",
       "highest_independently_verified_level": "none",
       "evidence": null,
-      "owner_report_not_independently_reaudited": "Owner reports cold-start qualification ERROR; exact failed phase and any completed model actions await partial runtime evidence. No capability inference.",
+      "owner_report_not_independently_reaudited": null,
       "native_bottleneck_confirmed": false,
       "causal_necessity_confirmed": false,
-      "validated_native_recovery": false
+      "validated_native_recovery": false,
+      "qualification_outcome": "Cold-start partial evidence independently audited: ERROR at wheelhouse mount before actor/model server startup. No capability inference.",
+      "empirical_status": "cold-start qualification ERROR before actor/model server startup; neural and native unmeasured"
     }
   ]
 }

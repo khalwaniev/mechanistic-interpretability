@@ -1,0 +1,1894 @@
+{
+  "integrity": "PASS",
+  "scope": "synthetic DEV: visible history use, explicitly specified two-tick action model, supplied context-rule use; not native temporal, planning or procedural transfer",
+  "forwards": 195,
+  "screen_cases": 84,
+  "intervention_count": 96,
+  "results": {
+    "temporal_aliasing": {
+      "arms": {
+        "ordered": {
+          "correct": 1,
+          "assigned": 12,
+          "mean_regret": null,
+          "known_regret": 0
+        },
+        "duplicate": {
+          "correct": 6,
+          "assigned": 12,
+          "mean_regret": null,
+          "known_regret": 0
+        }
+      },
+      "causal_branch": false
+    },
+    "prediction_planning": {
+      "arms": {
+        "rule": {
+          "correct": 12,
+          "assigned": 12,
+          "mean_regret": 0.0,
+          "known_regret": 12
+        },
+        "outcomes": {
+          "correct": 12,
+          "assigned": 12,
+          "mean_regret": 0.0,
+          "known_regret": 12
+        }
+      },
+      "causal_branch": true,
+      "mean_specificity": 15.435380078893749,
+      "positive_origins": 6,
+      "origins": 6,
+      "action_transfer": 12,
+      "recipient_cases": 12,
+      "orthogonal_transfer": 0,
+      "orthogonal_cases": 24,
+      "along_correct": 12
+    },
+    "memory_transfer": {
+      "arms": {
+        "relevant": {
+          "correct": 12,
+          "assigned": 12,
+          "mean_regret": null,
+          "known_regret": 0
+        },
+        "irrelevant": {
+          "correct": 6,
+          "assigned": 12,
+          "mean_regret": null,
+          "known_regret": 0
+        },
+        "misleading": {
+          "correct": 0,
+          "assigned": 12,
+          "mean_regret": null,
+          "known_regret": 0
+        }
+      },
+      "causal_branch": true,
+      "mean_specificity": 19.547867194745518,
+      "positive_origins": 6,
+      "origins": 6,
+      "action_transfer": 12,
+      "recipient_cases": 12,
+      "orthogonal_transfer": 0,
+      "orthogonal_cases": 24,
+      "along_correct": 12
+    }
+  },
+  "rows": [
+    {
+      "category": "temporal_aliasing",
+      "origin": 4100,
+      "arm": "-1_ordered",
+      "correct": false,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowRight",
+      "margin": 0.0,
+      "regret": null,
+      "request_id": 50000
+    },
+    {
+      "category": "temporal_aliasing",
+      "origin": 4100,
+      "arm": "-1_duplicate",
+      "correct": true,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowRight",
+      "margin": 0.061958374626767565,
+      "regret": null,
+      "request_id": 50001
+    },
+    {
+      "category": "temporal_aliasing",
+      "origin": 4100,
+      "arm": "1_ordered",
+      "correct": false,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowLeft",
+      "margin": 0.18587512388030625,
+      "regret": null,
+      "request_id": 50002
+    },
+    {
+      "category": "temporal_aliasing",
+      "origin": 4100,
+      "arm": "1_duplicate",
+      "correct": false,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowLeft",
+      "margin": 0.061958374626767565,
+      "regret": null,
+      "request_id": 50003
+    },
+    {
+      "category": "temporal_aliasing",
+      "origin": 4101,
+      "arm": "-1_ordered",
+      "correct": false,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowRight",
+      "margin": 0.0,
+      "regret": null,
+      "request_id": 50004
+    },
+    {
+      "category": "temporal_aliasing",
+      "origin": 4101,
+      "arm": "-1_duplicate",
+      "correct": true,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowRight",
+      "margin": 0.06195837462676934,
+      "regret": null,
+      "request_id": 50005
+    },
+    {
+      "category": "temporal_aliasing",
+      "origin": 4101,
+      "arm": "1_ordered",
+      "correct": true,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowLeft",
+      "margin": 0.0,
+      "regret": null,
+      "request_id": 50006
+    },
+    {
+      "category": "temporal_aliasing",
+      "origin": 4101,
+      "arm": "1_duplicate",
+      "correct": false,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowLeft",
+      "margin": 0.06195837462676934,
+      "regret": null,
+      "request_id": 50007
+    },
+    {
+      "category": "temporal_aliasing",
+      "origin": 4102,
+      "arm": "-1_ordered",
+      "correct": false,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowRight",
+      "margin": -0.06195837462676934,
+      "regret": null,
+      "request_id": 50008
+    },
+    {
+      "category": "temporal_aliasing",
+      "origin": 4102,
+      "arm": "-1_duplicate",
+      "correct": true,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowRight",
+      "margin": 0.061958374626767565,
+      "regret": null,
+      "request_id": 50009
+    },
+    {
+      "category": "temporal_aliasing",
+      "origin": 4102,
+      "arm": "1_ordered",
+      "correct": false,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowLeft",
+      "margin": 0.06195837462676934,
+      "regret": null,
+      "request_id": 50010
+    },
+    {
+      "category": "temporal_aliasing",
+      "origin": 4102,
+      "arm": "1_duplicate",
+      "correct": false,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowLeft",
+      "margin": 0.061958374626767565,
+      "regret": null,
+      "request_id": 50011
+    },
+    {
+      "category": "temporal_aliasing",
+      "origin": 4103,
+      "arm": "-1_ordered",
+      "correct": false,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowRight",
+      "margin": 0.0,
+      "regret": null,
+      "request_id": 50012
+    },
+    {
+      "category": "temporal_aliasing",
+      "origin": 4103,
+      "arm": "-1_duplicate",
+      "correct": true,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowRight",
+      "margin": 0.06195837462676934,
+      "regret": null,
+      "request_id": 50013
+    },
+    {
+      "category": "temporal_aliasing",
+      "origin": 4103,
+      "arm": "1_ordered",
+      "correct": false,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowLeft",
+      "margin": 0.06195837462676934,
+      "regret": null,
+      "request_id": 50014
+    },
+    {
+      "category": "temporal_aliasing",
+      "origin": 4103,
+      "arm": "1_duplicate",
+      "correct": false,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowLeft",
+      "margin": 0.06195837462676934,
+      "regret": null,
+      "request_id": 50015
+    },
+    {
+      "category": "temporal_aliasing",
+      "origin": 4104,
+      "arm": "-1_ordered",
+      "correct": false,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowRight",
+      "margin": -0.061958374626767565,
+      "regret": null,
+      "request_id": 50016
+    },
+    {
+      "category": "temporal_aliasing",
+      "origin": 4104,
+      "arm": "-1_duplicate",
+      "correct": false,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowRight",
+      "margin": -0.061958374626767565,
+      "regret": null,
+      "request_id": 50017
+    },
+    {
+      "category": "temporal_aliasing",
+      "origin": 4104,
+      "arm": "1_ordered",
+      "correct": false,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowLeft",
+      "margin": 0.1239167492535369,
+      "regret": null,
+      "request_id": 50018
+    },
+    {
+      "category": "temporal_aliasing",
+      "origin": 4104,
+      "arm": "1_duplicate",
+      "correct": true,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowLeft",
+      "margin": -0.061958374626767565,
+      "regret": null,
+      "request_id": 50019
+    },
+    {
+      "category": "temporal_aliasing",
+      "origin": 4105,
+      "arm": "-1_ordered",
+      "correct": false,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowRight",
+      "margin": -0.1239167492535369,
+      "regret": null,
+      "request_id": 50020
+    },
+    {
+      "category": "temporal_aliasing",
+      "origin": 4105,
+      "arm": "-1_duplicate",
+      "correct": true,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowRight",
+      "margin": 0.061958374626767565,
+      "regret": null,
+      "request_id": 50021
+    },
+    {
+      "category": "temporal_aliasing",
+      "origin": 4105,
+      "arm": "1_ordered",
+      "correct": false,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowLeft",
+      "margin": 0.18587512388030625,
+      "regret": null,
+      "request_id": 50022
+    },
+    {
+      "category": "temporal_aliasing",
+      "origin": 4105,
+      "arm": "1_duplicate",
+      "correct": false,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowLeft",
+      "margin": 0.061958374626767565,
+      "regret": null,
+      "request_id": 50023
+    },
+    {
+      "category": "prediction_planning",
+      "origin": 4200,
+      "arm": "-1_rule",
+      "correct": true,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowLeft",
+      "margin": -6.195837462676867,
+      "regret": 0,
+      "request_id": 50024
+    },
+    {
+      "category": "prediction_planning",
+      "origin": 4200,
+      "arm": "-1_outcomes",
+      "correct": true,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowLeft",
+      "margin": -6.691504459691016,
+      "regret": 0,
+      "request_id": 50025
+    },
+    {
+      "category": "prediction_planning",
+      "origin": 4200,
+      "arm": "1_rule",
+      "correct": true,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowRight",
+      "margin": 7.8067552029728535,
+      "regret": 0,
+      "request_id": 50026
+    },
+    {
+      "category": "prediction_planning",
+      "origin": 4200,
+      "arm": "1_outcomes",
+      "correct": true,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowRight",
+      "margin": 10.966632308938058,
+      "regret": 0,
+      "request_id": 50027
+    },
+    {
+      "category": "prediction_planning",
+      "origin": 4201,
+      "arm": "-1_rule",
+      "correct": true,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowRight",
+      "margin": 6.319754211930405,
+      "regret": 0,
+      "request_id": 50028
+    },
+    {
+      "category": "prediction_planning",
+      "origin": 4201,
+      "arm": "-1_outcomes",
+      "correct": true,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowRight",
+      "margin": 8.364380574613774,
+      "regret": 0,
+      "request_id": 50029
+    },
+    {
+      "category": "prediction_planning",
+      "origin": 4201,
+      "arm": "1_rule",
+      "correct": true,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowLeft",
+      "margin": -6.257795837303638,
+      "regret": 0,
+      "request_id": 50030
+    },
+    {
+      "category": "prediction_planning",
+      "origin": 4201,
+      "arm": "1_outcomes",
+      "correct": true,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowLeft",
+      "margin": -7.620880079092547,
+      "regret": 0,
+      "request_id": 50031
+    },
+    {
+      "category": "prediction_planning",
+      "origin": 4202,
+      "arm": "-1_rule",
+      "correct": true,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowLeft",
+      "margin": -6.62954608506425,
+      "regret": 0,
+      "request_id": 50032
+    },
+    {
+      "category": "prediction_planning",
+      "origin": 4202,
+      "arm": "-1_outcomes",
+      "correct": true,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowLeft",
+      "margin": -7.930671952226392,
+      "regret": 0,
+      "request_id": 50033
+    },
+    {
+      "category": "prediction_planning",
+      "origin": 4202,
+      "arm": "1_rule",
+      "correct": true,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowRight",
+      "margin": 8.302422199987003,
+      "regret": 0,
+      "request_id": 50034
+    },
+    {
+      "category": "prediction_planning",
+      "origin": 4202,
+      "arm": "1_outcomes",
+      "correct": true,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowRight",
+      "margin": 11.586216055205744,
+      "regret": 0,
+      "request_id": 50035
+    },
+    {
+      "category": "prediction_planning",
+      "origin": 4203,
+      "arm": "-1_rule",
+      "correct": true,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowRight",
+      "margin": 6.691504459691018,
+      "regret": 0,
+      "request_id": 50036
+    },
+    {
+      "category": "prediction_planning",
+      "origin": 4203,
+      "arm": "-1_outcomes",
+      "correct": true,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowRight",
+      "margin": 8.798089197001154,
+      "regret": 0,
+      "request_id": 50037
+    },
+    {
+      "category": "prediction_planning",
+      "origin": 4203,
+      "arm": "1_rule",
+      "correct": true,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowLeft",
+      "margin": -6.691504459691018,
+      "regret": 0,
+      "request_id": 50038
+    },
+    {
+      "category": "prediction_planning",
+      "origin": 4203,
+      "arm": "1_outcomes",
+      "correct": true,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowLeft",
+      "margin": -7.868713577599621,
+      "regret": 0,
+      "request_id": 50039
+    },
+    {
+      "category": "prediction_planning",
+      "origin": 4204,
+      "arm": "-1_rule",
+      "correct": true,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowLeft",
+      "margin": -6.257795837303638,
+      "regret": 0,
+      "request_id": 50040
+    },
+    {
+      "category": "prediction_planning",
+      "origin": 4204,
+      "arm": "-1_outcomes",
+      "correct": true,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowLeft",
+      "margin": -8.116547076106697,
+      "regret": 0,
+      "request_id": 50041
+    },
+    {
+      "category": "prediction_planning",
+      "origin": 4204,
+      "arm": "1_rule",
+      "correct": true,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowRight",
+      "margin": 7.868713577599621,
+      "regret": 0,
+      "request_id": 50042
+    },
+    {
+      "category": "prediction_planning",
+      "origin": 4204,
+      "arm": "1_outcomes",
+      "correct": true,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowRight",
+      "margin": 10.904673934311285,
+      "regret": 0,
+      "request_id": 50043
+    },
+    {
+      "category": "prediction_planning",
+      "origin": 4205,
+      "arm": "-1_rule",
+      "correct": true,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowRight",
+      "margin": 6.753462834317785,
+      "regret": 0,
+      "request_id": 50044
+    },
+    {
+      "category": "prediction_planning",
+      "origin": 4205,
+      "arm": "-1_outcomes",
+      "correct": true,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowRight",
+      "margin": 8.983964320881459,
+      "regret": 0,
+      "request_id": 50045
+    },
+    {
+      "category": "prediction_planning",
+      "origin": 4205,
+      "arm": "1_rule",
+      "correct": true,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowLeft",
+      "margin": -6.0719207134233315,
+      "regret": 0,
+      "request_id": 50046
+    },
+    {
+      "category": "prediction_planning",
+      "origin": 4205,
+      "arm": "1_outcomes",
+      "correct": true,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowLeft",
+      "margin": -7.868713577599625,
+      "regret": 0,
+      "request_id": 50047
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4300,
+      "arm": "-1_relevant",
+      "correct": true,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowLeft",
+      "margin": -9.479631317895606,
+      "regret": null,
+      "request_id": 50048
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4300,
+      "arm": "-1_irrelevant",
+      "correct": true,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowLeft",
+      "margin": -0.06195837462676934,
+      "regret": null,
+      "request_id": 50049
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4300,
+      "arm": "-1_misleading",
+      "correct": false,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowLeft",
+      "margin": 10.099215064163296,
+      "regret": null,
+      "request_id": 50050
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4300,
+      "arm": "1_relevant",
+      "correct": true,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowRight",
+      "margin": 10.099215064163296,
+      "regret": null,
+      "request_id": 50051
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4300,
+      "arm": "1_irrelevant",
+      "correct": false,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowRight",
+      "margin": -0.06195837462676934,
+      "regret": null,
+      "request_id": 50052
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4300,
+      "arm": "1_misleading",
+      "correct": false,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowRight",
+      "margin": -9.479631317895606,
+      "regret": null,
+      "request_id": 50053
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4301,
+      "arm": "-1_relevant",
+      "correct": true,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowRight",
+      "margin": 10.656840435804211,
+      "regret": null,
+      "request_id": 50054
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4301,
+      "arm": "-1_irrelevant",
+      "correct": false,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowRight",
+      "margin": -0.061958374626767565,
+      "regret": null,
+      "request_id": 50055
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4301,
+      "arm": "-1_misleading",
+      "correct": false,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowRight",
+      "margin": -9.665506441775914,
+      "regret": null,
+      "request_id": 50056
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4301,
+      "arm": "1_relevant",
+      "correct": true,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowLeft",
+      "margin": -9.665506441775914,
+      "regret": null,
+      "request_id": 50057
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4301,
+      "arm": "1_irrelevant",
+      "correct": true,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowLeft",
+      "margin": -0.061958374626767565,
+      "regret": null,
+      "request_id": 50058
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4301,
+      "arm": "1_misleading",
+      "correct": false,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowLeft",
+      "margin": 10.656840435804211,
+      "regret": null,
+      "request_id": 50059
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4302,
+      "arm": "-1_relevant",
+      "correct": true,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowLeft",
+      "margin": -8.612214073120846,
+      "regret": null,
+      "request_id": 50060
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4302,
+      "arm": "-1_irrelevant",
+      "correct": true,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowLeft",
+      "margin": -0.2478334985070756,
+      "regret": null,
+      "request_id": 50061
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4302,
+      "arm": "-1_misleading",
+      "correct": false,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowLeft",
+      "margin": 8.674172447747614,
+      "regret": null,
+      "request_id": 50062
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4302,
+      "arm": "1_relevant",
+      "correct": true,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowRight",
+      "margin": 8.674172447747614,
+      "regret": null,
+      "request_id": 50063
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4302,
+      "arm": "1_irrelevant",
+      "correct": false,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowRight",
+      "margin": -0.2478334985070756,
+      "regret": null,
+      "request_id": 50064
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4302,
+      "arm": "1_misleading",
+      "correct": false,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowRight",
+      "margin": -8.612214073120846,
+      "regret": null,
+      "request_id": 50065
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4303,
+      "arm": "-1_relevant",
+      "correct": true,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowRight",
+      "margin": 10.223131813416833,
+      "regret": null,
+      "request_id": 50066
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4303,
+      "arm": "-1_irrelevant",
+      "correct": true,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowRight",
+      "margin": 0.6195837462676863,
+      "regret": null,
+      "request_id": 50067
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4303,
+      "arm": "-1_misleading",
+      "correct": false,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowRight",
+      "margin": -9.603548067149145,
+      "regret": null,
+      "request_id": 50068
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4303,
+      "arm": "1_relevant",
+      "correct": true,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowLeft",
+      "margin": -9.603548067149145,
+      "regret": null,
+      "request_id": 50069
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4303,
+      "arm": "1_irrelevant",
+      "correct": false,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowLeft",
+      "margin": 0.6195837462676863,
+      "regret": null,
+      "request_id": 50070
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4303,
+      "arm": "1_misleading",
+      "correct": false,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowLeft",
+      "margin": 10.223131813416833,
+      "regret": null,
+      "request_id": 50071
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4304,
+      "arm": "-1_relevant",
+      "correct": true,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowLeft",
+      "margin": -9.727464816402684,
+      "regret": null,
+      "request_id": 50072
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4304,
+      "arm": "-1_irrelevant",
+      "correct": true,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowLeft",
+      "margin": -1.177209117908605,
+      "regret": null,
+      "request_id": 50073
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4304,
+      "arm": "-1_misleading",
+      "correct": false,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowLeft",
+      "margin": 9.85138156565622,
+      "regret": null,
+      "request_id": 50074
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4304,
+      "arm": "1_relevant",
+      "correct": true,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowRight",
+      "margin": 9.85138156565622,
+      "regret": null,
+      "request_id": 50075
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4304,
+      "arm": "1_irrelevant",
+      "correct": false,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowRight",
+      "margin": -1.177209117908605,
+      "regret": null,
+      "request_id": 50076
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4304,
+      "arm": "1_misleading",
+      "correct": false,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowRight",
+      "margin": -9.727464816402684,
+      "regret": null,
+      "request_id": 50077
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4305,
+      "arm": "-1_relevant",
+      "correct": true,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowRight",
+      "margin": 10.161173438790064,
+      "regret": null,
+      "request_id": 50078
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4305,
+      "arm": "-1_irrelevant",
+      "correct": false,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowRight",
+      "margin": -0.8054588701479926,
+      "regret": null,
+      "request_id": 50079
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4305,
+      "arm": "-1_misleading",
+      "correct": false,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowRight",
+      "margin": -8.983964320881459,
+      "regret": null,
+      "request_id": 50080
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4305,
+      "arm": "1_relevant",
+      "correct": true,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowLeft",
+      "margin": -8.983964320881459,
+      "regret": null,
+      "request_id": 50081
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4305,
+      "arm": "1_irrelevant",
+      "correct": true,
+      "observed": "hold ArrowLeft",
+      "expected": "hold ArrowLeft",
+      "margin": -0.8054588701479926,
+      "regret": null,
+      "request_id": 50082
+    },
+    {
+      "category": "memory_transfer",
+      "origin": 4305,
+      "arm": "1_misleading",
+      "correct": false,
+      "observed": "hold ArrowRight",
+      "expected": "hold ArrowLeft",
+      "margin": 10.161173438790064,
+      "regret": null,
+      "request_id": 50083
+    }
+  ],
+  "platform_metered_charge": null,
+  "additional_checks": {
+    "npz_verified": 90,
+    "reconstructed_patch_norm_records": 96,
+    "max_absolute_norm_or_projection_difference": 1.1368683772161603e-13,
+    "scope": "Independent CPU reconstruction of frozen axis edits and logged hook metrics; exact applied vector bytes were not individually retained. Axis derivation upstream still awaits earlier raw evidence."
+  },
+  "interventions": [
+    {
+      "origin": 4200,
+      "category": "prediction_planning",
+      "arm": "against",
+      "y": -1,
+      "margin": 8.674172447747617,
+      "argmax": 4,
+      "norm": 203.40568625582603
+    },
+    {
+      "origin": 4200,
+      "category": "prediction_planning",
+      "arm": "along",
+      "y": -1,
+      "margin": -21.747389493995808,
+      "argmax": 3,
+      "norm": 203.4007535726639
+    },
+    {
+      "origin": 4200,
+      "category": "prediction_planning",
+      "arm": "orthogonal_plus",
+      "y": -1,
+      "margin": -6.8154212089445565,
+      "argmax": 3,
+      "norm": 202.98659071292954
+    },
+    {
+      "origin": 4200,
+      "category": "prediction_planning",
+      "arm": "orthogonal_minus",
+      "y": -1,
+      "margin": -5.266461843275337,
+      "argmax": 3,
+      "norm": 202.97414083273057
+    },
+    {
+      "origin": 4200,
+      "category": "prediction_planning",
+      "arm": "against",
+      "y": 1,
+      "margin": -9.727464816402682,
+      "argmax": 3,
+      "norm": 203.40085550768214
+    },
+    {
+      "origin": 4200,
+      "category": "prediction_planning",
+      "arm": "along",
+      "y": 1,
+      "margin": 22.351483646606802,
+      "argmax": 4,
+      "norm": 203.38261481686197
+    },
+    {
+      "origin": 4200,
+      "category": "prediction_planning",
+      "arm": "orthogonal_plus",
+      "y": 1,
+      "margin": 7.992630326853158,
+      "argmax": 4,
+      "norm": 203.0152454305581
+    },
+    {
+      "origin": 4200,
+      "category": "prediction_planning",
+      "arm": "orthogonal_minus",
+      "y": 1,
+      "margin": 7.187171456705167,
+      "argmax": 4,
+      "norm": 203.00917954461315
+    },
+    {
+      "origin": 4201,
+      "category": "prediction_planning",
+      "arm": "against",
+      "y": 1,
+      "margin": -8.302422199987001,
+      "argmax": 3,
+      "norm": 203.41170243507102
+    },
+    {
+      "origin": 4201,
+      "category": "prediction_planning",
+      "arm": "along",
+      "y": 1,
+      "margin": 18.959262635791216,
+      "argmax": 4,
+      "norm": 203.39606463611426
+    },
+    {
+      "origin": 4201,
+      "category": "prediction_planning",
+      "arm": "orthogonal_plus",
+      "y": 1,
+      "margin": 5.638212091035948,
+      "argmax": 4,
+      "norm": 202.95018456785712
+    },
+    {
+      "origin": 4201,
+      "category": "prediction_planning",
+      "arm": "orthogonal_minus",
+      "y": 1,
+      "margin": 6.753462834317785,
+      "argmax": 4,
+      "norm": 202.9374565537353
+    },
+    {
+      "origin": 4201,
+      "category": "prediction_planning",
+      "arm": "against",
+      "y": -1,
+      "margin": 8.42633894924054,
+      "argmax": 4,
+      "norm": 203.3973360319624
+    },
+    {
+      "origin": 4201,
+      "category": "prediction_planning",
+      "arm": "along",
+      "y": -1,
+      "margin": -21.468576808175346,
+      "argmax": 3,
+      "norm": 203.4071833664188
+    },
+    {
+      "origin": 4201,
+      "category": "prediction_planning",
+      "arm": "orthogonal_plus",
+      "y": -1,
+      "margin": -6.939337958198092,
+      "argmax": 3,
+      "norm": 202.99583971412844
+    },
+    {
+      "origin": 4201,
+      "category": "prediction_planning",
+      "arm": "orthogonal_minus",
+      "y": -1,
+      "margin": -5.20450346864857,
+      "argmax": 3,
+      "norm": 203.00036883264895
+    },
+    {
+      "origin": 4202,
+      "category": "prediction_planning",
+      "arm": "against",
+      "y": -1,
+      "margin": 8.364380574613772,
+      "argmax": 4,
+      "norm": 203.41490696636734
+    },
+    {
+      "origin": 4202,
+      "category": "prediction_planning",
+      "arm": "along",
+      "y": -1,
+      "margin": -22.21207730369657,
+      "argmax": 3,
+      "norm": 203.4137711631295
+    },
+    {
+      "origin": 4202,
+      "category": "prediction_planning",
+      "arm": "orthogonal_plus",
+      "y": -1,
+      "margin": -6.319754211930407,
+      "argmax": 3,
+      "norm": 202.98563064141743
+    },
+    {
+      "origin": 4202,
+      "category": "prediction_planning",
+      "arm": "orthogonal_minus",
+      "y": -1,
+      "margin": -6.62954608506425,
+      "argmax": 3,
+      "norm": 202.96999642393197
+    },
+    {
+      "origin": 4202,
+      "category": "prediction_planning",
+      "arm": "against",
+      "y": 1,
+      "margin": -9.41767294326884,
+      "argmax": 3,
+      "norm": 203.41176727859244
+    },
+    {
+      "origin": 4202,
+      "category": "prediction_planning",
+      "arm": "along",
+      "y": 1,
+      "margin": 22.940088205561104,
+      "argmax": 4,
+      "norm": 203.40010299821435
+    },
+    {
+      "origin": 4202,
+      "category": "prediction_planning",
+      "arm": "orthogonal_plus",
+      "y": 1,
+      "margin": 8.426338949240538,
+      "argmax": 4,
+      "norm": 202.98185296470584
+    },
+    {
+      "origin": 4202,
+      "category": "prediction_planning",
+      "arm": "orthogonal_minus",
+      "y": 1,
+      "margin": 7.620880079092547,
+      "argmax": 4,
+      "norm": 202.9687289922587
+    },
+    {
+      "origin": 4203,
+      "category": "prediction_planning",
+      "arm": "against",
+      "y": 1,
+      "margin": -8.426338949240542,
+      "argmax": 3,
+      "norm": 203.40526843006992
+    },
+    {
+      "origin": 4203,
+      "category": "prediction_planning",
+      "arm": "along",
+      "y": 1,
+      "margin": 19.640804756685668,
+      "argmax": 4,
+      "norm": 203.3795029820612
+    },
+    {
+      "origin": 4203,
+      "category": "prediction_planning",
+      "arm": "orthogonal_plus",
+      "y": 1,
+      "margin": 6.6295460850642485,
+      "argmax": 4,
+      "norm": 203.0114882487526
+    },
+    {
+      "origin": 4203,
+      "category": "prediction_planning",
+      "arm": "orthogonal_minus",
+      "y": 1,
+      "margin": 6.443670961183942,
+      "argmax": 4,
+      "norm": 202.98867233576652
+    },
+    {
+      "origin": 4203,
+      "category": "prediction_planning",
+      "arm": "against",
+      "y": -1,
+      "margin": 8.42633894924054,
+      "argmax": 4,
+      "norm": 203.39937996497872
+    },
+    {
+      "origin": 4203,
+      "category": "prediction_planning",
+      "arm": "along",
+      "y": -1,
+      "margin": -22.27403567832334,
+      "argmax": 3,
+      "norm": 203.4177687749231
+    },
+    {
+      "origin": 4203,
+      "category": "prediction_planning",
+      "arm": "orthogonal_plus",
+      "y": -1,
+      "margin": -6.319754211930405,
+      "argmax": 3,
+      "norm": 202.96871754879746
+    },
+    {
+      "origin": 4203,
+      "category": "prediction_planning",
+      "arm": "orthogonal_minus",
+      "y": -1,
+      "margin": -6.629546085064247,
+      "argmax": 3,
+      "norm": 202.95968956828042
+    },
+    {
+      "origin": 4204,
+      "category": "prediction_planning",
+      "arm": "against",
+      "y": -1,
+      "margin": 9.045922695508226,
+      "argmax": 4,
+      "norm": 203.41074135134735
+    },
+    {
+      "origin": 4204,
+      "category": "prediction_planning",
+      "arm": "along",
+      "y": -1,
+      "margin": -22.181098116383186,
+      "argmax": 3,
+      "norm": 203.4123308647085
+    },
+    {
+      "origin": 4204,
+      "category": "prediction_planning",
+      "arm": "orthogonal_plus",
+      "y": -1,
+      "margin": -6.753462834317785,
+      "argmax": 3,
+      "norm": 202.96752424536297
+    },
+    {
+      "origin": 4204,
+      "category": "prediction_planning",
+      "arm": "orthogonal_minus",
+      "y": -1,
+      "margin": -5.452336967155643,
+      "argmax": 3,
+      "norm": 202.95626199277024
+    },
+    {
+      "origin": 4204,
+      "category": "prediction_planning",
+      "arm": "against",
+      "y": 1,
+      "margin": -10.223131813416833,
+      "argmax": 3,
+      "norm": 203.4045685613321
+    },
+    {
+      "origin": 4204,
+      "category": "prediction_planning",
+      "arm": "along",
+      "y": 1,
+      "margin": 22.831661049964257,
+      "argmax": 4,
+      "norm": 203.37770724520385
+    },
+    {
+      "origin": 4204,
+      "category": "prediction_planning",
+      "arm": "orthogonal_plus",
+      "y": 1,
+      "margin": 8.240463825360234,
+      "argmax": 4,
+      "norm": 202.95677255861924
+    },
+    {
+      "origin": 4204,
+      "category": "prediction_planning",
+      "arm": "orthogonal_minus",
+      "y": 1,
+      "margin": 7.125213082078398,
+      "argmax": 4,
+      "norm": 202.98884263337916
+    },
+    {
+      "origin": 4205,
+      "category": "prediction_planning",
+      "arm": "against",
+      "y": 1,
+      "margin": -8.178505450733464,
+      "argmax": 3,
+      "norm": 203.38839482840837
+    },
+    {
+      "origin": 4205,
+      "category": "prediction_planning",
+      "arm": "along",
+      "y": 1,
+      "margin": 19.516888007432133,
+      "argmax": 4,
+      "norm": 203.37335328194544
+    },
+    {
+      "origin": 4205,
+      "category": "prediction_planning",
+      "arm": "orthogonal_plus",
+      "y": 1,
+      "margin": 6.195837462676867,
+      "argmax": 4,
+      "norm": 202.99072883299468
+    },
+    {
+      "origin": 4205,
+      "category": "prediction_planning",
+      "arm": "orthogonal_minus",
+      "y": 1,
+      "margin": 7.1252130820784,
+      "argmax": 4,
+      "norm": 203.00311060946498
+    },
+    {
+      "origin": 4205,
+      "category": "prediction_planning",
+      "arm": "against",
+      "y": -1,
+      "margin": 8.240463825360234,
+      "argmax": 4,
+      "norm": 203.40715928918755
+    },
+    {
+      "origin": 4205,
+      "category": "prediction_planning",
+      "arm": "along",
+      "y": -1,
+      "margin": -21.003888998474583,
+      "argmax": 3,
+      "norm": 203.38560221462424
+    },
+    {
+      "origin": 4205,
+      "category": "prediction_planning",
+      "arm": "orthogonal_plus",
+      "y": -1,
+      "margin": -6.195837462676867,
+      "argmax": 3,
+      "norm": 202.95697655118786
+    },
+    {
+      "origin": 4205,
+      "category": "prediction_planning",
+      "arm": "orthogonal_minus",
+      "y": -1,
+      "margin": -5.63821209103595,
+      "argmax": 3,
+      "norm": 202.97122453001018
+    },
+    {
+      "origin": 4300,
+      "category": "memory_transfer",
+      "arm": "against",
+      "y": -1,
+      "margin": 10.532923686550676,
+      "argmax": 4,
+      "norm": 203.4010242334454
+    },
+    {
+      "origin": 4300,
+      "category": "memory_transfer",
+      "arm": "along",
+      "y": -1,
+      "margin": -29.290821604804893,
+      "argmax": 3,
+      "norm": 202.93525619808838
+    },
+    {
+      "origin": 4300,
+      "category": "memory_transfer",
+      "arm": "orthogonal_plus",
+      "y": -1,
+      "margin": -9.169839444761763,
+      "argmax": 3,
+      "norm": 202.96579866203572
+    },
+    {
+      "origin": 4300,
+      "category": "memory_transfer",
+      "arm": "orthogonal_minus",
+      "y": -1,
+      "margin": -8.736130822374383,
+      "argmax": 3,
+      "norm": 202.99544464078386
+    },
+    {
+      "origin": 4300,
+      "category": "memory_transfer",
+      "arm": "against",
+      "y": 1,
+      "margin": -10.285090188043599,
+      "argmax": 3,
+      "norm": 203.39807860849902
+    },
+    {
+      "origin": 4300,
+      "category": "memory_transfer",
+      "arm": "along",
+      "y": 1,
+      "margin": 26.23162685760819,
+      "argmax": 4,
+      "norm": 203.3875734189208
+    },
+    {
+      "origin": 4300,
+      "category": "memory_transfer",
+      "arm": "orthogonal_plus",
+      "y": 1,
+      "margin": 9.85138156565622,
+      "argmax": 4,
+      "norm": 202.99145400871421
+    },
+    {
+      "origin": 4300,
+      "category": "memory_transfer",
+      "arm": "orthogonal_minus",
+      "y": 1,
+      "margin": 9.35571456864207,
+      "argmax": 4,
+      "norm": 202.9911331248866
+    },
+    {
+      "origin": 4301,
+      "category": "memory_transfer",
+      "arm": "against",
+      "y": 1,
+      "margin": -10.78075718505775,
+      "argmax": 3,
+      "norm": 202.9374175860248
+    },
+    {
+      "origin": 4301,
+      "category": "memory_transfer",
+      "arm": "along",
+      "y": 1,
+      "margin": 27.308153616748296,
+      "argmax": 4,
+      "norm": 203.38601652556187
+    },
+    {
+      "origin": 4301,
+      "category": "memory_transfer",
+      "arm": "orthogonal_plus",
+      "y": 1,
+      "margin": 9.47963131789561,
+      "argmax": 4,
+      "norm": 202.9737590269585
+    },
+    {
+      "origin": 4301,
+      "category": "memory_transfer",
+      "arm": "orthogonal_minus",
+      "y": 1,
+      "margin": 10.84271555968452,
+      "argmax": 4,
+      "norm": 202.98017543550466
+    },
+    {
+      "origin": 4301,
+      "category": "memory_transfer",
+      "arm": "against",
+      "y": -1,
+      "margin": 10.40900693729714,
+      "argmax": 4,
+      "norm": 203.395795313354
+    },
+    {
+      "origin": 4301,
+      "category": "memory_transfer",
+      "arm": "along",
+      "y": -1,
+      "margin": -29.631592665252118,
+      "argmax": 3,
+      "norm": 202.92164079123927
+    },
+    {
+      "origin": 4301,
+      "category": "memory_transfer",
+      "arm": "orthogonal_plus",
+      "y": -1,
+      "margin": -10.099215064163294,
+      "argmax": 3,
+      "norm": 202.97777346195454
+    },
+    {
+      "origin": 4301,
+      "category": "memory_transfer",
+      "arm": "orthogonal_minus",
+      "y": -1,
+      "margin": -8.178505450733466,
+      "argmax": 3,
+      "norm": 202.97223524327822
+    },
+    {
+      "origin": 4302,
+      "category": "memory_transfer",
+      "arm": "against",
+      "y": -1,
+      "margin": 10.532923686550676,
+      "argmax": 4,
+      "norm": 203.39408937490407
+    },
+    {
+      "origin": 4302,
+      "category": "memory_transfer",
+      "arm": "along",
+      "y": -1,
+      "margin": -28.020674924956136,
+      "argmax": 3,
+      "norm": 203.3898330110269
+    },
+    {
+      "origin": 4302,
+      "category": "memory_transfer",
+      "arm": "orthogonal_plus",
+      "y": -1,
+      "margin": -8.116547076106698,
+      "argmax": 3,
+      "norm": 202.95443888288398
+    },
+    {
+      "origin": 4302,
+      "category": "memory_transfer",
+      "arm": "orthogonal_minus",
+      "y": -1,
+      "margin": -8.364380574613772,
+      "argmax": 3,
+      "norm": 202.97773085220453
+    },
+    {
+      "origin": 4302,
+      "category": "memory_transfer",
+      "arm": "against",
+      "y": 1,
+      "margin": -10.594882061177444,
+      "argmax": 3,
+      "norm": 203.41095256188922
+    },
+    {
+      "origin": 4302,
+      "category": "memory_transfer",
+      "arm": "along",
+      "y": 1,
+      "margin": 24.30317244735001,
+      "argmax": 4,
+      "norm": 203.40301931846253
+    },
+    {
+      "origin": 4302,
+      "category": "memory_transfer",
+      "arm": "orthogonal_plus",
+      "y": 1,
+      "margin": 8.674172447747614,
+      "argmax": 4,
+      "norm": 202.99599955129952
+    },
+    {
+      "origin": 4302,
+      "category": "memory_transfer",
+      "arm": "orthogonal_minus",
+      "y": 1,
+      "margin": 8.054588701479927,
+      "argmax": 4,
+      "norm": 202.98613693257752
+    },
+    {
+      "origin": 4303,
+      "category": "memory_transfer",
+      "arm": "against",
+      "y": 1,
+      "margin": -10.161173438790064,
+      "argmax": 3,
+      "norm": 203.39957934270777
+    },
+    {
+      "origin": 4303,
+      "category": "memory_transfer",
+      "arm": "along",
+      "y": 1,
+      "margin": 26.107710108354652,
+      "argmax": 4,
+      "norm": 203.38784319406054
+    },
+    {
+      "origin": 4303,
+      "category": "memory_transfer",
+      "arm": "orthogonal_plus",
+      "y": 1,
+      "margin": 9.479631317895608,
+      "argmax": 4,
+      "norm": 203.0129129286265
+    },
+    {
+      "origin": 4303,
+      "category": "memory_transfer",
+      "arm": "orthogonal_minus",
+      "y": 1,
+      "margin": 9.913339940282988,
+      "argmax": 4,
+      "norm": 203.00895712835325
+    },
+    {
+      "origin": 4303,
+      "category": "memory_transfer",
+      "arm": "against",
+      "y": -1,
+      "margin": 10.037256689536525,
+      "argmax": 4,
+      "norm": 203.40741484605022
+    },
+    {
+      "origin": 4303,
+      "category": "memory_transfer",
+      "arm": "along",
+      "y": -1,
+      "margin": -29.329545588946623,
+      "argmax": 3,
+      "norm": 202.91013364912226
+    },
+    {
+      "origin": 4303,
+      "category": "memory_transfer",
+      "arm": "orthogonal_plus",
+      "y": -1,
+      "margin": -9.293756194015302,
+      "argmax": 3,
+      "norm": 203.00449739349583
+    },
+    {
+      "origin": 4303,
+      "category": "memory_transfer",
+      "arm": "orthogonal_minus",
+      "y": -1,
+      "margin": -9.169839444761763,
+      "argmax": 3,
+      "norm": 203.0029958666324
+    },
+    {
+      "origin": 4304,
+      "category": "memory_transfer",
+      "arm": "against",
+      "y": -1,
+      "margin": 10.904673934311289,
+      "argmax": 4,
+      "norm": 203.39622980515358
+    },
+    {
+      "origin": 4304,
+      "category": "memory_transfer",
+      "arm": "along",
+      "y": -1,
+      "margin": -30.127259662266272,
+      "argmax": 3,
+      "norm": 202.92329471161287
+    },
+    {
+      "origin": 4304,
+      "category": "memory_transfer",
+      "arm": "orthogonal_plus",
+      "y": -1,
+      "margin": -9.541589692522376,
+      "argmax": 3,
+      "norm": 202.97065602971864
+    },
+    {
+      "origin": 4304,
+      "category": "memory_transfer",
+      "arm": "orthogonal_minus",
+      "y": -1,
+      "margin": -8.860047571627922,
+      "argmax": 3,
+      "norm": 202.96461322432214
+    },
+    {
+      "origin": 4304,
+      "category": "memory_transfer",
+      "arm": "against",
+      "y": 1,
+      "margin": -10.099215064163296,
+      "argmax": 3,
+      "norm": 203.39195000750806
+    },
+    {
+      "origin": 4304,
+      "category": "memory_transfer",
+      "arm": "along",
+      "y": 1,
+      "margin": 25.627532704997193,
+      "argmax": 4,
+      "norm": 203.3735292382928
+    },
+    {
+      "origin": 4304,
+      "category": "memory_transfer",
+      "arm": "orthogonal_plus",
+      "y": 1,
+      "margin": 9.231797819388532,
+      "argmax": 4,
+      "norm": 202.96742611113132
+    },
+    {
+      "origin": 4304,
+      "category": "memory_transfer",
+      "arm": "orthogonal_minus",
+      "y": 1,
+      "margin": 9.541589692522377,
+      "argmax": 4,
+      "norm": 202.97716147161705
+    },
+    {
+      "origin": 4305,
+      "category": "memory_transfer",
+      "arm": "against",
+      "y": 1,
+      "margin": -10.037256689536527,
+      "argmax": 3,
+      "norm": 203.38616408067364
+    },
+    {
+      "origin": 4305,
+      "category": "memory_transfer",
+      "arm": "along",
+      "y": 1,
+      "margin": 26.200647670294806,
+      "argmax": 4,
+      "norm": 203.37433324554195
+    },
+    {
+      "origin": 4305,
+      "category": "memory_transfer",
+      "arm": "orthogonal_plus",
+      "y": 1,
+      "margin": 9.417672943268839,
+      "argmax": 4,
+      "norm": 202.98679978374258
+    },
+    {
+      "origin": 4305,
+      "category": "memory_transfer",
+      "arm": "orthogonal_minus",
+      "y": 1,
+      "margin": 9.975298314909757,
+      "argmax": 4,
+      "norm": 203.00077118534188
+    },
+    {
+      "origin": 4305,
+      "category": "memory_transfer",
+      "arm": "against",
+      "y": -1,
+      "margin": 9.975298314909757,
+      "argmax": 4,
+      "norm": 203.39575395723372
+    },
+    {
+      "origin": 4305,
+      "category": "memory_transfer",
+      "arm": "along",
+      "y": -1,
+      "margin": -28.051654112269517,
+      "argmax": 3,
+      "norm": 203.40057558952174
+    },
+    {
+      "origin": 4305,
+      "category": "memory_transfer",
+      "arm": "orthogonal_plus",
+      "y": -1,
+      "margin": -8.116547076106697,
+      "argmax": 3,
+      "norm": 203.00803410739476
+    },
+    {
+      "origin": 4305,
+      "category": "memory_transfer",
+      "arm": "orthogonal_minus",
+      "y": -1,
+      "margin": -8.98396432088146,
+      "argmax": 3,
+      "norm": 202.98952385817907
+    }
+  ],
+  "provenance": {
+    "implementation": "d09f9c2b4801002454ed41e58fdb65347904e2b2",
+    "bundle_sha256": "8155fb3bff953b83baf9dc1b3ca184423fdb347ad9f05f3c4de96c5246a28541",
+    "ledger_sha256": "480449ee46d9601f8a74ae094bb8279cb86e210af855909ba606ba5f3fc5e5cd",
+    "notebook_elapsed_s": 281.963791019,
+    "archive_sha256": "df2d632d232052412b3fcf92cf9f858d0aba33aef430acdd7c97cbbcd899f375"
+  },
+  "scope_notes": [
+    "Only the ordered temporal arm has a defined correct action; duplicate frames allow either key and latent balanced labels are not competence accuracy.",
+    "Planning is a text-specified two-tick rule versus supplied endpoints, not learned native dynamics or long-horizon planning.",
+    "Relevant, irrelevant and reversed supplied rules are not an actual persistent memory manipulation. Reversed supplied rules give the opposite reference answer, so 0/12 against the original reference is not a memory error.",
+    "B63 frozen axis interventions support synthetic action-level sufficiency; source-axis reconstruction from earlier raw evidence remains pending. No native outcome or necessity."
+  ]
+}
