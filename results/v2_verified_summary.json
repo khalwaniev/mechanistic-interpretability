@@ -69,14 +69,15 @@
   },
   "total_attempted": 477,
   "total_completed": 477,
-  "classification": "ledger gates pass; NPZ fingerprint verification pending",
+  "classification": "complete confirmatory result",
   "ledger_verdict": "local donor-consistent control-specific margin effect",
-  "confirmatory_verdict": null,
+  "confirmatory_verdict": "local donor-consistent control-specific margin effect",
   "artifact_inventory": {
-    "present_verified": 16,
-    "npz_checked": [],
-    "scope": "ledger and included artifacts only",
-    "missing_npz_count": 135
+    "present_verified": 151,
+    "npz_checked_count": 135,
+    "scope": "full inventory",
+    "missing_npz_count": 0,
+    "transfer_sha256": "4cea0549a9359ffdf4a8c497492f0b4a2d8205d8af48cb923ed8819fab0552ba"
   },
   "site_selection": {
     "winner": 47,

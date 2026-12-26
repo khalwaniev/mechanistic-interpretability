@@ -4,7 +4,7 @@ Ahmad Zulfikar Alwani — Independent research on generalist game agents. [Inter
 
 ## Abstract
 
-A generalist agent must convert internal representations into legal actions, yet the presence of action-related information need not imply control over the selected action. We investigate this distinction in two authentic Generalist Gaming Agent (GGA) baselines using controlled synthetic tasks, matched activation interventions, and analysis of full-action decisions. In Drex Max V3, a frozen spatial steering experiment localized direction-specific causal sensitivity to Block 47: the target-minus-nuisance contrast was 0.600 temperature-scaled log-odds (95% seed-stratified interval [0.556, 0.645]), but none of 48 donor replacements transferred the action. A separate depth diagnostic found stronger directional effects at Block 55 and a reversal in left–right asymmetry; neither intermediate site transferred the action, whereas terminal Block 63 did so in all 16 trials. In a fresh context diagnostic, Drex followed rather than opposed visual movement in 11/12 ordered-frame braking cases, while correctly solving all tested explicit two-tick and supplied-rule cases. A frozen terminal direction edit transferred all 24 decisions in those latter two competent task families, compared with zero transfers among 48 matched orthogonal controls. In Gemma 4, semantic remapping and action-generation form were separable failure modes. An explicit-intent-derived direction showed reduced alignment in all six reversed-right semantic failures at Block 45, yet a controlled matched-donor patch at Blocks 30 and 45 recovered none of six reproducible wrong-left recipients at either site. These results demonstrate bounded synthetic causal sensitivity, action sufficiency and a negative rescue result, rather than a unique natural circuit or a verified native performance bottleneck.
+A generalist agent must convert internal representations into legal actions, yet the presence of action-related information need not imply control over the selected action. We investigate this distinction in two authentic Generalist Gaming Agent (GGA) baselines using controlled synthetic tasks, matched activation interventions, and analysis of full-action decisions. In Drex Max V3, a frozen spatial steering experiment localized direction-specific causal sensitivity to Block 47: the target-minus-nuisance contrast was 0.600 temperature-scaled log-odds (95% seed-stratified interval [0.556, 0.645]), but none of 48 donor replacements transferred the action. A separate depth diagnostic found stronger directional effects at Block 55 and a reversal in left–right asymmetry; neither intermediate site transferred the action, whereas terminal Block 63 did so in all 16 trials. In a fresh context diagnostic, Drex followed rather than opposed visual movement in 11/12 ordered-frame braking cases, while correctly solving all tested explicit two-tick and supplied-rule cases. A frozen terminal direction edit transferred all 24 decisions in those latter two competent task families, compared with zero transfers among 48 matched orthogonal controls. A disjoint visual-derived direction also transferred 24/24 actions at B63 across semantic mapping and explicit-action tasks, but 0/24 at B55. In Gemma 4, a schema prompt restored holds in 48/48 fresh DEV cases while reversed relational accuracy remained 6/12. Semantic remapping and action-generation form were separable failure modes. An explicit-intent-derived direction showed reduced alignment in all six reversed-right semantic failures at Block 45, yet a controlled matched-donor patch at Blocks 30 and 45 recovered none of six reproducible wrong-left recipients at either site. These results demonstrate bounded synthetic causal sensitivity, action sufficiency and a negative rescue result, rather than a unique natural circuit or a verified native performance bottleneck.
 
 ## 1. Research question
 
@@ -70,7 +70,7 @@ The minus task-axis edit is *against* the correct direction; plus is *along*. BF
 
 $$S=y\left[\frac{m_{\perp+}+m_{\perp-}}{2}-m_{\mathrm{against}}\right].$$
 
-Average reciprocal recipients within each of six origins before reporting mean $S$. The frozen source-axis bytes and the actual norm/projection witnesses were audited; independent derivation of the earlier visual axis remains pending its raw source evidence. The tested axis is an intervention, not proof of natural causal necessity or a learned dynamics circuit.
+Average reciprocal recipients within each of six origins before reporting mean $S$. The frozen source-axis bytes, original visual DEV derivation, and actual norm/projection witnesses were independently audited. The tested axis is an intervention, not proof of natural causal necessity or a learned dynamics circuit.
 
 ### 3.3 Gemma behavioral and neural diagnostics
 
@@ -107,7 +107,7 @@ Independent DEV validation yielded D=0.5499 with both directions positive. Held-
 
 ![Origin-level held-out contrast and intervals](figures/v2_confirmation_contrasts.svg)
 
-No target replacement transferred a full action (0/48). The original recipient remained the winner. The ledger-level prespecified margin gate passed, whereas the full-action gate failed. The compact original archive omits 135 activation NPZ files, so independent byte-level artifact certification remains incomplete. This caveat does not erase the ledger result, but it limits definitive confirmation.
+No target replacement transferred a full action (0/48). The original recipient remained the winner. The ledger-level prespecified margin gate passed, whereas the full-action gate failed. All 135 formerly omitted activation NPZ files have now been independently verified against ledger fingerprints; the complete 151-file source/output inventory passes. The confirmatory verdict is a local donor-consistent control-specific margin effect, not full-action transfer.
 
 The direction breakdown was exploratory: left donor effect $A=0.780$ and $Q=0.627$, right donor $A=0.114$ and $Q=-0.077$. Equal reciprocal target displacement norms rule out difference in absolute edit magnitude as the explanation of this asymmetry. The aggregate positive specificity is not evidence of equally strong specificity in both directions.
 
@@ -155,11 +155,34 @@ Drex selected the optimal action in all 12 text-specified two-tick rule cases an
 
 All six origin means were positive in each routed category. The B63 direction was frozen before the context experiment. These controlled results establish action-level sufficiency of that terminal edit on tested competent states and discriminate it from magnitude-matched orthogonal disruption. They do not explain why native planning or memory succeeds or fails, and do not demonstrate recovery of a failed native action.
 
+### 4.3.1 Cross-task control by a frozen visual direction
+
+A separate, fresh causal experiment tested whether a direction estimated from visual DEV states generalized across task meanings. All 221 assigned forwards completed; all 26 retained NPZ files matched ledger fingerprints. The source axis was independently reconstructed from 24 visual DEV captures (six paired origins) at both sites, with maximum unit-component error $2.78\times10^{-17}$. The subsequent context experiment reused the exact axis and parent bundle.
+
+For each site and task family, six fresh origins supplied two reciprocal recipients; all 24 clean decisions were correct. For clean direction sign $y\in\{-1,+1\}$ and right-minus-left margin $m$, specificity is $S=y[(m_{\perp+}+m_{\perp-})/2-m_{\rm against}]$, averaged first over the two reciprocal recipients of each origin. The along-minus-against contrast is a separate endpoint.
+
+| Task | Site | Mean specificity | Opposite action (against axis) | Orthogonal transfer |
+|---|---:|---:|---:|---:|
+| Semantic mapping | 55 | 4.353 | 0/12 | 0/24 |
+| Explicit action intent | 55 | 4.453 | 0/12 | 0/24 |
+| Semantic mapping | 63 | 17.810 | 12/12 | 0/24 |
+| Explicit action intent | 63 | 18.492 | 12/12 | 0/24 |
+
+Every origin mean was positive at each site in each task. The controls distinguish directional sufficiency from equal-magnitude disruption; B55 changes margins without transferring the action, while B63 transfers the action in every tested recipient. This generalizes the depth dissociation across controlled task families, without establishing that the axis is naturally necessary or that semantic computation itself is localized at B63. [Origin-level data](results/drex_cross_task_axis.json).
+
 ### 4.4 Gemma: action form and semantic mapping are distinct
 
 Gemma's original breadth screen completed 81 requests and 405/405 target-model forwards. All 72 strict hold cases failed because proposals were taps rather than holds. Post-hoc direction-only performance was 64/72: visual 22/24, semantic 18/24, and explicit intent 24/24. In the semantic subset normal mapping was 12/12, reversed mapping 6/12, with all reversed proposals left. The strict endpoint is valid; it does not establish three independent neural deficits. Direction-only rescoring does not repair the primary endpoint.
 
 ![Strict and direction-only behavioral results](figures/breadth_comparison.svg)
+
+The duration/mapping follow-up (75/75 requests, 447/447 target forwards, 72 checked NPZ) separated the two defects with six origins per module. Stock duration prompts yielded six correct-direction taps, no holds; explicit hold wording yielded six other-form outputs, no strict rescue. The explicit tap control was 6/6 correct. Across relational normal mappings 11/12 directions were correct; reversed mappings were 6/12, with all 12 proposals left. Explicit directions were correct in all 24 matched cases. Thus direction collapse was conditional on relational remapping, not a generic inability to emit right.
+
+A subsequent schema-focused prompt intervention completed 57/57 requests and 363/363 target forwards; all 54 NPZ passed the independent audit. It yielded 48/48 sustained holds on the assigned screen and 42/48 strict correct actions: explicit conditions 24/24, relational normal 12/12, relational reversed 6/12. Every reversed required-right error remained a left hold. This **behavioral prompt intervention** improved action-form compliance on fresh synthetic examples but did not restore semantic remapping. It is not a neural rescue or independent estimate of native recovery. Six same-scene wrong-left recipients with corresponding correct explicit donors and controls were selected from this ledger. The later matched-neural manifest was independently reconstructed exactly, including all input signatures and activation hashes. [Duration and schema results](results/gemma_duration_schema.json).
+
+![Cross-task Drex direction specificity and transfer; Gemma matched behavioral direction by prompt schema](figures/final_transfer_synthesis.svg)
+
+Panel A: points are six origin means per task and site; horizontal marks are their means, and the labels give directed recipient action transfers. Panel B: direction accuracy in distinct six-origin DEV cohorts before and after schema-focused prompting (not paired across cohorts); no claim of a population effect or native recovery.
 
 At B30, the mean pairwise cosine of within-origin semantic mapping contrasts was +0.956 versus −0.155 for intended physical direction; explicit intent direction was +0.941. At B45 the corresponding values were +0.887, +0.041, +0.919. Such representational alignment is observational. Lexical and positional covariation and the rest of the generated action context remain potential explanations.
 
@@ -192,7 +215,7 @@ The context screen also separates an apparently simple temporal-direction failur
 
 In the 13-category stock-agent taxonomy, nine of 39 cells have independently audited synthetic screening evidence (all six neural-focused categories for Drex; three for Gemma). Three coaching/scheduling cells are outside the specified stock configuration; the separate forced-generalist contract is not assessed. Twenty-seven other applicable cells have no independently verified screen. **No native performance bottleneck, causal necessity claim, or independently validated native improvement is established.** See the [complete coverage record](campaign_coverage.json).
 
-The original 135 Drex activation files, earlier Drex cross-task-axis causal raw artifacts, and earlier Gemma duration/mapping and schema-relational raw files have not yet been transferred for this consolidation. Their reported values are not elevated into independently checked quantitative results here. Earlier reports remain in research history. The latest Gemma selection used a frozen manifest linked to the earlier ledger and re-witnessed all six recipients, but is not independent confirmation of that parent selection. Model provenance and package identities are audited within scope; full Gemma weight digest is unavailable. The latest V21 cold-start qualification failed at its wheelhouse mount before model-server startup; it supplies no neural behavior, not evidence of model weakness. Existing native CPU acquisition records require independent raw audit. None of the synthetic tests directly implies competition score.
+The formerly missing initial Drex NPZ, cross-task-axis, Gemma duration/mapping and schema-relational data have now been transferred and independently reconciled. The model identities and package bindings pass within the available evidence; the full Gemma weight digest remains unavailable. Two V21 GPU qualifications failed before model startup (combined mount check and later missing wheelhouse), providing no neural behavior. The earlier failed Drex and Gemma breadth attempts stopped during qualification and are not counted as screening. The recovered native CPU traces contain matched fresh reset and tick witnesses, with 6,001 frames in each of two cases. The active outcome remains unknown due to terminal HUD mismatch; first legal observation is at frame 4, not the required independently established frame 0. The nonentry grade is zero under the grader, but this is a scripted CPU qualification, not an agent trajectory. Neither full native acquisition nor timing isolation passed. No synthetic result directly implies competition score.
 
 For this reason there is no population confidence interval for the exploratory interventions, no claimed universal feature, no native benchmark comparison, and no claim that further fine-tuning or an agent modification improves GGA performance.
 
@@ -202,7 +225,11 @@ These controlled observations sharpen what must be explained in intelligent agen
 
 ## Reproducibility and accountability
 
-[Research history and full provenance](HISTORY.md) · [Initial ledger summary](results/v2_verified_summary.json) · [Depth results](results/depth_summary.json) · [Readout decomposition](results/readout_decomposition.json) · [Breadth results](results/breadth_comparison.json) · [Gemma projection data](results/gemma_cross_task_axis.json) · [Drex context results](results/drex_context.json) · [Gemma matched-neural results](results/gemma_matched_neural.json).
+[Research history and full provenance](HISTORY.md) · [Initial ledger summary](results/v2_verified_summary.json) · [Depth results](results/depth_summary.json) · [Readout decomposition](results/readout_decomposition.json) · [Breadth results](results/breadth_comparison.json) · [Gemma projection data](results/gemma_cross_task_axis.json) · [Drex context results](results/drex_context.json) · [Gemma matched-neural results](results/gemma_matched_neural.json) · [Cross-task axis results](results/drex_cross_task_axis.json) · [Duration and schema results](results/gemma_duration_schema.json).
+
+![Cross-task Drex direction specificity and transfer; Gemma matched behavioral direction by prompt schema](figures/final_transfer_synthesis.svg)
+
+Panel A: points are six origin means per task and site; horizontal marks are their means, and the labels give directed recipient action transfers. Panel B: direction accuracy in distinct six-origin DEV cohorts before and after schema-focused prompting (not paired across cohorts); no claim of a population effect or native recovery.
 
 Reproduce the public derived figures without model execution:
 

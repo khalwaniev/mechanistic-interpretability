@@ -538,7 +538,7 @@
     "archive_sha256": "dbb3d400fb037f8b36da91236a51c3de8674ed78d79db37c9f280a6af7158d9f"
   },
   "scope_notes": [
-    "Selected six reproducible wrong-left recipients, matched explicit correct-right donor and correct-left control. Prior schema raw evidence still pending, input signature equality checked against frozen manifest.",
+    "Selected six reproducible wrong-left recipients, matched explicit correct-right donor and correct-left control. Earlier schema ledger fully re-audited; exact matched manifest, including signatures and array hashes, independently reconstructed.",
     "No rescue at either site and no evidence of directional sufficiency in this tested donor-patch configuration. Orthogonal edits can disrupt action form; none caused correct action.",
     "Controls and patch values independently checked. No proof of absence of relevant information or of universal left bias."
   ]

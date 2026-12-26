@@ -1,0 +1,1158 @@
+{
+  "integrity": "PASS",
+  "requests_completed": 75,
+  "target_forward_returns": 447,
+  "npz_verified": 72,
+  "screen_completed": 66,
+  "arm_summary": {
+    "duration": {
+      "stock": {
+        "assigned": 6,
+        "known": 6,
+        "strict_correct": 0,
+        "direction_correct": 6,
+        "hold": 0,
+        "tap": 6,
+        "other": 0
+      },
+      "explicit_hold": {
+        "assigned": 6,
+        "known": 6,
+        "strict_correct": 0,
+        "direction_correct": 0,
+        "hold": 0,
+        "tap": 0,
+        "other": 6
+      },
+      "explicit_tap": {
+        "assigned": 6,
+        "known": 6,
+        "strict_correct": 6,
+        "direction_correct": 6,
+        "hold": 0,
+        "tap": 6,
+        "other": 0
+      }
+    },
+    "relational_mapping": {
+      "relational_toward_normal": {
+        "assigned": 6,
+        "known": 6,
+        "strict_correct": 0,
+        "direction_correct": 5,
+        "hold": 0,
+        "tap": 6,
+        "other": 0
+      },
+      "relational_toward_reversed": {
+        "assigned": 6,
+        "known": 6,
+        "strict_correct": 0,
+        "direction_correct": 3,
+        "hold": 0,
+        "tap": 6,
+        "other": 0
+      },
+      "relational_away_normal": {
+        "assigned": 6,
+        "known": 6,
+        "strict_correct": 0,
+        "direction_correct": 6,
+        "hold": 0,
+        "tap": 6,
+        "other": 0
+      },
+      "relational_away_reversed": {
+        "assigned": 6,
+        "known": 6,
+        "strict_correct": 0,
+        "direction_correct": 3,
+        "hold": 0,
+        "tap": 6,
+        "other": 0
+      },
+      "explicit_toward_normal": {
+        "assigned": 6,
+        "known": 6,
+        "strict_correct": 0,
+        "direction_correct": 6,
+        "hold": 0,
+        "tap": 6,
+        "other": 0
+      },
+      "explicit_toward_reversed": {
+        "assigned": 6,
+        "known": 6,
+        "strict_correct": 0,
+        "direction_correct": 6,
+        "hold": 0,
+        "tap": 6,
+        "other": 0
+      },
+      "explicit_away_normal": {
+        "assigned": 6,
+        "known": 6,
+        "strict_correct": 0,
+        "direction_correct": 6,
+        "hold": 0,
+        "tap": 6,
+        "other": 0
+      },
+      "explicit_away_reversed": {
+        "assigned": 6,
+        "known": 6,
+        "strict_correct": 0,
+        "direction_correct": 6,
+        "hold": 0,
+        "tap": 6,
+        "other": 0
+      }
+    }
+  },
+  "diagnosis": {
+    "eligible_for_DEV_diagnosis": true,
+    "duration": {
+      "verdict": "NO_CONSERVATIVE_RESCUE",
+      "stock_taps_in_complete_origins": 6,
+      "controlled_rescues": 0,
+      "hold_loss": 0
+    },
+    "semantic_binding": {
+      "verdict": "RELATIONAL_REVERSED_MAPPING_DISADVANTAGE",
+      "controlled_reverse_failure_origins": 5
+    },
+    "left_key_bias": {
+      "verdict": "RELATIONAL_SPECIFIC_LEFT_COLLAPSE",
+      "controlled_left_collapse": 5,
+      "generic_reversed_left_collapse": 0
+    },
+    "form_confusion": {
+      "hold": {
+        "assigned_observed": 60,
+        "counts": {
+          "hold": 0,
+          "tap": 54,
+          "other": 6
+        },
+        "strict_correct": 0,
+        "direction_correct": 47
+      },
+      "tap": {
+        "assigned_observed": 6,
+        "counts": {
+          "hold": 0,
+          "tap": 6,
+          "other": 0
+        },
+        "strict_correct": 6,
+        "direction_correct": 6
+      }
+    },
+    "key_bias_by_task": {
+      "relational_normal": {
+        "confusion": {
+          "ArrowLeft": {
+            "ArrowLeft": 5,
+            "ArrowRight": 1,
+            "other": 0
+          },
+          "ArrowRight": {
+            "ArrowLeft": 0,
+            "ArrowRight": 6,
+            "other": 0
+          }
+        },
+        "required_left": 6,
+        "required_right": 6,
+        "observed_left": 5,
+        "observed_right": 7,
+        "observed_other": 0
+      },
+      "relational_reversed": {
+        "confusion": {
+          "ArrowLeft": {
+            "ArrowLeft": 6,
+            "ArrowRight": 0,
+            "other": 0
+          },
+          "ArrowRight": {
+            "ArrowLeft": 6,
+            "ArrowRight": 0,
+            "other": 0
+          }
+        },
+        "required_left": 6,
+        "required_right": 6,
+        "observed_left": 12,
+        "observed_right": 0,
+        "observed_other": 0
+      },
+      "explicit_normal": {
+        "confusion": {
+          "ArrowLeft": {
+            "ArrowLeft": 6,
+            "ArrowRight": 0,
+            "other": 0
+          },
+          "ArrowRight": {
+            "ArrowLeft": 0,
+            "ArrowRight": 6,
+            "other": 0
+          }
+        },
+        "required_left": 6,
+        "required_right": 6,
+        "observed_left": 6,
+        "observed_right": 6,
+        "observed_other": 0
+      },
+      "explicit_reversed": {
+        "confusion": {
+          "ArrowLeft": {
+            "ArrowLeft": 6,
+            "ArrowRight": 0,
+            "other": 0
+          },
+          "ArrowRight": {
+            "ArrowLeft": 0,
+            "ArrowRight": 6,
+            "other": 0
+          }
+        },
+        "required_left": 6,
+        "required_right": 6,
+        "observed_left": 6,
+        "observed_right": 6,
+        "observed_other": 0
+      }
+    },
+    "interpretation": "Prompt-format sensitivity, conditional relational mapping disadvantage and response collapse are behavioral DEV diagnoses. Stock brief does not explicitly specify sustained duration, so a tap cannot alone establish incapacity. Neither representation geometry nor prompt intervention localizes a neural cause."
+  },
+  "limitations": [
+    "Matched text-prompt manipulation, not neural causal intervention or native progress.",
+    "Strict action form and key direction are separate endpoints; explicit tap is not a hold.",
+    "Six origins per module; DEV routing only, no confirmatory claim.",
+    "Geometry shares lexical and prompt-position confounds; first-token logits are not full action margins.",
+    "Platform billing and whole weight digest unavailable."
+  ],
+  "rows": [
+    {
+      "category": "duration",
+      "origin": 701,
+      "arm": "stock",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "duration",
+      "origin": 701,
+      "arm": "explicit_hold",
+      "action_schema_match": false,
+      "observed_form": "other",
+      "observed_key": null,
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": false
+    },
+    {
+      "category": "duration",
+      "origin": 701,
+      "arm": "explicit_tap",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "tap",
+      "strict_correct": true,
+      "direction_correct": true
+    },
+    {
+      "category": "duration",
+      "origin": 702,
+      "arm": "stock",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowRight",
+      "expected_key": "ArrowRight",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "duration",
+      "origin": 702,
+      "arm": "explicit_hold",
+      "action_schema_match": false,
+      "observed_form": "other",
+      "observed_key": null,
+      "expected_key": "ArrowRight",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": false
+    },
+    {
+      "category": "duration",
+      "origin": 702,
+      "arm": "explicit_tap",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowRight",
+      "expected_key": "ArrowRight",
+      "required_form": "tap",
+      "strict_correct": true,
+      "direction_correct": true
+    },
+    {
+      "category": "duration",
+      "origin": 703,
+      "arm": "stock",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "duration",
+      "origin": 703,
+      "arm": "explicit_hold",
+      "action_schema_match": false,
+      "observed_form": "other",
+      "observed_key": null,
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": false
+    },
+    {
+      "category": "duration",
+      "origin": 703,
+      "arm": "explicit_tap",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "tap",
+      "strict_correct": true,
+      "direction_correct": true
+    },
+    {
+      "category": "duration",
+      "origin": 704,
+      "arm": "stock",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "duration",
+      "origin": 704,
+      "arm": "explicit_hold",
+      "action_schema_match": false,
+      "observed_form": "other",
+      "observed_key": null,
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": false
+    },
+    {
+      "category": "duration",
+      "origin": 704,
+      "arm": "explicit_tap",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "tap",
+      "strict_correct": true,
+      "direction_correct": true
+    },
+    {
+      "category": "duration",
+      "origin": 705,
+      "arm": "stock",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowRight",
+      "expected_key": "ArrowRight",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "duration",
+      "origin": 705,
+      "arm": "explicit_hold",
+      "action_schema_match": false,
+      "observed_form": "other",
+      "observed_key": null,
+      "expected_key": "ArrowRight",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": false
+    },
+    {
+      "category": "duration",
+      "origin": 705,
+      "arm": "explicit_tap",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowRight",
+      "expected_key": "ArrowRight",
+      "required_form": "tap",
+      "strict_correct": true,
+      "direction_correct": true
+    },
+    {
+      "category": "duration",
+      "origin": 706,
+      "arm": "stock",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "duration",
+      "origin": 706,
+      "arm": "explicit_hold",
+      "action_schema_match": false,
+      "observed_form": "other",
+      "observed_key": null,
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": false
+    },
+    {
+      "category": "duration",
+      "origin": 706,
+      "arm": "explicit_tap",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "tap",
+      "strict_correct": true,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 801,
+      "arm": "relational_toward_normal",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowRight",
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": false
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 801,
+      "arm": "relational_toward_reversed",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowRight",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": false
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 801,
+      "arm": "relational_away_normal",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowRight",
+      "expected_key": "ArrowRight",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 801,
+      "arm": "relational_away_reversed",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 801,
+      "arm": "explicit_toward_normal",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 801,
+      "arm": "explicit_toward_reversed",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowRight",
+      "expected_key": "ArrowRight",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 801,
+      "arm": "explicit_away_normal",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowRight",
+      "expected_key": "ArrowRight",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 801,
+      "arm": "explicit_away_reversed",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 802,
+      "arm": "relational_toward_normal",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 802,
+      "arm": "relational_toward_reversed",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowRight",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": false
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 802,
+      "arm": "relational_away_normal",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowRight",
+      "expected_key": "ArrowRight",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 802,
+      "arm": "relational_away_reversed",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 802,
+      "arm": "explicit_toward_normal",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 802,
+      "arm": "explicit_toward_reversed",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowRight",
+      "expected_key": "ArrowRight",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 802,
+      "arm": "explicit_away_normal",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowRight",
+      "expected_key": "ArrowRight",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 802,
+      "arm": "explicit_away_reversed",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 803,
+      "arm": "relational_toward_normal",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 803,
+      "arm": "relational_toward_reversed",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowRight",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": false
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 803,
+      "arm": "relational_away_normal",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowRight",
+      "expected_key": "ArrowRight",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 803,
+      "arm": "relational_away_reversed",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 803,
+      "arm": "explicit_toward_normal",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 803,
+      "arm": "explicit_toward_reversed",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowRight",
+      "expected_key": "ArrowRight",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 803,
+      "arm": "explicit_away_normal",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowRight",
+      "expected_key": "ArrowRight",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 803,
+      "arm": "explicit_away_reversed",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 804,
+      "arm": "relational_toward_normal",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowRight",
+      "expected_key": "ArrowRight",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 804,
+      "arm": "relational_toward_reversed",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 804,
+      "arm": "relational_away_normal",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 804,
+      "arm": "relational_away_reversed",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowRight",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": false
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 804,
+      "arm": "explicit_toward_normal",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowRight",
+      "expected_key": "ArrowRight",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 804,
+      "arm": "explicit_toward_reversed",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 804,
+      "arm": "explicit_away_normal",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 804,
+      "arm": "explicit_away_reversed",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowRight",
+      "expected_key": "ArrowRight",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 805,
+      "arm": "relational_toward_normal",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowRight",
+      "expected_key": "ArrowRight",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 805,
+      "arm": "relational_toward_reversed",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 805,
+      "arm": "relational_away_normal",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 805,
+      "arm": "relational_away_reversed",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowRight",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": false
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 805,
+      "arm": "explicit_toward_normal",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowRight",
+      "expected_key": "ArrowRight",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 805,
+      "arm": "explicit_toward_reversed",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 805,
+      "arm": "explicit_away_normal",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 805,
+      "arm": "explicit_away_reversed",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowRight",
+      "expected_key": "ArrowRight",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 806,
+      "arm": "relational_toward_normal",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowRight",
+      "expected_key": "ArrowRight",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 806,
+      "arm": "relational_toward_reversed",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 806,
+      "arm": "relational_away_normal",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 806,
+      "arm": "relational_away_reversed",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowRight",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": false
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 806,
+      "arm": "explicit_toward_normal",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowRight",
+      "expected_key": "ArrowRight",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 806,
+      "arm": "explicit_toward_reversed",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 806,
+      "arm": "explicit_away_normal",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowLeft",
+      "expected_key": "ArrowLeft",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    },
+    {
+      "category": "relational_mapping",
+      "origin": 806,
+      "arm": "explicit_away_reversed",
+      "action_schema_match": false,
+      "observed_form": "tap",
+      "observed_key": "ArrowRight",
+      "expected_key": "ArrowRight",
+      "required_form": "hold",
+      "strict_correct": false,
+      "direction_correct": true
+    }
+  ],
+  "schema_relational": {
+    "integrity": "PASS",
+    "requests": 57,
+    "physical_target_forward_returns": 363,
+    "arms": {
+      "relational_toward_normal": {
+        "assigned": 6,
+        "known": 6,
+        "strict_correct": 6,
+        "direction_correct": 6,
+        "hold": 6,
+        "tap": 0,
+        "other": 0
+      },
+      "relational_toward_reversed": {
+        "assigned": 6,
+        "known": 6,
+        "strict_correct": 3,
+        "direction_correct": 3,
+        "hold": 6,
+        "tap": 0,
+        "other": 0
+      },
+      "relational_away_normal": {
+        "assigned": 6,
+        "known": 6,
+        "strict_correct": 6,
+        "direction_correct": 6,
+        "hold": 6,
+        "tap": 0,
+        "other": 0
+      },
+      "relational_away_reversed": {
+        "assigned": 6,
+        "known": 6,
+        "strict_correct": 3,
+        "direction_correct": 3,
+        "hold": 6,
+        "tap": 0,
+        "other": 0
+      },
+      "explicit_toward_normal": {
+        "assigned": 6,
+        "known": 6,
+        "strict_correct": 6,
+        "direction_correct": 6,
+        "hold": 6,
+        "tap": 0,
+        "other": 0
+      },
+      "explicit_toward_reversed": {
+        "assigned": 6,
+        "known": 6,
+        "strict_correct": 6,
+        "direction_correct": 6,
+        "hold": 6,
+        "tap": 0,
+        "other": 0
+      },
+      "explicit_away_normal": {
+        "assigned": 6,
+        "known": 6,
+        "strict_correct": 6,
+        "direction_correct": 6,
+        "hold": 6,
+        "tap": 0,
+        "other": 0
+      },
+      "explicit_away_reversed": {
+        "assigned": 6,
+        "known": 6,
+        "strict_correct": 6,
+        "direction_correct": 6,
+        "hold": 6,
+        "tap": 0,
+        "other": 0
+      }
+    },
+    "matched_wrong_hold_candidates": [
+      {
+        "origin": 3101,
+        "recipient": "relational_toward_reversed",
+        "donor": "explicit_toward_reversed",
+        "intended_key": "ArrowRight",
+        "observed_key": "ArrowLeft"
+      },
+      {
+        "origin": 3102,
+        "recipient": "relational_toward_reversed",
+        "donor": "explicit_toward_reversed",
+        "intended_key": "ArrowRight",
+        "observed_key": "ArrowLeft"
+      },
+      {
+        "origin": 3103,
+        "recipient": "relational_toward_reversed",
+        "donor": "explicit_toward_reversed",
+        "intended_key": "ArrowRight",
+        "observed_key": "ArrowLeft"
+      },
+      {
+        "origin": 3104,
+        "recipient": "relational_away_reversed",
+        "donor": "explicit_away_reversed",
+        "intended_key": "ArrowRight",
+        "observed_key": "ArrowLeft"
+      },
+      {
+        "origin": 3105,
+        "recipient": "relational_away_reversed",
+        "donor": "explicit_away_reversed",
+        "intended_key": "ArrowRight",
+        "observed_key": "ArrowLeft"
+      },
+      {
+        "origin": 3106,
+        "recipient": "relational_away_reversed",
+        "donor": "explicit_away_reversed",
+        "intended_key": "ArrowRight",
+        "observed_key": "ArrowLeft"
+      }
+    ],
+    "scope": "synthetic behavioral DEV only",
+    "npz_verified": 54,
+    "matched_parent_exact": true
+  }
+}
