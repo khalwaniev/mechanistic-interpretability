@@ -44,7 +44,11 @@
       "owner_report_not_independently_reaudited": null,
       "native_bottleneck_confirmed": false,
       "causal_necessity_confirmed": false,
-      "validated_native_recovery": false
+      "validated_native_recovery": false,
+      "intervention_endpoint": "physical_action_selection",
+      "intervention_scope": "synthetic_action_selection_sufficiency",
+      "natural_mechanism_confirmed": false,
+      "task_proxy": "crossed_semantic_mapping_proxy"
     },
     {
       "agent": "drex",
@@ -57,7 +61,11 @@
       "native_bottleneck_confirmed": false,
       "causal_necessity_confirmed": false,
       "validated_native_recovery": false,
-      "empirical_status": "completed independently audited synthetic DEV; native unmeasured"
+      "empirical_status": "completed independently audited synthetic DEV; native unmeasured",
+      "intervention_endpoint": "physical_action_selection",
+      "intervention_scope": "synthetic_action_selection_sufficiency",
+      "natural_mechanism_confirmed": false,
+      "task_proxy": "explicit_two_tick_proxy"
     },
     {
       "agent": "drex",
@@ -70,7 +78,11 @@
       "native_bottleneck_confirmed": false,
       "causal_necessity_confirmed": false,
       "validated_native_recovery": false,
-      "empirical_status": "completed independently audited synthetic DEV; native unmeasured"
+      "empirical_status": "completed independently audited synthetic DEV; native unmeasured",
+      "intervention_endpoint": "physical_action_selection",
+      "intervention_scope": "synthetic_action_selection_sufficiency",
+      "natural_mechanism_confirmed": false,
+      "task_proxy": "supplied_rule_proxy"
     },
     {
       "agent": "drex",
@@ -78,11 +90,15 @@
       "applicability": "applicable",
       "scientific_status": "Controlled synthetic terminal action sufficiency; NOT native mechanism or necessity.",
       "highest_independently_verified_level": "synthetic_causal",
-      "evidence": "Drex 24/24 strict holds; all 6 paired origins correct; separate spatial assay: B47 margin-specificity gate passed at ledger level (NPZ bytes incomplete); B63 terminal interchange 16/16 full-action transfers in exploratory depth diagnostic.; independent cross-task visual-axis audit: explicit action intent, B55 0/12 transfer, B63 12/12, orthogonal 0/24 per site; six origins.",
+      "evidence": "Drex 24/24 strict holds; all 6 paired origins correct; separate spatial assay: B47 margin-specificity gate passed; all 135 retained NPZ and the 151-file inventory independently verified; B63 terminal interchange 16/16 full-action transfers in exploratory depth diagnostic.; independent cross-task visual-axis audit: explicit action intent, B55 0/12 transfer, B63 12/12, orthogonal 0/24 per site; six origins.",
       "owner_report_not_independently_reaudited": null,
       "native_bottleneck_confirmed": false,
       "causal_necessity_confirmed": false,
-      "validated_native_recovery": false
+      "validated_native_recovery": false,
+      "intervention_endpoint": "physical_action_selection",
+      "intervention_scope": "synthetic_action_selection_sufficiency",
+      "natural_mechanism_confirmed": false,
+      "task_proxy": "explicit_action_intent_proxy"
     },
     {
       "agent": "gemma",

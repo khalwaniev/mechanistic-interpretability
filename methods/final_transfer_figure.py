@@ -37,5 +37,5 @@ for i,(v,w) in enumerate(zip(pre,post)):
  den=[24,12,12][i]
  ax.text(i-.18,v+.025,f'{round(v*den)}/{den}',ha='center',fontsize=9)
  ax.text(i+.18,w+.025,f'{round(w*den)}/{den}',ha='center',fontsize=9)
-ax.set_xticks(x,cats);ax.set_ylim(0,1.18);ax.set_ylabel('Correct physical direction');ax.set_yticks([0,.25,.5,.75,1],['0%','25%','50%','75%','100%']);ax.set_title('B  |  Schema fixes form, not reversed mapping',loc='left',fontweight='bold');ax.legend(frameon=False,loc='lower left',fontsize=8)
+ax.set_xticks(x,cats);ax.set_ylim(0,1.18);ax.set_ylabel('Correct physical direction');ax.set_yticks([0,.25,.5,.75,1],['0%','25%','50%','75%','100%']);ax.set_title('B  |  Direction accuracy in duration and schema DEV cohorts',loc='left',fontweight='bold');ax.legend(frameon=False,loc='lower left',fontsize=8)
 fig.savefig(root/'figures/final_transfer_synthesis.svg',format='svg',metadata={'Date':None})

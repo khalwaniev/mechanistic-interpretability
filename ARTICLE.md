@@ -4,7 +4,7 @@ Ahmad Zulfikar Alwani — Independent research on generalist game agents. [Inter
 
 ## Abstract
 
-A generalist agent must convert internal representations into legal actions, yet the presence of action-related information need not imply control over the selected action. We investigate this distinction in two authentic Generalist Gaming Agent (GGA) baselines using controlled synthetic tasks, matched activation interventions, and analysis of full-action decisions. In Drex Max V3, a frozen spatial steering experiment localized direction-specific causal sensitivity to Block 47: the target-minus-nuisance contrast was 0.600 temperature-scaled log-odds (95% seed-stratified interval [0.556, 0.645]), but none of 48 donor replacements transferred the action. A separate depth diagnostic found stronger directional effects at Block 55 and a reversal in left–right asymmetry; neither intermediate site transferred the action, whereas terminal Block 63 did so in all 16 trials. In a fresh context diagnostic, Drex followed rather than opposed visual movement in 11/12 ordered-frame braking cases, while correctly solving all tested explicit two-tick and supplied-rule cases. A frozen terminal direction edit transferred all 24 decisions in those latter two competent task families, compared with zero transfers among 48 matched orthogonal controls. A disjoint visual-derived direction also transferred 24/24 actions at B63 across semantic mapping and explicit-action tasks, but 0/24 at B55. In Gemma 4, a schema prompt restored holds in 48/48 fresh DEV cases while reversed relational accuracy remained 6/12. Semantic remapping and action-generation form were separable failure modes. An explicit-intent-derived direction showed reduced alignment in all six reversed-right semantic failures at Block 45, yet a controlled matched-donor patch at Blocks 30 and 45 recovered none of six reproducible wrong-left recipients at either site. These results demonstrate bounded synthetic causal sensitivity, action sufficiency and a negative rescue result, rather than a unique natural circuit or a verified native performance bottleneck.
+In game agents, representing an action, changing its decision margin, and changing the selected action are distinct empirical claims. We investigate these distinctions with controlled synthetic tasks in two authentic Generalist Gaming Agent (GGA) baselines. A frozen spatial activation-replacement study in Drex Max V3 selected Block 47 among three tested sites and confirmed a direction-signed margin effect on 24 held-out origins (target-minus-nuisance contrast 0.600 temperature-scaled log-odds, 95% within-design interval [0.556, 0.645]); none of 48 donor replacements transferred the action. A separate depth diagnostic found reversed directional asymmetry at Block 55. A frozen visual-derived edit transferred 24/24 actions at terminal Block 63 across semantic mapping and explicit-action tasks, but 0/24 at Block 55. In additional competent two-tick and supplied-rule tasks, terminal edits transferred 24/24 actions versus 0/48 orthogonal controls. Under a schema-focused prompt, all 48 fresh Gemma 4 DEV proposals were holds, while reversed relational direction remained correct in 6/12. Earlier distinct DEV proposals were taps; the between-cohort contrast does not estimate an isolated schema effect. At Block 45, an explicit-intent-derived projection decreased in all six reversed-right failures, but correct-donor edits at Blocks 30 and 45 rescued none of six selected recipients at either site. The evidence distinguishes intermediate causal sensitivity, synthetic action-selection sufficiency and a negative rescue result. It does not establish a natural circuit or native performance bottleneck.
 
 ## 1. Research question
 
@@ -16,15 +16,15 @@ What distinguishes an agent that represents a task-relevant action from an agent
 
 The first two questions can be studied with controlled synthetic stimuli and interventions. The third requires an explicit failed recipient, a correct donor and appropriate controls. Establishing a genuine GGA bottleneck additionally requires native trajectories, verified applied actions and independently measured game progress. We do not infer that latter claim from any synthetic score.
 
-Activation patching and causal abstraction are established methods, not newly introduced here (e.g. [Geiger et al.](https://arxiv.org/abs/2106.02997), [Zhang and Nanda](https://arxiv.org/abs/2309.16042)). The contribution of this investigation is the choice of authentic agent decision interfaces and the controlled empirical distinctions among representation, action margin, legal action and recovery.
+The contribution is model- and task-specific, rather than a new intervention method. [Zhang and Nanda (ICLR 2024)](https://proceedings.iclr.cc/paper_files/paper/2024/hash/06a52a54c8ee03cd86771136bc91eb1f-Abstract-Conference.html) show that patching metrics and corruption choices affect localization; our paired nuisance, absolute random-response contrast and full-menu argmax address these choices. [Geiger et al. (NeurIPS 2021)](https://proceedings.neurips.cc/paper/2021/hash/4f5c422f4d49a5a807eda27434231040-Abstract.html) use interchange interventions to test causal abstractions; we test selected interventions, not alignment with a complete abstraction. [Rimsky et al. (ACL 2024)](https://aclanthology.org/2024.acl-long.828/) establish contrastive activation addition; applying a visual-derived mean difference across tasks tests transfer of action control, not a new steering algorithm.
 
 ## 2. Decision architecture and measurement
 
-Drex Max V3 uses the original [Nace AI decision model](https://www.kaggle.com/models/nace-ai/drex-max/Transformers/v1/1) interface with a screenshot, brief, controls, previous issued action and a 255-option question. The source/config-defined 27B hybrid Qwen backbone has 64 decoder blocks, 48 Gated DeltaNet and 16 full-attention blocks, plus a 27-block vision encoder. A bias-free linear readout maps a normalized 5,120-dimensional decision state to the 255 legal action logits. We intervene on the final decision position at a specified zero-based post-block boundary. This does not identify an attention head or distinguish attention from the MLP.
+Drex Max V3 uses the original [Nace AI decision model](https://www.kaggle.com/models/nace-ai/drex-max/Transformers/v1/1) interface with a screenshot, brief, controls, previous issued action and a 255-option question. The source/config-defined 27B hybrid Qwen backbone has 64 decoder blocks, 48 Gated DeltaNet and 16 full-attention blocks, plus a 27-block vision encoder. A bias-free linear readout maps a normalized 5,120-dimensional decision state to the 255 enumerated action logits (not a guarantee that every option is legal or executable in every game state). We intervene on the final decision position at a specified zero-based post-block boundary. This does not identify an attention head or distinguish attention from the MLP.
 
 ![Drex decision architecture and intervention boundary](figures/architecture.svg)
 
-Let $h$ denote the normalized readout state and $W$ the fixed readout matrix. With $T>0$,
+Let $x$ denote the raw post-block residual at the patched position, $h$ the downstream normalized readout state, and $W$ the fixed readout matrix. An edit of $x$ is not in general an identical edit of $h$. With fixed $T=1.0087417621345625>0$,
 
 $$z=Wh,\qquad p(a\mid h)=\frac{\exp(z_a/T)}{\sum_b\exp(z_b/T)}.$$
 
@@ -32,7 +32,7 @@ For right and left hold actions (indices 4 and 3), the temperature-scaled log-od
 
 $$m(h)=\log\frac{p(R\mid h)}{p(L\mid h)}=\frac{(w_R-w_L)^\top h}{T}.$$
 
-A directed margin shift is not action transfer. For donor $d$, define its signed winning advantage $g_d=z_d/T-\max_{j\ne d}(z_j/T)$. A strict donor win requires $g_d>0$. The interactive figure uses the equivalent **competitor-minus-donor gap** $-g_d$, for which a negative value means a donor win. Both use all 255 outputs, not only the binary comparison.
+A directed margin shift is not action transfer. For donor $d$, define its signed winning advantage $g_d=z_d/T-\max_{j\ne d}(z_j/T)$. The donor strictly beats all competing logits when $g_d>0$. At a tie ($g_d=0$), the stock first-index argmax may select the donor, but this is not a strict win. The interactive figure uses the equivalent **competitor-minus-donor gap** $-g_d$, for which a negative value means a donor win. Both use all 255 outputs, not only the binary comparison.
 
 Gemma 4 instead generates an action proposal through its stock multimodal instruction-following and parsing interface. In the authentic [Gemma 4 collection](https://www.kaggle.com/models/google/gemma-4), the tested model uses a 60-block language decoder; the captured post-block state has 5,376 dimensions. Prefill token logits are not the probability of a complete physical action. We therefore separate the required action form (a sustained hold or another schema) from the physical key and evaluate the parsed proposal. Neural interventions replace one prefill-position state and then allow generation to proceed. A Gemma proposal and a Drex argmax are different observables; comparing their synthetic rates does not rank native agents.
 
@@ -40,7 +40,7 @@ Gemma 4 instead generates an action proposal through its stock multimodal instru
 
 ### 3.1 Frozen spatial intervention and held-out analysis
 
-The primary Drex experiment uses original crossed 640×480 RGB scenes. A filled player and outlined goal specify left/right steering; decoration is fixed within an origin. A moving object at $a-d$ versus $a+d$ generates the counterfactual target. The same object shifted from the recipient toward $a-3d$ or $a+3d$ provides a same-label nuisance donor with equal pixel displacement $2d$. Player and goal fixed-role configurations and multiple anchors prevent a single absolute-coordinate threshold from solving the full crossed task. The action label and relative direction still co-vary; a particular comparator circuit is not identified.
+The primary Drex experiment uses original crossed 640×480 RGB scenes. A filled player and outlined goal specify left/right steering; decoration is fixed within an origin. A moving object at $a-d$ versus $a+d$ generates the counterfactual target. The same object shifted from the recipient toward $a-3d$ or $a+3d$ provides a same-label nuisance donor with equal pixel displacement $2d$. Player and goal fixed-role configurations and multiple anchors prevent a single absolute-coordinate threshold from solving the full crossed task. The action label and relative direction still co-vary; a particular comparator circuit is not identified. The frozen simple baselines make this distinction concrete: on 48 confirmation images, the DEV-fitted player-x and goal-x thresholds each made 20 errors, as did the goal-center heuristic; always-left, always-right and nearest-to-center direction each made 24. Opposite labels occurred at identical absolute coordinates. These are error counts on the fixed synthetic design, not native accuracy estimates (restricted primary evidence, `baselines.json`).
 
 ![Crossed synthetic stimuli and equal-displacement nuisance](figures/stimulus_geometry.svg)
 
@@ -52,7 +52,7 @@ $$A_{ir}=s_r(m_t-m_s),\qquad N_{ir}=s_r(m_n-m_s),$$
 $$U_{ir}=\frac{|m_+-m_s|+|m_--m_s|}{2},$$
 $$D_i=\frac12\sum_r(A_{ir}-N_{ir}),\qquad Q_i=\frac12\sum_r(A_{ir}-U_{ir}).$$
 
-The random absolute responses are averaged to avoid hiding disruption by cancellation. $D$ tests visual-label specificity; $Q$ tests specificity against matched perturbation magnitude. Full-action transfer has a separate frozen gate. The unit is the origin, not the two correlated directions. The frozen bootstrap uses 10,000 PCG64 resamples (seed 90701), stratified by four styles with six clusters per stratum and equal style weights. The intervals quantify finite-design uncertainty, not uncertainty over the population of GGA games.
+The random absolute responses are averaged to avoid hiding disruption by cancellation. $D$ tests visual-label specificity; $Q$ tests specificity against matched perturbation magnitude. Full-action transfer has a separate frozen gate. The unit is the origin, not the two correlated directions. The frozen bootstrap uses 10,000 PCG64 resamples (seed 90701), stratified by four styles with six clusters per stratum and equal style weights. The intervals describe conditional within-design resampling variability under this fixed set of styles and origins; they are not calibrated confidence intervals over a population of GGA games.
 
 Eligibility: DEV sign-correct pairs ≥6/8 and argmax-correct pairs ≥4/8, with a valid pair in each role; confirmation sign-correct pairs ≥18/24, full argmax-correct pairs ≥12/24, and outward sign accuracy ≥36/48 with specified role minima. The confirmatory margin gate requires mean $D\ge0.20$, positive lower intervals for $D$ and $Q$, positive directional $A,D$, positive role and leave-one-style-out $D$, and no excess unrelated winners. Full action transfer also requires positive paired flip contrasts against nuisance and random controls with positive lower intervals. The exact manifests and frozen implementation, not any later analysis, define the original gates. See [analysis](methods/analysis.py), [DEV manifest](methods/dev_manifest.json), and [confirmation manifest](methods/confirmation_manifest.json).
 
@@ -62,15 +62,15 @@ A distinct exploratory depth diagnostic uses eight fresh matched origins, both r
 
 A separate context experiment has six fresh origins per category: ordered visual history (brake opposite movement), explicit two-tick action rules versus supplied final outcomes, and relevant, irrelevant or reversed supplied rules. The ordered and rule conditions have defined required actions. Identical duplicate frames explicitly admit either key, and an irrelevant note does not specify a rule. The reversed-rule prompt specifies the opposite of the original reference. Consequently reference matches in these control arms are not accuracy scores on independently well-defined problems.
 
-The context experiment conditionally applies a frozen direction at B63 only if all 12 specified clean recipient decisions in a category are correct. Let $w$ be the unit direction and $a>0$ its fixed scale, $y$ the correct physical direction, and $u$ a seeded unit vector orthogonal to $w$. The four edits of the recipient state $h$ are
+The context experiment conditionally applies a frozen direction at B63 only if all 12 specified clean recipient decisions in a category are correct. Let $w$ be the unit direction and $a>0$ its fixed scale, $y$ the correct physical direction, and $u$ a seeded unit vector orthogonal to $w$. The four edits of the raw recipient residual $x$ are
 
-$$h\pm ya w,\qquad h\pm a u.$$
+$$x\pm ya w,\qquad x\pm a u.$$
 
 The minus task-axis edit is *against* the correct direction; plus is *along*. BF16-rounded edit norms must match within the preset 5% ratio. Specificity for an individual recipient is
 
 $$S=y\left[\frac{m_{\perp+}+m_{\perp-}}{2}-m_{\mathrm{against}}\right].$$
 
-Average reciprocal recipients within each of six origins before reporting mean $S$. The frozen source-axis bytes, original visual DEV derivation, and actual norm/projection witnesses were independently audited. The tested axis is an intervention, not proof of natural causal necessity or a learned dynamics circuit.
+Here $S$ uses the signed mean of the two orthogonal responses, unlike $Q$ which compares absolute random disruption; opposing orthogonal changes can cancel in $S$. Average reciprocal recipients within each of six origins before reporting mean $S$. The frozen source-axis bytes, original visual DEV derivation, and actual norm/projection witnesses were independently audited. The tested axis is an intervention, not proof of natural causal necessity or a learned dynamics circuit.
 
 ### 3.3 Gemma behavioral and neural diagnostics
 
@@ -82,13 +82,13 @@ $$\Delta_{i,l}=w_l^\top(h_{i,l,\mathrm{reversed,right}}-h_{i,l,\mathrm{normal,ri
 
 This is a direction in activation space, not a calibrated decoder or action probability. The choice to analyze it follows the observed DEV failure. Unlike the primary Drex confirmation, this is exploratory.
 
-A subsequent Gemma neural experiment selects six previously witnessed wrong-left, required-right semantic recipients from an earlier schema-relational DEV study. Re-run plain, capture and identity-patch parity; require exact input signature match, reproducible wrong-left valid hold, correct explicit-right donor and correct explicit-left control. Only if at least four origins qualify, intervene at Blocks 30 and 45. For recipient $r$, right donor $d$ and left control $c$, compare donor replacement $d$, a norm-matched control $r+\|d-r\|(c-r)/\|c-r\|$, and two antithetic norm-matched orthogonal displacements to $d-r$. Evaluate full parsed action form and direction; each origin and site contributes four correlated arms. The earlier source-selection ledger is not yet independently available; the latest qualification re-witnessed the actual matched inputs. This is a selected DEV rescue test, not independent confirmation.
+A subsequent Gemma neural experiment selects six previously witnessed wrong-left, required-right semantic recipients from an earlier schema-relational DEV study. Re-run plain, capture and identity-patch parity; require exact input signature match, reproducible wrong-left valid hold, correct explicit-right donor and correct explicit-left control. Only if at least four origins qualify, intervene at Blocks 30 and 45. For recipient $r$, right donor $d$ and left control $c$, compare donor replacement $d$, a norm-matched control $r+\|d-r\|(c-r)/\|c-r\|$, and two antithetic norm-matched orthogonal displacements to $d-r$. Evaluate full parsed action form and direction; each origin and site contributes four correlated arms. The earlier schema-relational source-selection ledger was recovered and independently audited; the matched recipient/donor/control manifest and input signatures were reconstructed exactly. The later test re-witnessed the frozen selected inputs. This remains a selected DEV rescue test, not independent confirmation.
 
 ## 4. Results
 
 ### 4.1 Drex: a change in action margin without a change in selected action
 
-The primary ledger contains 477/477 forward attempts and completions; all 24 held-out origin pairs and all 48 outward margins met the clean competence criteria. The independently recomputed DEV specificity scores select Block 47 and agree with the frozen site.
+All 24 held-out origin pairs and all 48 outward margins met the clean competence criteria. The independently recomputed DEV specificity scores select Block 47 and agree with the frozen site.
 
 | Site | DEV mean D | Left-donor D | Right-donor D | Eligible |
 |---|---:|---:|---:|---|
@@ -107,13 +107,13 @@ Independent DEV validation yielded D=0.5499 with both directions positive. Held-
 
 ![Origin-level held-out contrast and intervals](figures/v2_confirmation_contrasts.svg)
 
-No target replacement transferred a full action (0/48). The original recipient remained the winner. The ledger-level prespecified margin gate passed, whereas the full-action gate failed. All 135 formerly omitted activation NPZ files have now been independently verified against ledger fingerprints; the complete 151-file source/output inventory passes. The confirmatory verdict is a local donor-consistent control-specific margin effect, not full-action transfer.
+No target replacement transferred a full action (0/48). The original recipient remained the winner. The ledger-level prespecified margin gate passed, whereas the full-action gate failed. The confirmatory verdict is a local donor-consistent control-specific margin effect, not full-action transfer.
 
-The direction breakdown was exploratory: left donor effect $A=0.780$ and $Q=0.627$, right donor $A=0.114$ and $Q=-0.077$. Equal reciprocal target displacement norms rule out difference in absolute edit magnitude as the explanation of this asymmetry. The aggregate positive specificity is not evidence of equally strong specificity in both directions.
+The direction breakdown was exploratory: left donor effect $A=0.780$ and $Q=+0.627329$, right donor $A=0.114$ and $Q=-0.077448$. Equal reciprocal target displacement norms rule out difference in absolute edit magnitude as the explanation of this asymmetry. The aggregate positive specificity is not evidence of equally strong specificity in both directions.
 
 ### 4.2 Depth and geometric resistance
 
-The eight-origin depth diagnostic completed 285/285 forwards; all 199 retained NPZ files were independently checked. Mean $A$ rose from 0.445 at B47 to 5.499 at B55. Transfers were 0/16, 0/16, and 16/16 at B47, B55 and B63. The left-minus-right contrast changed from +0.612 to −2.354; the paired change was −2.966 log-odds, exploratory seed-cluster interval [−3.323, −2.587].
+Across eight fresh origins, mean $A$ rose from 0.445 at B47 to 5.499 at B55. Transfers were 0/16, 0/16, and 16/16 at B47, B55 and B63. The left-minus-right contrast changed from +0.612 to −2.354; the paired change was −2.966 log-odds, exploratory seed-cluster interval [−3.323, −2.587].
 
 ![Directional reversal across fresh paired origins](figures/depth_directional_reversal.svg)
 
@@ -121,7 +121,7 @@ To explain the output-level difference, let $r,d,e$ be recipient, donor and edit
 
 $$e-r=\alpha\delta+v_\perp,\qquad \alpha=\frac{(e-r)^\top\delta}{\|\delta\|^2},\qquad v_\perp^\top\delta=0.$$
 
-For donor-signed clean contrast $C=s[m(d)-m(r)]$, the linear-readout identity is $A=\alpha C+R$, where $R=s(w_R-w_L)^\top v_\perp/T$ up to finite-precision arithmetic. The audited projection means at B47 and B55 were 0.041 and 0.453. This is alignment, not proportion of task information transferred. Readout rounding is included in the residual.
+For donor-signed clean contrast $C=s[m(d)-m(r)]$, the linear-readout identity is $A=\alpha C+R$, where $R=s(w_R-w_L)^\top v_\perp/T$ up to finite-precision arithmetic. The audited projection means at B47 and B55 were 0.041 and 0.453. This is alignment, not proportion of task information transferred. The numerical residual is computed as $R=A-\alpha C$ and includes finite-precision arithmetic. The clean/self and readout-parity checks are prerequisites for this interpretation.
 
 | Block | Donor | Aligned contribution | Residual | Observed A |
 |---|---|---:|---:|---:|
@@ -140,7 +140,7 @@ A separate descriptive full-menu calculation considers $z(t)=z_c+t(z_p-z_c)$ and
 
 ### 4.3 Drex: the difference between visible history, explicit dynamics and supplied context
 
-The initial breadth screen completed 87/87 forwards, scoring 72/72 on the frozen strict hold endpoint over three categories. The fresh context experiment completed 195/195 forwards: 15 qualification, 84 screen and 96 intervention. Ninety retained NPZ files were verified; every one of the 96 B63 patch norms and projections was independently reconstructed from the frozen direction and captured recipient state (maximum absolute numerical difference 1.14e−13). This reconstructs and corroborates logged metrics, not retained bytes of every applied patch.
+Drex scored 72/72 on the frozen strict hold endpoint across the first three categories. The fresh context experiment then tested visual history, explicit dynamics and supplied rules. All 96 B63 patch norms and projections were independently reconstructed from the frozen direction and captured recipient state (maximum absolute numerical difference 1.14e−13); these corroborate logged metrics rather than retaining bytes of every applied patch.
 
 ![Fresh context diagnostic and conditional B63 transfer](figures/drex_context_results.svg)
 
@@ -157,7 +157,7 @@ All six origin means were positive in each routed category. The B63 direction wa
 
 ### 4.3.1 Cross-task control by a frozen visual direction
 
-A separate, fresh causal experiment tested whether a direction estimated from visual DEV states generalized across task meanings. All 221 assigned forwards completed; all 26 retained NPZ files matched ledger fingerprints. The source axis was independently reconstructed from 24 visual DEV captures (six paired origins) at both sites, with maximum unit-component error $2.78\times10^{-17}$. The subsequent context experiment reused the exact axis and parent bundle.
+A separate, fresh causal experiment tested whether a direction estimated from visual DEV states generalized across task meanings. The source axis was independently reconstructed from 24 visual DEV captures (six paired origins) at both sites, with maximum unit-component error $2.78\times10^{-17}$. The subsequent context experiment reused the exact axis and parent bundle.
 
 For each site and task family, six fresh origins supplied two reciprocal recipients; all 24 clean decisions were correct. For clean direction sign $y\in\{-1,+1\}$ and right-minus-left margin $m$, specificity is $S=y[(m_{\perp+}+m_{\perp-})/2-m_{\rm against}]$, averaged first over the two reciprocal recipients of each origin. The along-minus-against contrast is a separate endpoint.
 
@@ -172,27 +172,27 @@ Every origin mean was positive at each site in each task. The controls distingui
 
 ### 4.4 Gemma: action form and semantic mapping are distinct
 
-Gemma's original breadth screen completed 81 requests and 405/405 target-model forwards. All 72 strict hold cases failed because proposals were taps rather than holds. Post-hoc direction-only performance was 64/72: visual 22/24, semantic 18/24, and explicit intent 24/24. In the semantic subset normal mapping was 12/12, reversed mapping 6/12, with all reversed proposals left. The strict endpoint is valid; it does not establish three independent neural deficits. Direction-only rescoring does not repair the primary endpoint.
+All 72 strict hold cases failed because proposals were taps rather than holds. Post-hoc direction-only performance was 64/72: visual 22/24, semantic 18/24, and explicit intent 24/24. In the semantic subset normal mapping was 12/12, reversed mapping 6/12, with all reversed proposals left. The strict endpoint is valid; it does not establish three independent neural deficits. Direction-only rescoring does not repair the primary endpoint.
 
 ![Strict and direction-only behavioral results](figures/breadth_comparison.svg)
 
-The duration/mapping follow-up (75/75 requests, 447/447 target forwards, 72 checked NPZ) separated the two defects with six origins per module. Stock duration prompts yielded six correct-direction taps, no holds; explicit hold wording yielded six other-form outputs, no strict rescue. The explicit tap control was 6/6 correct. Across relational normal mappings 11/12 directions were correct; reversed mappings were 6/12, with all 12 proposals left. Explicit directions were correct in all 24 matched cases. Thus direction collapse was conditional on relational remapping, not a generic inability to emit right.
+The duration/mapping follow-up separated the two defects with six origins per module. Stock duration prompts yielded six correct-direction taps, no holds; explicit hold wording yielded six other-form outputs, no strict rescue. The explicit tap control was 6/6 correct. Across relational normal mappings 11/12 directions were correct; reversed mappings were 6/12, with all 12 proposals left. Explicit directions were correct in all 24 matched cases. Thus direction collapse was conditional on relational remapping, not a generic inability to emit right.
 
-A subsequent schema-focused prompt intervention completed 57/57 requests and 363/363 target forwards; all 54 NPZ passed the independent audit. It yielded 48/48 sustained holds on the assigned screen and 42/48 strict correct actions: explicit conditions 24/24, relational normal 12/12, relational reversed 6/12. Every reversed required-right error remained a left hold. This **behavioral prompt intervention** improved action-form compliance on fresh synthetic examples but did not restore semantic remapping. It is not a neural rescue or independent estimate of native recovery. Six same-scene wrong-left recipients with corresponding correct explicit donors and controls were selected from this ledger. The later matched-neural manifest was independently reconstructed exactly, including all input signatures and activation hashes. [Duration and schema results](results/gemma_duration_schema.json).
+Under a schema-focused prompt, all 48 fresh DEV proposals were holds, while reversed relational direction remained correct in 6/12. Earlier distinct DEV proposals were taps; the between-cohort contrast does not estimate an isolated schema effect. The schema cohort yielded 42/48 strict correct actions: explicit conditions 24/24, relational normal 12/12, relational reversed 6/12. Every reversed required-right error remained a left hold. This is a **behavioral prompt intervention**, not a neural rescue or independent estimate of native recovery. Six same-scene wrong-left recipients with corresponding correct explicit donors and controls were selected from this ledger. The later matched-neural manifest was independently reconstructed exactly, including all input signatures and activation hashes. [Duration and schema results](results/gemma_duration_schema.json).
 
-![Cross-task Drex direction specificity and transfer; Gemma matched behavioral direction by prompt schema](figures/final_transfer_synthesis.svg)
+![Cross-task Drex direction specificity and transfer; Gemma direction accuracy in duration and schema DEV cohorts](figures/final_transfer_synthesis.svg)
 
-Panel A: points are six origin means per task and site; horizontal marks are their means, and the labels give directed recipient action transfers. Panel B: direction accuracy in distinct six-origin DEV cohorts before and after schema-focused prompting (not paired across cohorts); no claim of a population effect or native recovery.
+Panel A: points are six origin means per task and site; horizontal marks are their means, and labels give directed recipient action transfers. Panel B: direction accuracy in distinct six-origin duration and schema DEV cohorts. All 48 schema-cohort proposals were holds, yet reversed relational direction was correct in 6/12. This is not a paired comparison or an isolated causal estimate of the schema effect.
 
 At B30, the mean pairwise cosine of within-origin semantic mapping contrasts was +0.956 versus −0.155 for intended physical direction; explicit intent direction was +0.941. At B45 the corresponding values were +0.887, +0.041, +0.919. Such representational alignment is observational. Lexical and positional covariation and the rest of the generated action context remain potential explanations.
 
-The cross-task projection separation is particularly informative. The six semantic origins did not contribute to the explicit-intent axis. For required right, the reversed-minus-normal projection shift was +0.252 at B15, +1.168 at B30, and −3.229 at B45; at B45 all six shifts were negative. Leave-one-origin-out means at B45 span [−3.814, −2.840], a descriptive robustness range, not a confidence interval. Reversed R−L contrast differs by meaning-assignment group (−2.712 versus +2.567, three origins each), inconsistent with interpreting the projection as a uniform decoder.
+The strongest descriptive separation occurred at B45, where the required-right projection fell in every reversed failure. The six semantic origins did not contribute to the explicit-intent axis. For required right, the reversed-minus-normal projection shift was +0.252 at B15, +1.168 at B30, and −3.229 at B45; at B45 all six shifts were negative. Leave-one-origin-out means at B45 span [−3.814, −2.840], a descriptive robustness range, not a confidence interval. Reversed R−L contrast differs by meaning-assignment group (−2.712 versus +2.567, three origins each), inconsistent with interpreting the projection as a uniform decoder.
 
 ![Per-origin mapping shifts and assignment dependence](figures/gemma_mapping_geometry.svg)
 
 ### 4.5 Gemma: a matched correct-state donor does not rescue the failure
 
-The matched neural DEV experiment re-qualified all six previously selected wrong-left, required-right recipients: identity parity passed, inputs matched frozen signatures, and both explicit donors gave their required valid hold. It completed 78 requests and 690 target-model forward attempts and returns, including 48 intervention requests. All 120 vector/patch NPZ files and independently reconstructed requested/applied patch values were checked.
+The matched neural DEV experiment re-qualified all six previously selected wrong-left, required-right recipients: identity parity passed, inputs matched frozen signatures, and both explicit donors gave their required valid hold. The 48 intervention requests tested the same six selected origins at both sites; requested and applied patch values were independently reconstructed and checked.
 
 ![Actual outcome distributions for each site and arm](figures/gemma_matched_rescue.svg)
 
@@ -207,9 +207,9 @@ At both sites, every right-donor replacement still produced the wrong left hold.
 
 Drex's intermediate swaps altered margin without action transfer; its terminal interchange and terminal direction edits changed the selected action under explicit synthetic controls. Gemma's geometry correlates with a semantic mapping failure, but the matched donor did not rescue it. These are related observations of the distinction between representation and control, obtained with different decision interfaces and patch designs. They are **not** a matched architectural comparison proving one agent more robust or intelligent than the other.
 
-One useful mechanistic distinction follows. In Drex, the measured downstream readout displacement has both a donor-aligned and an opposing residual component, permitting an output-level explanation of directional resistance. In Gemma, the same inference cannot be made from prefill token logits because generated actions are multi-step outputs. The failed edit may leave other task-relevant positions and subsequent generation computation unchanged. This is a competing hypothesis, not an established pathway. Lexical/positional effects, distributed context, wrong response prior, and generation semantics remain plausible.
+In Drex, the measured downstream readout displacement has both a donor-aligned and an opposing residual component, permitting an output-level explanation of directional resistance. In Gemma, the same inference cannot be made from prefill token logits because generated actions are multi-step outputs. The failed edit may leave other task-relevant positions and subsequent generation computation unchanged; lexical/positional effects, distributed context, a left response prior and generation semantics remain competing explanations. [Ravichander et al. (EACL 2021)](https://aclanthology.org/2021.eacl-main.295/) distinguish probe accuracy from task relevance, while [Elazar et al. (TACL 2021)](https://aclanthology.org/2021.tacl-1.10/) use amnesic counterfactuals to test behavioral use. Gemma’s geometric association and negative rescue illustrate why decoding and intervention sufficiency must remain separate.
 
-The context screen also separates an apparently simple temporal-direction failure from competence on explicit symbolic rules and supplied context. The latter edit success is not performance recovery: all edited recipients were already competent, and the against-axis manipulation deliberately reverses their correct decision. Native interventions would require an actually witnessed failed trajectory, matched environment states, verified applied actions and independent outcome grading. A causal sufficiency result on selected synthetic inputs cannot establish natural causal necessity or a native performance bottleneck.
+The context screen also separates an apparently simple temporal-direction failure from competence on explicit symbolic rules and supplied context. The latter edit success is not performance recovery: all edited recipients were already competent, and the against-axis manipulation deliberately reverses their correct decision. [Hilton et al. (Distill 2020)](https://distill.pub/2020/understanding-rl-vision/) study actual CoinRun failures with feature attribution and model edits tested against outcomes. The missing link here is analogous native evidence: a witnessed failed trajectory, matched environment states, verified applied actions and independent outcome grading. A causal sufficiency result on selected synthetic inputs cannot establish natural causal necessity or a native performance bottleneck.
 
 ## 6. Limitations and evidence coverage
 
@@ -217,27 +217,40 @@ In the 13-category stock-agent taxonomy, nine of 39 cells have independently aud
 
 The formerly missing initial Drex NPZ, cross-task-axis, Gemma duration/mapping and schema-relational data have now been transferred and independently reconciled. The model identities and package bindings pass within the available evidence; the full Gemma weight digest remains unavailable. Two V21 GPU qualifications failed before model startup (combined mount check and later missing wheelhouse), providing no neural behavior. The earlier failed Drex and Gemma breadth attempts stopped during qualification and are not counted as screening. The recovered native CPU traces contain matched fresh reset and tick witnesses, with 6,001 frames in each of two cases. The active outcome remains unknown due to terminal HUD mismatch; first legal observation is at frame 4, not the required independently established frame 0. The nonentry grade is zero under the grader, but this is a scripted CPU qualification, not an agent trajectory. Neither full native acquisition nor timing isolation passed. No synthetic result directly implies competition score.
 
-For this reason there is no population confidence interval for the exploratory interventions, no claimed universal feature, no native benchmark comparison, and no claim that further fine-tuning or an agent modification improves GGA performance.
+We summarize the observed exploratory origins and, where appropriate, within-design resampling; we did not define a sampling frame for generalization to native games.
 
 ## 7. Conclusion
 
-These controlled observations sharpen what must be explained in intelligent agent computation. A measured action-aligned state need not determine the action; the size, downstream orientation and context of a particular intervention matter. The evidence supports depth-dependent causal sensitivity and a specific synthetic terminal-axis sufficiency result in Drex, together with a reproducible synthetic semantic action failure and a negative matched-donor rescue in Gemma. No native mechanism or performance improvement has yet been confirmed. The most defensible result is the distinction among **represented information, intervention effect, selected action and actual environment outcome**, rather than a claim to have isolated a complete decision circuit.
+In a fixed-menu agent, changing a direction-specific margin need not alter the selected action; in a generative agent, an action-related projection and a correct-donor state need not be sufficient to repair a wrong proposal. The evidence supports depth-dependent causal sensitivity and a specific synthetic terminal-axis sufficiency result in Drex, together with a reproducible synthetic semantic action failure and a negative matched-donor rescue in Gemma. No native mechanism or performance improvement has yet been confirmed. The most defensible result is the distinction among **represented information, intervention effect, selected action and actual environment outcome**, rather than a claim to have isolated a complete decision circuit.
 
 ## Reproducibility and accountability
 
 [Research history and full provenance](HISTORY.md) · [Initial ledger summary](results/v2_verified_summary.json) · [Depth results](results/depth_summary.json) · [Readout decomposition](results/readout_decomposition.json) · [Breadth results](results/breadth_comparison.json) · [Gemma projection data](results/gemma_cross_task_axis.json) · [Drex context results](results/drex_context.json) · [Gemma matched-neural results](results/gemma_matched_neural.json) · [Cross-task axis results](results/drex_cross_task_axis.json) · [Duration and schema results](results/gemma_duration_schema.json).
 
-![Cross-task Drex direction specificity and transfer; Gemma matched behavioral direction by prompt schema](figures/final_transfer_synthesis.svg)
+The retained execution and artifact inventory (not additional independent statistical units) is summarized here. Detailed provenance and failed attempts remain in [HISTORY.md](HISTORY.md).
 
-Panel A: points are six origin means per task and site; horizontal marks are their means, and the labels give directed recipient action transfers. Panel B: direction accuracy in distinct six-origin DEV cohorts before and after schema-focused prompting (not paired across cohorts); no claim of a population effect or native recovery.
+| Study | Completed forwards / requests | Retained NPZ verified |
+|---|---|---:|
+| Drex spatial confirmation | 477/477 forwards | 135 (complete 151-file inventory) |
+| Drex depth | 285/285 forwards | 199 |
+| Drex breadth | 87/87 forwards | 78 |
+| Drex cross-task axis | 221/221 forwards | 26 |
+| Drex context | 195/195 forwards (15 qualification, 84 screen, 96 intervention) | 90 |
+| Gemma breadth | 81 requests; 405/405 target forwards | 78 |
+| Gemma duration/mapping | 75/75 requests; 447/447 target forwards | 72 |
+| Gemma schema-relational | 57/57 requests; 363/363 target forwards | 54 |
+| Gemma matched neural | 78 requests (48 intervention); 690/690 target forwards | 120 |
 
-Reproduce the public derived figures without model execution:
+From the root of a clean public repository checkout, use Python 3, NumPy and Matplotlib. Verify the committed release checksums **before** regenerating figures. The following commands consume the existing published derived JSON; they make no model calls. Run in a disposable copy if preserving the checkout is important: the last two commands write into `figures/`. Regenerated SVG bytes/IDs/fonts may differ from the committed files; numerical agreement is the reproduction target.
 
 ```sh
 sha256sum -c SHA256SUMS
 python methods/readout_boundary_figure.py results/readout_boundary.json /tmp/readout_boundary.svg
 python methods/consolidation_figure.py results/gemma_cross_task_axis.json /tmp/gemma_mapping_geometry.svg /tmp/gemma_mapping_robustness.json
 python methods/context_and_rescue_figures.py .
+python methods/final_transfer_figure.py --root .
 ```
+
+These commands regenerate exactly `readout_boundary.svg`, `gemma_mapping_geometry.svg` (and its numerical robustness summary), `drex_context_results.svg`, `gemma_matched_rescue.svg`, and `final_transfer_synthesis.svg`. Other committed figures are retained illustrations or require the restricted original evidence and source. In particular, the public primary summary is aggregate; it lacks the 24 origin rows needed to recompute the stratified primary bootstrap and confirmation plot. Those rows and `baselines.json` are in the authorized restricted archive. The exact archive identifiers, hashes, pinned code and restricted CPU commands are recorded in the private Advisor handoff. No additional data release is implied.
 
 The public repository includes derived synthetic-task statistics and analytic source, not model weights, restricted competition assets, raw game trajectories or private activation archives. Independently authorized access to the archived raw evidence is necessary for primary audit. Recorded notebook elapsed time is not platform-billed time. The article is author-led research with AI-assisted implementation, analysis and manuscript preparation; empirical claims are tied to the recorded evidence and are subject to independent examination. This is a living, non-peer-reviewed research article, not a claim of competitive or published-paper achievement. Prior detailed experimental specifications remain accessible through the pinned [previous manuscript](https://github.com/khalwaniev/mechanistic-interpretability/blob/0131956f9c6adee12d9d96728a03a52cec9d9fb6/ARTICLE.md).
