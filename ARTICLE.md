@@ -227,14 +227,14 @@ For paired clean recipient r, donor d and edited state e, report projection (e-r
 
 [Evidence coverage](campaign_coverage.json)
 
-**Native bottleneck status remains unestablished for all 18 combinations.** Drex synthetic visual competence and action-native intervention sensitivity are bounded evidence. Semantic-vs-key, temporal state estimation, planning and memory transfer remain untested; Gemma and V21 require independent route/runtime qualification. The most informative next diagnostic is the frozen semantic-by-key contrast, with independent visual and direct-intent/physical-key contrasts where qualified; causal localization and fresh confirmation follow DEV selection, not before.
+**Native bottleneck status remains unestablished for all 39 expanded stock-agent/category cells.** Drex synthetic visual competence and action-native intervention sensitivity are bounded evidence. Semantic-vs-key, temporal state estimation, planning and memory transfer remain untested; Gemma and V21 require independent route/runtime qualification. The most informative next diagnostic is the frozen semantic-by-key contrast, with independent visual and direct-intent/physical-key contrasts where qualified; causal localization and fresh confirmation follow DEV selection, not before.
 
 Machine-readable results: full independent depth audit (restricted research archive), [seed-level summarized effects](results/depth_summary.json). Auditor (restricted research archive), figure generator (restricted research archive). The original archive remains preserved by the owner; no raw model or activation bytes are redistributed.
 
 
 Cross-depth interventions use different clean donor displacement magnitudes: mean target norms were 26.49, 80.47 and 251.65 at Blocks 47, 55 and 63. Magnitude-matched controls are within each site, not across sites. Therefore the 12.35-fold effect ratio is an observed whole-vector intervention comparison, not intrinsic per-unit causal gain; normalization across layer coordinate systems does not by itself establish an equivalent perturbation.
 
-The first broader DEV module is now executable offline: frozen breadth manifest (restricted research archive), stock Drex runner (restricted research archive) and unarmed package builder (restricted research archive). It screens six independent origins each for three categories (visual target attenuation crossed with irrelevant decoration orientation, semantic objective crossed with physical control mapping, and explicit intended motion crossed with physical control mapping), four arms per origin, 72 assigned screening requests and 15 capture/identity parity qualification requests. Version 1 of the private Drex breadth notebook terminated with Kaggle ERROR during the checkpoint integrity scan at 1800.853 notebook elapsed seconds, before model loading and with zero recorded forward attempts or activation artifacts (owner-provided retrieval receipt; raw archive not independently transferred). This is an engineering interruption, not a negative scientific finding. The same frozen experiment may be attempted once more only with an explicit owner authorization. The exact same original synthetic inputs are reusable for separately qualified text agents, via stock observation/parser interface (restricted research archive); Gemma needs authentic stock runtime qualification and V21 needs actual actor payload, route and physical drain. Native evidence evaluator (restricted research archive) retains unknown outcomes for temporal, forecasting and memory contrasts without witnessed origins and controlled actual outcomes. [18-cell machine-readable status](campaign_coverage.json) distinguishes implemented CPU components from empirical evidence. The screening package's timeout is 2400 seconds; the 2700-second reservation is an allocation hold, not a measured platform charged-time hard bound. Owner authorization and the existing budget ledger preserve the held allocations without inventing overhead measurements. No automatic GPU launch is authorized.
+The first broader DEV module is now executable offline: frozen breadth manifest (restricted research archive), stock Drex runner (restricted research archive) and unarmed package builder (restricted research archive). It screens six independent origins each for three categories (visual target attenuation crossed with irrelevant decoration orientation, semantic objective crossed with physical control mapping, and explicit intended motion crossed with physical control mapping), four arms per origin, 72 assigned screening requests and 15 capture/identity parity qualification requests. Version 1 of the private Drex breadth notebook terminated with Kaggle ERROR during the checkpoint integrity scan at 1800.853 notebook elapsed seconds, before model loading and with zero recorded forward attempts or activation artifacts (owner-provided retrieval receipt; raw archive not independently transferred). This is an engineering interruption, not a negative scientific finding. The same frozen experiment may be attempted once more only with an explicit owner authorization. The exact same original synthetic inputs are reusable for separately qualified text agents, via stock observation/parser interface (restricted research archive); Gemma needs authentic stock runtime qualification and V21 needs actual actor payload, route and physical drain. Native evidence evaluator (restricted research archive) retains unknown outcomes for temporal, forecasting and memory contrasts without witnessed origins and controlled actual outcomes. [39-cell machine-readable status (expanded from the original 18)](campaign_coverage.json) distinguishes implemented CPU components from empirical evidence. The screening package's timeout is 2400 seconds; the 2700-second reservation is an allocation hold, not a measured platform charged-time hard bound. Owner authorization and the existing budget ledger preserve the held allocations without inventing overhead measurements. No automatic GPU launch is authorized.
 
 
 ### Paired directional reversal visualization
@@ -304,11 +304,11 @@ The strict primary outcome requires an open-ended one-step key hold. All 81 Gemm
 
 Drex readout-level mean normalized factorial interaction norms are 0.388 for semantic meaning × key mapping and 0.451 for explicit intent × key mapping. Pixel degradation contrast norm (0.081) exceeds nuisance decoration (0.027). These are within-model, geometry-only effects rather than cross-model comparisons or causal bottleneck evidence. The Gemma capture audit verified the original prompt position even though assisted generation appended a candidate suffix, and the first-token argmax agreed in all 78 captures; these logits concern language tokens, not physical-action margins.
 
-A matched explicit-duration prompt intervention and tap control can distinguish output-format preference from inability to generate a sustained action; crossed semantic mapping controls can then test whether the direction deficit persists when the action contract is unambiguous. Neither result is assumed. Native applied actions, reset-matched recovery and independent grading remain necessary. Six of 18 combinations have synthetic screening; zero are established native performance bottlenecks. [Aggregate results](results/breadth_comparison.json) · [coverage](campaign_coverage.json).
+A matched explicit-duration prompt intervention and tap control can distinguish output-format preference from inability to generate a sustained action; crossed semantic mapping controls can then test whether the direction deficit persists when the action contract is unambiguous. Neither result is assumed. Native applied actions, reset-matched recovery and independent grading remain necessary. Six of the original 18 combinations (six of 39 expanded cells) have independently checked synthetic screening; zero are established native performance bottlenecks. [Aggregate results](results/breadth_comparison.json) · [coverage](campaign_coverage.json).
 
 ### Cross-task action-direction projection (exploratory CPU reanalysis)
 
-Using the exact already-audited Gemma breadth-screen ledger and the 72 screen activation records, for each block we construct a unit direction $w$ from the mean of six balanced explicit-intent right-minus-left contrasts, without using any semantic test record. For each of the six separate semantic origins, score the four crossed states as $w^\\top h$. The right-required shift compares the reversed mapping state with its normal mapping counterpart at fixed required physical key. The normal and reversed right-minus-left contrasts compare required right with required left within the respective mapping.
+Using the exact already-audited Gemma breadth-screen ledger and the 72 screen activation records, for each block we construct a unit direction $w$ from the mean of six balanced explicit-intent right-minus-left contrasts, without using any semantic test record. For each of the six separate semantic origins, score the four crossed states as $w^\top h$. The right-required shift compares the reversed mapping state with its normal mapping counterpart at fixed required physical key. The normal and reversed right-minus-left contrasts compare required right with required left within the respective mapping.
 
 | Block | Right-required shift, reversed − normal | Negative shifts / 6 | Normal R−L | Reversed R−L |
 |---|---:|---:|---:|---:|
@@ -317,3 +317,59 @@ Using the exact already-audited Gemma breadth-screen ledger and the 72 screen ac
 | 45 | −3.229 | 6/6 | +3.053 | −0.072 |
 
 At Block 45 all six right-required reversed-map failures shift downward along this independently constructed category direction. The reversed right-minus-left contrast differs by meaning assignment (−2.712 versus +2.567; three origins per group), and left-required shifts are heterogeneous. This rules out interpreting the projection as a uniform, context-independent action decoder. The result is exploratory after observing the synthetic behavioral failure; it is neither a calibrated logit margin nor proof of causal action computation. The original strict hold endpoint is unchanged. No new forward passes or native game measurements were made. [Derived data](results/gemma_cross_task_axis.json) · [analysis code](methods/analyze_gemma_cross_task_axis.py).
+
+
+## Consolidated interpretation: state, decision and environment
+
+The two agents illustrate different failures of the inference that represented information determines action. Drex supplies a causal manipulation of a specific intermediate state, while Gemma supplies controlled behavior and observational geometry. Do not combine their evidence into a single mechanism or a cross-agent leaderboard result.
+
+For temperature-scaled logits $u=z/T$, the binary contrast is $m=u_R-u_L$; the full-action donor gap is $g_d=u_d-\max_{j\ne d}u_j$. The donor wins strictly only when $g_d>0$. A change in $m$ need not cross that boundary. Intermediate Drex edits establish synthetic causal sensitivity with target/nuisance/random controls; terminal readout-state interchange is an endpoint sufficiency control. Neither establishes a feature's natural causal necessity. The affine ray is an output-level counterfactual calculation, not a neural dose-response measurement. Causal necessity in native gameplay and controlled recovery would require matched actual environment states, verified applied actions and an independently graded native outcome. Generalization would require protected independent origins.
+
+### Robustness of the Gemma cross-task projection
+
+For block $l$, define $\delta_{i,l}=\bar h_{i,l,R}-\bar h_{i,l,L}$ on explicit-intent origins and $w_l=\bar\delta_l/\|\bar\delta_l\|_2$. The six separate semantic origins were not used to construct this axis. Compare states requiring the same physical key under the two semantic mappings: $\Delta_{i,l}=w_l^\top(h_{i,l,\text{reversed,right}}-h_{i,l,\text{normal,right}})$. This projection is not a probability or a logit margin.
+
+![Origin-level cross-task alignment and assignment dependence](figures/gemma_mapping_geometry.svg)
+
+| Block | Minimum shift | Maximum shift | Negative / 6 | Leave-one-origin-out mean range |
+|---|---:|---:|---:|---:|
+| 15 | −0.031 | +1.528 | 2 | [−0.003, +0.308] |
+| 30 | −0.265 | +2.819 | 2 | [+0.837, +1.454] |
+| 45 | −5.176 | −0.303 | 6 | [−3.814, −2.840] |
+
+At B45 the mean remains negative after omitting any one origin. The reversed R−L separation differs in sign across the two three-origin meaning-assignment groups, so the projection cannot be interpreted as a universal direction decoder. This is a robustness check **on the same observed DEV cases**, not an independent replication, confidence interval, multiplicity-adjusted test or causal result. Mapping-composition failure is a candidate explanation; lexical and positional covariation, generation behavior and distributed context remain alternatives. Only matched neural interventions with causal controls and action-level outcomes can decide among them.
+
+For the primary Drex confirmation, the 24 seed clusters, not the 48 directional patches, are the inferential units; the two directed specificity contrasts and the style-stratified bootstrap are defined in Section 3. The depth diagnostic has eight new paired origins and is exploratory. The Gemma geometric results use six origins for the explicit-intent direction and six separate semantic origins; the choice to analyze this contrast was post hoc. No interval in this article estimates population generalization to all games.
+
+### Expanded cumulative evidence coverage (13 × 3)
+
+| Candidate | Drex | Gemma | V21 |
+|---|---|---|---|
+| Visual perception | Synthetic 24/24 | 0/24 hold; 22/24 direction | Untested |
+| Temporal state estimation | Owner-reported run; raw pending | Untested | Untested |
+| Semantic reasoning / decision | Synthetic 24/24 | 0/24 hold; 18/24 direction | Untested |
+| Action reach / bandwidth | Untested | Untested | Untested |
+| Action delivery integrity | Untested | Untested | Untested |
+| Causal action-effect credit | Untested | Untested | Untested |
+| Critical-path latency / resources | Untested | Untested | Untested |
+| Coaching / scheduling | N/A (stock) | N/A (stock) | N/A (stock) |
+| Action-conditional planning | Owner-reported run; raw pending | Untested | Untested |
+| Opening, stalls, recovery | Untested | Untested | Untested |
+| Memory / sequence transfer | Owner-reported run; raw pending | Untested | Untested |
+| Exploration / adaptation | Untested | Untested | Untested |
+| Action-native decision policy | Screen + synthetic causal response | 0/24 hold; 24/24 direction | Untested |
+
+Six of 39 cells have independently verified synthetic screening evidence; three stock coaching/scheduling cells are not applicable **under the specified stock contract** (the separate forced-generalist configuration remains conditional). Thirty other applicable cells have no independent empirical result in this consolidation. No native bottleneck, native causal necessity or independently validated native performance recovery is established. A qualification failure is not a scientific rejection. The four-level distinction is observational evidence → synthetic intervention sensitivity/sufficiency → native causal necessity → independently validated recovery.
+
+The owner reports completion and retrieval/audit PASS for newer Drex context and Gemma matched-neural notebooks, plus V21 cold-start ERROR. Their raw artifacts are not in the independently available evidence set. No new effect, forward count, qualification outcome, or exact V21 failure cause is inferred. All new GPU execution is suspended. [39-cell evidence matrix](campaign_coverage.json).
+
+### Reproduction of the consolidation figure
+
+From the public repository root (Python 3, NumPy, Matplotlib):
+
+```sh
+sha256sum -c SHA256SUMS
+python methods/consolidation_figure.py results/gemma_cross_task_axis.json /tmp/gemma_mapping_geometry.svg /tmp/gemma_mapping_robustness.json
+```
+
+[Per-origin source statistics](results/gemma_cross_task_axis.json), [robustness summary](results/gemma_mapping_robustness.json), [source](methods/consolidation_figure.py). The public files reproduce the derived charts; the independently authorized raw evidence is needed for end-to-end artifact and numerical audit. Original raw data remain restricted. This consolidation used existing results only, with no new model forward, training, or game evaluation.

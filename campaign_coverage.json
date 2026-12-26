@@ -1,131 +1,481 @@
 {
-  "scope": "18 cells; six completed synthetic DEV screens, zero native performance bottlenecks confirmed; post-hoc direction not primary hold competence.",
+  "scope": "39 stock-agent/category cells. Six independently audited synthetic screens; one contains additional synthetic spatial causal evidence. Three stock coaching/scheduling cells not applicable under the specified stock contract; separate forced-generalist configuration remains conditional. No independent native confirmation. Latest owner reports quarantined pending raw artifact transfer. GPU execution suspended.",
+  "counts": {
+    "total": 39,
+    "independently_screened": 6,
+    "stock_not_applicable": 3,
+    "independently_untested_applicable": 30,
+    "native_confirmed": 0,
+    "validated_native_recovery": 0
+  },
   "cells": [
     {
       "agent": "drex",
       "category": "pixel_intake",
-      "empirical_status": "completed synthetic DEV; native unmeasured",
+      "applicability": "applicable",
+      "scientific_status": "Screened (synthetic DEV)",
+      "highest_independently_verified_level": "synthetic_screen",
       "evidence": "Drex 24/24 strict holds; all 6 paired origins correct",
-      "native_bottleneck_confirmed": false
+      "owner_report_not_independently_reaudited": null,
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
     },
     {
       "agent": "drex",
       "category": "temporal_aliasing",
-      "empirical_status": "unmeasured",
+      "applicability": "applicable",
+      "scientific_status": "Untested",
+      "highest_independently_verified_level": "none",
       "evidence": null,
-      "native_bottleneck_confirmed": false
+      "owner_report_not_independently_reaudited": "Latest context-screen notebook retrieval/audit PASS reported by owner; counts, competence and outcomes unavailable here. Controlled context proxies are not native temporal inference/planning/persistent memory.",
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
     },
     {
       "agent": "drex",
       "category": "semantic_decision",
-      "empirical_status": "completed synthetic DEV; native unmeasured",
+      "applicability": "applicable",
+      "scientific_status": "Screened (synthetic DEV)",
+      "highest_independently_verified_level": "synthetic_screen",
       "evidence": "Drex 24/24 strict holds; all 6 paired origins correct",
-      "native_bottleneck_confirmed": false
+      "owner_report_not_independently_reaudited": "Earlier cross-task causal DEV result in pinned Aspri notebook; raw evidence not independently available for consolidation.",
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
     },
     {
       "agent": "drex",
       "category": "prediction_planning",
-      "empirical_status": "unmeasured",
+      "applicability": "conditional on qualified causal/live mechanism",
+      "scientific_status": "Untested",
+      "highest_independently_verified_level": "none",
       "evidence": null,
-      "native_bottleneck_confirmed": false
+      "owner_report_not_independently_reaudited": "Latest context-screen notebook retrieval/audit PASS reported by owner; counts, competence and outcomes unavailable here. Controlled context proxies are not native temporal inference/planning/persistent memory.",
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
     },
     {
       "agent": "drex",
       "category": "memory_transfer",
-      "empirical_status": "unmeasured",
+      "applicability": "conditional on qualified causal/live mechanism",
+      "scientific_status": "Untested",
+      "highest_independently_verified_level": "none",
       "evidence": null,
-      "native_bottleneck_confirmed": false
+      "owner_report_not_independently_reaudited": "Latest context-screen notebook retrieval/audit PASS reported by owner; counts, competence and outcomes unavailable here. Controlled context proxies are not native temporal inference/planning/persistent memory.",
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
     },
     {
       "agent": "drex",
       "category": "action_native_policy",
-      "empirical_status": "completed synthetic DEV; native unmeasured",
-      "evidence": "Drex 24/24 strict holds; all 6 paired origins correct",
-      "native_bottleneck_confirmed": false
+      "applicability": "applicable",
+      "scientific_status": "Synthetic causal sensitivity/sufficiency; native untested",
+      "highest_independently_verified_level": "synthetic_causal",
+      "evidence": "Drex 24/24 strict holds; all 6 paired origins correct; separate spatial assay: B47 margin-specificity gate passed at ledger level (NPZ bytes incomplete); B63 terminal interchange 16/16 full-action transfers in exploratory depth diagnostic.",
+      "owner_report_not_independently_reaudited": "Earlier cross-task causal DEV result in pinned Aspri notebook; raw evidence not independently available for consolidation.",
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
     },
     {
       "agent": "gemma",
       "category": "pixel_intake",
-      "empirical_status": "completed synthetic DEV; native unmeasured",
+      "applicability": "applicable",
+      "scientific_status": "Candidate failure observed (synthetic action contract)",
+      "highest_independently_verified_level": "synthetic_screen",
       "evidence": "Gemma 0/24 strict holds (all stock taps); 22/24 exploratory direction-only",
-      "native_bottleneck_confirmed": false
+      "owner_report_not_independently_reaudited": null,
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
     },
     {
       "agent": "gemma",
       "category": "temporal_aliasing",
-      "empirical_status": "unmeasured",
+      "applicability": "applicable",
+      "scientific_status": "Untested",
+      "highest_independently_verified_level": "none",
       "evidence": null,
-      "native_bottleneck_confirmed": false
+      "owner_report_not_independently_reaudited": null,
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
     },
     {
       "agent": "gemma",
       "category": "semantic_decision",
-      "empirical_status": "completed synthetic DEV; native unmeasured",
-      "evidence": "Gemma 0/24 strict holds (all stock taps); 18/24 exploratory direction-only Exploratory cross-task B45 projection: all six reversed right-required failures shift downward relative to normal mapping; subgroup dependence remains. Not causal.",
-      "native_bottleneck_confirmed": false
+      "applicability": "applicable",
+      "scientific_status": "Candidate failure observed (synthetic action contract)",
+      "highest_independently_verified_level": "synthetic_screen",
+      "evidence": "Gemma 0/24 strict holds (all stock taps); 18/24 exploratory direction-only Exploratory cross-task B45 projection: all six reversed right-required failures shift downward relative to normal mapping; subgroup dependence remains. Not causal.; reversed mapping direction 6/12, normal 12/12; exploratory B45 projection decreases on all six reversed-right failures.",
+      "owner_report_not_independently_reaudited": "Earlier schema-correction owner-audit report; latest matched-neural DEV retrieval/audit PASS reported, actual intervention outcomes unavailable here.",
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
     },
     {
       "agent": "gemma",
       "category": "prediction_planning",
-      "empirical_status": "unmeasured",
+      "applicability": "conditional on qualified causal/live mechanism",
+      "scientific_status": "Untested",
+      "highest_independently_verified_level": "none",
       "evidence": null,
-      "native_bottleneck_confirmed": false
+      "owner_report_not_independently_reaudited": null,
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
     },
     {
       "agent": "gemma",
       "category": "memory_transfer",
-      "empirical_status": "unmeasured",
+      "applicability": "conditional on qualified causal/live mechanism",
+      "scientific_status": "Untested",
+      "highest_independently_verified_level": "none",
       "evidence": null,
-      "native_bottleneck_confirmed": false
+      "owner_report_not_independently_reaudited": null,
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
     },
     {
       "agent": "gemma",
       "category": "action_native_policy",
-      "empirical_status": "completed synthetic DEV; native unmeasured",
+      "applicability": "conditional on qualified causal/live mechanism",
+      "scientific_status": "Candidate failure observed (synthetic action contract)",
+      "highest_independently_verified_level": "synthetic_screen",
       "evidence": "Gemma 0/24 strict holds (all stock taps); 24/24 exploratory direction-only",
-      "native_bottleneck_confirmed": false
+      "owner_report_not_independently_reaudited": "Earlier schema-correction owner-audit report; latest matched-neural DEV retrieval/audit PASS reported, actual intervention outcomes unavailable here.",
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
     },
     {
       "agent": "v21",
       "category": "pixel_intake",
-      "empirical_status": "unmeasured",
+      "applicability": "applicable",
+      "scientific_status": "Untested",
+      "highest_independently_verified_level": "none",
       "evidence": null,
-      "native_bottleneck_confirmed": false
+      "owner_report_not_independently_reaudited": "Owner reports cold-start qualification ERROR; exact failed phase and any completed model actions await partial runtime evidence. No capability inference.",
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
     },
     {
       "agent": "v21",
       "category": "temporal_aliasing",
-      "empirical_status": "unmeasured",
+      "applicability": "applicable",
+      "scientific_status": "Untested",
+      "highest_independently_verified_level": "none",
       "evidence": null,
-      "native_bottleneck_confirmed": false
+      "owner_report_not_independently_reaudited": "Owner reports cold-start qualification ERROR; exact failed phase and any completed model actions await partial runtime evidence. No capability inference.",
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
     },
     {
       "agent": "v21",
       "category": "semantic_decision",
-      "empirical_status": "unmeasured",
+      "applicability": "applicable",
+      "scientific_status": "Untested",
+      "highest_independently_verified_level": "none",
       "evidence": null,
-      "native_bottleneck_confirmed": false
+      "owner_report_not_independently_reaudited": "Owner reports cold-start qualification ERROR; exact failed phase and any completed model actions await partial runtime evidence. No capability inference.",
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
     },
     {
       "agent": "v21",
       "category": "prediction_planning",
-      "empirical_status": "unmeasured",
+      "applicability": "conditional on qualified causal/live mechanism",
+      "scientific_status": "Untested",
+      "highest_independently_verified_level": "none",
       "evidence": null,
-      "native_bottleneck_confirmed": false
+      "owner_report_not_independently_reaudited": "Owner reports cold-start qualification ERROR; exact failed phase and any completed model actions await partial runtime evidence. No capability inference.",
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
     },
     {
       "agent": "v21",
       "category": "memory_transfer",
-      "empirical_status": "unmeasured",
+      "applicability": "conditional on qualified causal/live mechanism",
+      "scientific_status": "Untested",
+      "highest_independently_verified_level": "none",
       "evidence": null,
-      "native_bottleneck_confirmed": false
+      "owner_report_not_independently_reaudited": "Owner reports cold-start qualification ERROR; exact failed phase and any completed model actions await partial runtime evidence. No capability inference.",
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
     },
     {
       "agent": "v21",
       "category": "action_native_policy",
-      "empirical_status": "unmeasured",
+      "applicability": "conditional on qualified causal/live mechanism",
+      "scientific_status": "Untested",
+      "highest_independently_verified_level": "none",
       "evidence": null,
-      "native_bottleneck_confirmed": false
+      "owner_report_not_independently_reaudited": "Owner reports cold-start qualification ERROR; exact failed phase and any completed model actions await partial runtime evidence. No capability inference.",
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
+    },
+    {
+      "agent": "drex",
+      "category": "action_reach",
+      "applicability": "applicable",
+      "scientific_status": "Untested",
+      "highest_independently_verified_level": "none",
+      "evidence": null,
+      "owner_report_not_independently_reaudited": null,
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
+    },
+    {
+      "agent": "drex",
+      "category": "delivery_integrity",
+      "applicability": "applicable",
+      "scientific_status": "Untested",
+      "highest_independently_verified_level": "none",
+      "evidence": null,
+      "owner_report_not_independently_reaudited": null,
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
+    },
+    {
+      "agent": "drex",
+      "category": "causal_action_effect_credit",
+      "applicability": "applicable",
+      "scientific_status": "Untested",
+      "highest_independently_verified_level": "none",
+      "evidence": null,
+      "owner_report_not_independently_reaudited": null,
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
+    },
+    {
+      "agent": "drex",
+      "category": "critical_path_latency",
+      "applicability": "applicable",
+      "scientific_status": "Untested",
+      "highest_independently_verified_level": "none",
+      "evidence": null,
+      "owner_report_not_independently_reaudited": null,
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
+    },
+    {
+      "agent": "drex",
+      "category": "coaching_scheduling",
+      "applicability": "not applicable to stock as specified; separate forced-generalist contract",
+      "scientific_status": "Not applicable to stock contract",
+      "highest_independently_verified_level": "applicability_only",
+      "evidence": null,
+      "owner_report_not_independently_reaudited": null,
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
+    },
+    {
+      "agent": "drex",
+      "category": "opening_stalls_recovery",
+      "applicability": "applicable",
+      "scientific_status": "Untested",
+      "highest_independently_verified_level": "none",
+      "evidence": null,
+      "owner_report_not_independently_reaudited": null,
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
+    },
+    {
+      "agent": "drex",
+      "category": "exploration_adaptation",
+      "applicability": "conditional on an exposed relevant native capability",
+      "scientific_status": "Untested",
+      "highest_independently_verified_level": "none",
+      "evidence": null,
+      "owner_report_not_independently_reaudited": null,
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
+    },
+    {
+      "agent": "gemma",
+      "category": "action_reach",
+      "applicability": "applicable",
+      "scientific_status": "Untested",
+      "highest_independently_verified_level": "none",
+      "evidence": null,
+      "owner_report_not_independently_reaudited": null,
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
+    },
+    {
+      "agent": "gemma",
+      "category": "delivery_integrity",
+      "applicability": "applicable",
+      "scientific_status": "Untested",
+      "highest_independently_verified_level": "none",
+      "evidence": null,
+      "owner_report_not_independently_reaudited": null,
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
+    },
+    {
+      "agent": "gemma",
+      "category": "causal_action_effect_credit",
+      "applicability": "applicable",
+      "scientific_status": "Untested",
+      "highest_independently_verified_level": "none",
+      "evidence": null,
+      "owner_report_not_independently_reaudited": null,
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
+    },
+    {
+      "agent": "gemma",
+      "category": "critical_path_latency",
+      "applicability": "applicable",
+      "scientific_status": "Untested",
+      "highest_independently_verified_level": "none",
+      "evidence": null,
+      "owner_report_not_independently_reaudited": null,
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
+    },
+    {
+      "agent": "gemma",
+      "category": "coaching_scheduling",
+      "applicability": "not applicable to stock as specified; separate forced-generalist contract",
+      "scientific_status": "Not applicable to stock contract",
+      "highest_independently_verified_level": "applicability_only",
+      "evidence": null,
+      "owner_report_not_independently_reaudited": null,
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
+    },
+    {
+      "agent": "gemma",
+      "category": "opening_stalls_recovery",
+      "applicability": "applicable",
+      "scientific_status": "Untested",
+      "highest_independently_verified_level": "none",
+      "evidence": null,
+      "owner_report_not_independently_reaudited": null,
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
+    },
+    {
+      "agent": "gemma",
+      "category": "exploration_adaptation",
+      "applicability": "conditional on an exposed relevant native capability",
+      "scientific_status": "Untested",
+      "highest_independently_verified_level": "none",
+      "evidence": null,
+      "owner_report_not_independently_reaudited": null,
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
+    },
+    {
+      "agent": "v21",
+      "category": "action_reach",
+      "applicability": "applicable",
+      "scientific_status": "Untested",
+      "highest_independently_verified_level": "none",
+      "evidence": null,
+      "owner_report_not_independently_reaudited": "Owner reports cold-start qualification ERROR; exact failed phase and any completed model actions await partial runtime evidence. No capability inference.",
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
+    },
+    {
+      "agent": "v21",
+      "category": "delivery_integrity",
+      "applicability": "applicable",
+      "scientific_status": "Untested",
+      "highest_independently_verified_level": "none",
+      "evidence": null,
+      "owner_report_not_independently_reaudited": "Owner reports cold-start qualification ERROR; exact failed phase and any completed model actions await partial runtime evidence. No capability inference.",
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
+    },
+    {
+      "agent": "v21",
+      "category": "causal_action_effect_credit",
+      "applicability": "applicable",
+      "scientific_status": "Untested",
+      "highest_independently_verified_level": "none",
+      "evidence": null,
+      "owner_report_not_independently_reaudited": "Owner reports cold-start qualification ERROR; exact failed phase and any completed model actions await partial runtime evidence. No capability inference.",
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
+    },
+    {
+      "agent": "v21",
+      "category": "critical_path_latency",
+      "applicability": "applicable",
+      "scientific_status": "Untested",
+      "highest_independently_verified_level": "none",
+      "evidence": null,
+      "owner_report_not_independently_reaudited": "Owner reports cold-start qualification ERROR; exact failed phase and any completed model actions await partial runtime evidence. No capability inference.",
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
+    },
+    {
+      "agent": "v21",
+      "category": "coaching_scheduling",
+      "applicability": "not applicable to stock as specified; separate forced-generalist contract",
+      "scientific_status": "Not applicable to stock contract",
+      "highest_independently_verified_level": "applicability_only",
+      "evidence": null,
+      "owner_report_not_independently_reaudited": null,
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
+    },
+    {
+      "agent": "v21",
+      "category": "opening_stalls_recovery",
+      "applicability": "applicable",
+      "scientific_status": "Untested",
+      "highest_independently_verified_level": "none",
+      "evidence": null,
+      "owner_report_not_independently_reaudited": "Owner reports cold-start qualification ERROR; exact failed phase and any completed model actions await partial runtime evidence. No capability inference.",
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
+    },
+    {
+      "agent": "v21",
+      "category": "exploration_adaptation",
+      "applicability": "conditional on an exposed relevant native capability",
+      "scientific_status": "Untested",
+      "highest_independently_verified_level": "none",
+      "evidence": null,
+      "owner_report_not_independently_reaudited": "Owner reports cold-start qualification ERROR; exact failed phase and any completed model actions await partial runtime evidence. No capability inference.",
+      "native_bottleneck_confirmed": false,
+      "causal_necessity_confirmed": false,
+      "validated_native_recovery": false
     }
   ]
 }

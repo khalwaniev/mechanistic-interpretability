@@ -1,0 +1,38 @@
+{
+  "scope": "Descriptive robustness of already observed DEV origins; not an independent test or confidence interval.",
+  "sites": {
+    "15": {
+      "n_origins": 6,
+      "mean": 0.25173704493025184,
+      "min": -0.030647144036294094,
+      "max": 1.5275421864361647,
+      "negative": 2,
+      "leave_one_origin_out_mean_range": [
+        -0.0034239833709307278,
+        0.30821388272356104
+      ]
+    },
+    "30": {
+      "n_origins": 6,
+      "mean": 1.1675778685003895,
+      "min": -0.2645654292306405,
+      "max": 2.818986119889362,
+      "negative": 2,
+      "leave_one_origin_out_mean_range": [
+        0.8372962182225949,
+        1.4540065280465955
+      ]
+    },
+    "45": {
+      "n_origins": 6,
+      "mean": -3.228912033464067,
+      "min": -5.175607345994442,
+      "max": -0.30265811717123015,
+      "negative": 6,
+      "leave_one_origin_out_mean_range": [
+        -3.8141628167226345,
+        -2.8395729709579918
+      ]
+    }
+  }
+}
